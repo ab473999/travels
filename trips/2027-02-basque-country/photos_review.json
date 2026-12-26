@@ -1,0 +1,758 @@
+{
+ "altamira": {
+  "drop": [
+   "04d501f357",
+   "7785121e94",
+   "8dc71d5bf0",
+   "a03074fcfe",
+   "171d173cd4",
+   "89e2998823"
+  ],
+  "order": [
+   "94cb3ea54e",
+   "b5ba32e737",
+   "8528d1efe6",
+   "a061cb33ff"
+  ]
+ },
+ "artxanda": {
+  "drop": [
+   "29e5e4e023",
+   "0b76ba50d2",
+   "3493a2e1ed",
+   "1309ca5973",
+   "10d5ec66ec"
+  ],
+  "order": [
+   "e53dbbce40",
+   "184d69f60d",
+   "99e342d2e9",
+   "591ae3b448",
+   "4020115bd5"
+  ]
+ },
+ "b_bilbao": {
+  "drop": [
+   "e03d2613eb",
+   "81ceda99c5",
+   "137ac7f84c",
+   "610729d9f7",
+   "4ff7d4d125",
+   "c53beb1cf1",
+   "e38a358d6b",
+   "5be02f102a"
+  ],
+  "order": [
+   "60d973dd8b",
+   "b9595e9318",
+   "00ee9a9baf",
+   "79d760f32e",
+   "a9fa7957a4",
+   "ac958d4654"
+  ]
+ },
+ "b_santander": {
+  "drop": [
+   "8f9ce87af0",
+   "b51e7f11fa",
+   "c5d2a632f7",
+   "99790b7740",
+   "bf4609d643",
+   "79847e6e67",
+   "e236514e1f",
+   "cc4765410a"
+  ],
+  "order": [
+   "c1213015a2",
+   "9a91171912",
+   "1d9ccf89de",
+   "61bd055380",
+   "1b04d464e0",
+   "656c994d08"
+  ]
+ },
+ "b_ss": {
+  "drop": [
+   "586d5f1f5a",
+   "6d62973dcb",
+   "d9757e76e8",
+   "21682d5792",
+   "f034363097",
+   "f71fe12ed6",
+   "556a189e6b",
+   "16a5142415"
+  ],
+  "order": [
+   "0fa1acc2bb",
+   "dbf333908f",
+   "ceeeab5f27",
+   "27c3fee5b6",
+   "c1d4e868d3",
+   "b2e556011a"
+  ]
+ },
+ "balenciaga": {
+  "drop": [
+   "bb40642e94",
+   "2f2609a8c9",
+   "1c7d7e2351",
+   "7bc5ebe59f"
+  ],
+  "order": [
+   "743832deb8",
+   "f8f9347d3c",
+   "c22a07ba68",
+   "286b4bd0a6",
+   "ed82afb016",
+   "44941e23f1"
+  ]
+ },
+ "bayonne": {
+  "drop": [
+   "01c0903801",
+   "32e8f92e07",
+   "bc65d4ac58",
+   "b6d912119a"
+  ],
+  "order": [
+   "cc51f5104b",
+   "bdaa6182ac",
+   "8c3c6a3923",
+   "5f59c07139",
+   "19139144cf",
+   "a504858694"
+  ]
+ },
+ "bellasartes": {
+  "drop": [
+   "5f1c4f072f",
+   "2b2b903bbc",
+   "41f6d1033b",
+   "57aa68b798"
+  ],
+  "order": [
+   "23ce33a495",
+   "f6eba28c7b",
+   "6fe52142aa",
+   "429b452d73",
+   "acb43d68a9",
+   "bb00cf6d8f"
+  ]
+ },
+ "bermeo": {
+  "drop": [
+   "0fc15fac78",
+   "68fe6dbdbf",
+   "a2d02c4c14",
+   "77e55c960e"
+  ],
+  "order": [
+   "372f5a908b",
+   "f99b2a7166",
+   "e473cb9bbb",
+   "42543a72c0",
+   "b7f7ac627a",
+   "7871853fa3"
+  ]
+ },
+ "biarritz": {
+  "drop": [
+   "ef21b361cc",
+   "4290d2f016",
+   "f9f5187972",
+   "e7452b5e0a"
+  ],
+  "order": [
+   "cceadf02a5",
+   "e724daf9a7",
+   "dc8dbbdfb0",
+   "a0a10b408a",
+   "1594cb9364",
+   "f5791cc321"
+  ]
+ },
+ "botin": {
+  "drop": [
+   "8121e11d09",
+   "188d459920",
+   "2ae04f5fc0",
+   "9f099b53f0"
+  ],
+  "order": [
+   "4881c12668",
+   "2a5da190cd",
+   "5328356667",
+   "270d521842",
+   "04649e0317",
+   "1b04d464e0"
+  ]
+ },
+ "capricho": {
+  "drop": [
+   "c9a32b68f6",
+   "81cb8bf6cf",
+   "e4fa5b0b94",
+   "7906563ea9"
+  ],
+  "order": [
+   "479e6526e2",
+   "4f2b0ac451",
+   "8407d26477",
+   "91cbd4cc36",
+   "5e99a90763",
+   "f7886400ce"
+  ]
+ },
+ "casajuntas": {
+  "drop": [
+   "31f0164365",
+   "38fc52229f",
+   "00ab52fe46",
+   "92c7576dc6"
+  ],
+  "order": [
+   "8f1260817b",
+   "dbb2f63c47",
+   "78d4b03a83",
+   "025df58f89",
+   "3074ea3987",
+   "c8ead0c855"
+  ]
+ },
+ "castro": {
+  "drop": [
+   "ccd29f934a",
+   "775b2f8cde",
+   "873d139930",
+   "59f9f0b6aa"
+  ],
+  "order": [
+   "8e9ef2e738",
+   "695eff97e4",
+   "4ba2834fe8",
+   "de621a82b4",
+   "73a34e2231",
+   "4d0d0408bc"
+  ]
+ },
+ "chillida": {
+  "drop": [
+   "20979e8216",
+   "33efcb5084",
+   "b66b1e9bfd",
+   "423684d592"
+  ],
+  "order": [
+   "c4532ff6ef",
+   "04ca895700",
+   "ef19c88d73",
+   "9632f40f11",
+   "a31aabf3b5",
+   "252f9b2020"
+  ]
+ },
+ "concha": {
+  "drop": [
+   "6201728dc0",
+   "d094271aba",
+   "86bd484489",
+   "143465647f"
+  ],
+  "order": [
+   "646ffc869b",
+   "3a45eb024e",
+   "5b8ee71d54",
+   "19681f804e",
+   "db901d677f",
+   "166037d3e6"
+  ]
+ },
+ "euskalmuseoa": {
+  "drop": [
+   "652041a2e1",
+   "dece654a1c",
+   "951d43e878",
+   "0716da61de"
+  ],
+  "order": [
+   "ca951e85a9",
+   "53f046b9f2",
+   "790d8ecaab",
+   "2e836c60c0",
+   "f845f36481",
+   "5c64df075e"
+  ]
+ },
+ "f_bardelpuerto": {
+  "drop": [
+   "129112d167",
+   "6c9ba9605c"
+  ],
+  "order": [
+   "da2422d25f",
+   "48d99b3ab1",
+   "9b4def8ee6",
+   "0fc68636cd",
+   "009ea41e6d",
+   "ae947e6db7"
+  ]
+ },
+ "f_canadio": {
+  "drop": []
+ },
+ "f_elglobo": {
+  "drop": []
+ },
+ "f_elkano": {
+  "drop": [
+   "27362dac35"
+  ],
+  "order": [
+   "0f161e874a",
+   "f4ed633c98",
+   "caeb9e6b60"
+  ]
+ },
+ "f_losfueros": {
+  "drop": [
+   "348b931852"
+  ],
+  "order": [
+   "04942adb10",
+   "4e9940dda5",
+   "6094db4e35",
+   "8d175a3729",
+   "9311365b69"
+  ]
+ },
+ "f_nerua": {
+  "drop": [
+   "7e3eebf5f7",
+   "c426b05fd4",
+   "1e7567985e",
+   "e81447216f",
+   "78aa5852e2"
+  ],
+  "order": [
+   "54d40c2539"
+  ]
+ },
+ "f_petritegi": {
+  "drop": [],
+  "order": [
+   "ace4d6532d",
+   "4474c641a2"
+  ]
+ },
+ "f_riojano": {
+  "drop": [],
+  "order": [
+   "ca0af0639b",
+   "1f8b55e791",
+   "207f441b24",
+   "3964bff2d3",
+   "392b63ff8f"
+  ]
+ },
+ "f_urola": {
+  "drop": [
+   "5f7e12087c",
+   "ea4444f7a7",
+   "1c7e3aede6",
+   "4f7be770fb",
+   "7ff244e7b2",
+   "a423c0e687",
+   "7b3c210f5a",
+   "65aec3dec0",
+   "0812377d93"
+  ],
+  "order": [
+   "1d3eab8bbf"
+  ]
+ },
+ "f_vinaensanche": {
+  "drop": []
+ },
+ "faro": {
+  "drop": [
+   "fd3534d104",
+   "d40db84dbe",
+   "4cf484f1e5",
+   "4657ac4eb8"
+  ],
+  "order": [
+   "41fdb41c98",
+   "effa301029",
+   "a4a98bee30",
+   "97aadb7287",
+   "9ca766286b",
+   "44152632bb"
+  ]
+ },
+ "gaztelugatxe": {
+  "drop": [
+   "1bd0e8a13d",
+   "9759756693",
+   "ec297f1a22",
+   "d806c963d0"
+  ],
+  "order": [
+   "4d7172d35f",
+   "631821555e",
+   "6866641986",
+   "2481d183cb",
+   "ef8c182b93",
+   "33a5a99886"
+  ]
+ },
+ "gernika": {
+  "drop": [
+   "24ea644562",
+   "3cf44f12db"
+  ],
+  "order": [
+   "84ec10e09f",
+   "eb5e800f65",
+   "763aeba63c",
+   "7d9282c1d2"
+  ]
+ },
+ "guggenheim": {
+  "drop": [
+   "4396565bfb",
+   "5762f7e915",
+   "f4ae961bf5",
+   "4cdd69602c"
+  ],
+  "order": [
+   "9af703f6c2",
+   "2593d8db69",
+   "67aa2e968c",
+   "d17861acf2",
+   "f54f8da318",
+   "e0bfe12de8"
+  ]
+ },
+ "igueldo": {
+  "drop": [
+   "2eb5b8d3ea",
+   "50dabde316",
+   "b4c293f814",
+   "0fe83446ae"
+  ],
+  "order": [
+   "e4c4a74619",
+   "cd4cfcaa37",
+   "d5c7a56930",
+   "86cae399c9",
+   "b98c9d7f7f"
+  ]
+ },
+ "magdalena": {
+  "drop": [
+   "0ef3d9856e",
+   "cf8fb260a9",
+   "6b763360e5",
+   "ab23fd3607"
+  ],
+  "order": [
+   "49a0030364",
+   "b8ceba6e19",
+   "120f05aa19",
+   "cadd0670a3",
+   "a5750e9f65",
+   "9a45e1b3b3"
+  ]
+ },
+ "mundaka": {
+  "drop": [
+   "dd2293774e",
+   "402ddf46a8",
+   "6e17b60b20",
+   "3a54aef10d",
+   "f4c598ec47"
+  ],
+  "order": [
+   "382af1589f",
+   "c7786c2926",
+   "db80bbbcc6",
+   "197872edfa",
+   "8a789c05e0"
+  ]
+ },
+ "o_bodegon_alejandro": {
+  "drop": [
+   "f863893800"
+  ]
+ },
+ "o_cazenave": {
+  "drop": [
+   "e437d36bb0",
+   "eca26c7ca2"
+  ],
+  "order": [
+   "dbc66194d2",
+   "46ae031c1d",
+   "677279d499",
+   "52a2cf8489"
+  ]
+ },
+ "o_corniche_basque": {
+  "drop": [
+   "20fe823eb6",
+   "554c54657e"
+  ],
+  "order": [
+   "27454ccf3c",
+   "a402a8e9b8",
+   "9bb4461d1e",
+   "3471f888e8"
+  ]
+ },
+ "o_espelette": {
+  "drop": [
+   "c8906090ab"
+  ],
+  "order": [
+   "6c06dfec4c",
+   "1eecee9087",
+   "c9f6adb03b",
+   "7fb46a55a3",
+   "5266d90c07"
+  ]
+ },
+ "o_gaintza": {
+  "drop": [
+   "ff83f6dca5",
+   "5f008f3f1f"
+  ]
+ },
+ "o_kaia_kaipe": {
+  "drop": [
+   "f960b7c41d"
+  ],
+  "order": [
+   "413cc617c1",
+   "19a6962c60",
+   "b21578bb9d",
+   "434bf1625f",
+   "ba42f71697"
+  ]
+ },
+ "o_kursaal": {
+  "drop": [
+   "fa028fd5ec",
+   "d4ac031189",
+   "10fab978bb",
+   "244351fa5c",
+   "fbb61bd80a",
+   "78a0af2d4a"
+  ]
+ },
+ "o_la_grange": {
+  "drop": []
+ },
+ "o_la_table_grave": {
+  "drop": []
+ },
+ "o_leonie": {
+  "drop": [
+   "044f713760"
+  ],
+  "order": [
+   "b6afd68552"
+  ]
+ },
+ "o_maison_adam": {
+  "drop": [],
+  "order": [
+   "eae3ccc536",
+   "490d57d298",
+   "35e8d59e1e"
+  ]
+ },
+ "o_otaegui": {
+  "drop": [
+   "641e0681e5",
+   "8c42bdfa39"
+  ],
+  "order": [
+   "682312ec6e",
+   "820b5d4a3a",
+   "0cddc07ff8",
+   "20f47cd6cf"
+  ]
+ },
+ "o_pasai_donibane": {
+  "drop": [],
+  "order": [
+   "568b33bb0b",
+   "25f9e6b06c",
+   "04e2595679"
+  ]
+ },
+ "o_san_salvador_getaria": {
+  "drop": [
+   "79c079e224"
+  ],
+  "order": [
+   "3e7ac6eb53",
+   "6db497798c",
+   "31a45c30de",
+   "31b7b471b9",
+   "ffb89bf8fc"
+  ]
+ },
+ "o_santa_maria_coro": {
+  "drop": [
+   "38cc71a2a8",
+   "384c9cb798"
+  ],
+  "order": [
+   "c1d4e868d3",
+   "c3c006099f",
+   "01eeaa74ae",
+   "e9fbb41844"
+  ]
+ },
+ "o_txepetxa": {
+  "drop": [
+   "9448b04ec4",
+   "98d9eebbdf",
+   "f6c0d4a3fe"
+  ],
+  "order": [
+   "74923628a2",
+   "9f3ac5df71",
+   "3bc82864ef"
+  ]
+ },
+ "partevieja": {
+  "drop": [
+   "131fe1826e",
+   "966b745c99",
+   "dda218be20",
+   "66bfeb808f",
+   "4c42104576",
+   "a5607f1dde",
+   "677e756ec4",
+   "178d643796"
+  ],
+  "order": [
+   "c6dc5a4577",
+   "e5219ba137"
+  ]
+ },
+ "peine": {
+  "drop": [
+   "3d827d5406",
+   "f82150a91a",
+   "c96dac66e0",
+   "a874dc2300"
+  ],
+  "order": [
+   "f04d6c09d3",
+   "11491307b8",
+   "b6b42ab2ea",
+   "b21d966181",
+   "2e652ed87a",
+   "773d4e9356"
+  ]
+ },
+ "plazanueva": {
+  "drop": [
+   "1d94eb2a28",
+   "983d97e3a6",
+   "6cfc5aa542",
+   "137ac7f84c"
+  ],
+  "order": [
+   "c86012a228",
+   "a581156c0f",
+   "6882866f18",
+   "3e28445504",
+   "f2a573703d",
+   "6dc964a7a1"
+  ]
+ },
+ "puentebizkaia": {
+  "drop": [
+   "493c7a1843",
+   "7cce83a8e7",
+   "9359437fe9",
+   "4fa3f46a40"
+  ],
+  "order": [
+   "6e1bb67a31",
+   "f30bc36041",
+   "3753f66134",
+   "4a8d4e3e32",
+   "d43d495bbe",
+   "dd6efc100e"
+  ]
+ },
+ "santelmo": {
+  "drop": [
+   "0e6348bc57",
+   "da4d21012e",
+   "84147132b9",
+   "f18b361943"
+  ],
+  "order": [
+   "82a6d7b195",
+   "c6e66e6372",
+   "7fd67a9f86",
+   "7e3a584b1a",
+   "006f7f0e12",
+   "81d2ccc049"
+  ]
+ },
+ "santillana": {
+  "drop": [
+   "d4b2b6f626",
+   "66029c5dbe",
+   "032f7ffb0e",
+   "f764039838"
+  ],
+  "order": [
+   "c446ee0b43",
+   "a589b4ee75",
+   "fc7b75726b",
+   "8045038156",
+   "ee5449f185",
+   "985d0859de"
+  ]
+ },
+ "urgull": {
+  "drop": [
+   "e0fd46a967",
+   "5b8d817d84",
+   "72bac8fc82",
+   "3b8c3b4d75"
+  ],
+  "order": [
+   "960cd7f905",
+   "d64a848b3b",
+   "e9ed3e7de7",
+   "6b0c580bb9",
+   "03b7c29766",
+   "23ddc0ef3a"
+  ]
+ },
+ "zumaia": {
+  "drop": [
+   "1a7db969db",
+   "5514b1d0c5",
+   "06d2c9aab5",
+   "d79aec0503"
+  ],
+  "order": [
+   "739df0735a",
+   "57c5bac468",
+   "78d1501e7f",
+   "e09445cdf8",
+   "0d77faebb7",
+   "e9c419a032"
+  ]
+ }
+}

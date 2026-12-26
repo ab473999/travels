@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trip · Travels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="../../app/trip.css">
+  <script>document.documentElement.dataset.theme = localStorage.getItem("travels-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");</script>
+</head>
+<body>
+  <header class="top">
+    <a class="crumb" href="../../" title="All trips"><i data-lucide="arrow-left"></i>Travels</a>
+    <div class="titles">
+      <h1 id="title">Trip</h1>
+      <div class="sub" id="sub"></div>
+    </div>
+    <span class="spacer"></span>
+    <div class="tabs" role="tablist">
+      <button data-view="map" aria-selected="true"><i data-lucide="map"></i>Map</button>
+      <button data-view="plan" aria-selected="false"><i data-lucide="table-2"></i>Plan</button>
+      <button data-view="bookings" aria-selected="false"><i data-lucide="ticket"></i>Bookings</button>
+    </div>
+    <a class="iconbtn" id="sheet" hidden target="_blank" rel="noopener" title="Open the itinerary sheet in Google Drive"><i data-lucide="file-spreadsheet"></i>Sheet</a>
+    <a class="iconbtn round" id="kml" title="Download KML (import into Google My Maps)"><i data-lucide="download"></i></a>
+    <button class="iconbtn round" id="theme" title="Dark mode"></button>
+  </header>
+  <main>
+    <section class="view on" id="v-map">
+      <div class="mapwrap">
+        <div id="map"></div>
+        <div class="legend" id="legend"></div>
+      </div>
+      <div class="strip">
+        <div class="strip-bar">
+          <div class="weeks" id="weeks" role="tablist"></div>
+          <div class="stay-line" id="stays"></div>
+          <span class="spacer"></span>
+          <button id="overview" class="linkbtn"><i data-lucide="maximize-2"></i>Whole trip</button>
+        </div>
+        <div class="strip-days" id="strip"></div>
+      </div>
+    </section>
+    <section class="view" id="v-plan"><div class="page" id="plan"></div></section>
+    <section class="view" id="v-bookings"><div class="page" id="bookings"></div></section>
+  </main>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+  <script src="../../app/trip.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Rebuild a trip after editing its trip.json: coordinates, routes, photos, map data, KML, workbook.
+# Photos are fetched only for places that don't have them yet (see scripts/photos.py).
+# Usage: ./build trips/2027-02-basque-country
+set -euo pipefail
+cd "$(dirname "$0")"
+TRIP="${1:?usage: ./build trips/<trip-folder>}"
+PY=.venv/bin/python
+[[ -x $PY ]] || { python3 -m venv .venv && .venv/bin/pip install -q openpyxl Pillow; }
+$PY scripts/geocode.py "$TRIP"
+$PY scripts/routes.py "$TRIP"
+$PY scripts/photos.py "$TRIP"
+$PY scripts/build.py "$TRIP"
+$PY scripts/sheet.py "$TRIP"

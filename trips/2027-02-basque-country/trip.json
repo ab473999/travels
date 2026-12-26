@@ -1,0 +1,2573 @@
+{
+  "id": "2027-02-basque-country",
+  "title": "Basque Country road trip",
+  "dates": "Thu 18 – Sun 28 Feb 2027",
+  "travelers": 2,
+  "planNote": "Days run Sunday to Saturday like the trip sheets. Colors match the Google Sheet. Click a day's name to see it on the map.",
+  "bookingsNote": "Estimates for 2 people. Statuses and confirmation numbers live in the Google Sheet's Bookings tab; this page shows the plan as built.",
+  "fx": {
+    "usdPerEur": 1.08
+  },
+  "stays": [
+    {
+      "id": "santander",
+      "city": "Santander",
+      "checkin": "2027-02-19",
+      "nights": 2,
+      "booking": "bk_stay_santander",
+      "parking": "Central garages about €16/night",
+      "base": "b_santander",
+      "area": "Centre or El Sardinero"
+    },
+    {
+      "id": "bilbao",
+      "city": "Bilbao",
+      "checkin": "2027-02-21",
+      "nights": 3,
+      "booking": "bk_stay_bilbao",
+      "parking": "Garages about €25/night",
+      "base": "b_bilbao",
+      "area": "Abando / Ensanche"
+    },
+    {
+      "id": "ss",
+      "city": "San Sebastián",
+      "checkin": "2027-02-24",
+      "nights": 4,
+      "booking": "bk_stay_ss",
+      "parking": "Garages about €25–30/night",
+      "base": "b_ss",
+      "area": "Centro, Parte Vieja or Gros"
+    }
+  ],
+  "places": [
+    {
+      "id": "bio",
+      "name": "Bilbao Airport (BIO)",
+      "cat": "transport",
+      "city": "Loiu",
+      "q": "Aeropuerto de Bilbao, Loiu",
+      "short": "BIO airport",
+      "info": "Car rental desks on level 0: Avis, Europcar, Hertz, Enterprise, Sixt.",
+      "photos": {
+        "search": "Bilbao Airport"
+      }
+    },
+    {
+      "id": "b_santander",
+      "name": "Santander",
+      "cat": "base",
+      "city": "Santander",
+      "short": "Santander",
+      "lat": 43.4626,
+      "lon": -3.8049,
+      "info": "Where to look: the centre between Paseo de Pereda and the port is walkable to the restaurants and Centro Botín; El Sardinero is quieter, by the beaches, a 5-minute drive out.",
+      "photos": {
+        "wikidata": "Q12233"
+      }
+    },
+    {
+      "id": "b_bilbao",
+      "name": "Bilbao",
+      "cat": "base",
+      "city": "Bilbao",
+      "short": "Bilbao",
+      "lat": 43.263,
+      "lon": -2.935,
+      "info": "Where to look: Abando and the Ensanche, between the Guggenheim and the Casco Viejo, are central and flat. The Casco Viejo is mostly pedestrian, awkward with a car. The low-emission zone (Mon–Fri 7–20) bans B-label cars.",
+      "photos": {
+        "wikidata": "Q8692"
+      }
+    },
+    {
+      "id": "b_ss",
+      "name": "San Sebastián",
+      "cat": "base",
+      "city": "San Sebastián",
+      "short": "San Sebastián",
+      "lat": 43.3205,
+      "lon": -1.984,
+      "info": "Where to look: Centro and the Parte Vieja put the pintxo bars a few minutes' walk away; Gros, across the river by the Kursaal, is a bit cheaper. Few central hotels have their own parking.",
+      "photos": {
+        "wikidata": "Q10313"
+      }
+    },
+    {
+      "id": "castro",
+      "name": "Castro Urdiales",
+      "cat": "sight",
+      "city": "Castro Urdiales",
+      "q": "Iglesia de Santa María de la Asunción, Castro Urdiales",
+      "short": "Castro Urdiales",
+      "info": "Harbour town on the A-8, 35 min from the airport: Gothic church of Santa María, castle lighthouse."
+    },
+    {
+      "id": "faro",
+      "name": "Faro Santander",
+      "cat": "museum",
+      "city": "Santander",
+      "q": "Paseo de Pereda 9, Santander",
+      "info": "New Banco Santander art centre by David Chipperfield (opened Sept 2026). Mon and Wed–Sun 10–20, closed Tue. €14. Advance booking required. 'Masterworks from the Banco Santander Collection' runs to Mon 22 Feb.",
+      "url": "https://www.farosantander.com/en/home/visit"
+    },
+    {
+      "id": "botin",
+      "name": "Centro Botín",
+      "cat": "museum",
+      "city": "Santander",
+      "q": "Centro Botín, Santander",
+      "info": "Renzo Piano building on the bay. Tue–Fri 10–14 and 16–20, Sat–Sun 10–20, closed Mon. €9 online. Shows: Solange Pessoa (to 28 Mar), Itinerarios XXXI.",
+      "url": "https://www.centrobotin.org/en/visit/"
+    },
+    {
+      "id": "magdalena",
+      "name": "Palacio and peninsula of La Magdalena",
+      "cat": "sight",
+      "city": "Santander",
+      "q": "Palacio de la Magdalena, Santander",
+      "short": "La Magdalena",
+      "info": "Park on the peninsula: the royal summer palace, sea views, then Sardinero beach.",
+      "photos": {
+        "search": "Palacio de la Magdalena"
+      }
+    },
+    {
+      "id": "altamira",
+      "name": "Museo de Altamira",
+      "cat": "museum",
+      "city": "Santillana del Mar",
+      "q": "Museo Nacional y Centro de Investigación de Altamira",
+      "short": "Altamira",
+      "info": "Replica (Neocueva) of the painted cave. Nov–Apr Tue–Sat 9:30–18, Sun 9:30–15, closed Mon. €3, free Sat after 14:00 and Sun. No booking needed in Feb.",
+      "url": "https://www.cultura.gob.es/mnaltamira/visita/horario.html",
+      "photos": {
+        "search": "Museo de Altamira"
+      }
+    },
+    {
+      "id": "capricho",
+      "name": "El Capricho de Gaudí",
+      "cat": "museum",
+      "city": "Comillas",
+      "q": "El Capricho, Comillas",
+      "short": "Comillas",
+      "info": "Daily 10–17 in Feb (last entry 16:30). €7 self-guided, €10 guided (EN tours roughly hourly). Book the guided slot.",
+      "url": "https://www.elcaprichodegaudi.com/horarios-tarifas"
+    },
+    {
+      "id": "santillana",
+      "name": "Santillana del Mar",
+      "cat": "sight",
+      "city": "Santillana del Mar",
+      "q": "Santillana del Mar, Cantabria",
+      "short": "Santillana del Mar",
+      "info": "Medieval village with the Romanesque Colegiata de Santa Juliana."
+    },
+    {
+      "id": "bellasartes",
+      "name": "Museo de Bellas Artes de Bilbao",
+      "cat": "museum",
+      "city": "Bilbao",
+      "q": "Museo de Bellas Artes de Bilbao",
+      "info": "Reopened 6 Oct 2026 with Foster + Partners' Agravitas wing. Mon–Sat 10–19 (weekdays may be 18), Sun 10–15. €12. On Tuesdays only the collection opens (free); Agravitas and shows are closed. Joint ticket with the Guggenheim €20.",
+      "url": "https://www.bilbaomuseoa.eus/en/visit/plan-your-visit/"
+    },
+    {
+      "id": "guggenheim",
+      "name": "Guggenheim Museum Bilbao",
+      "cat": "museum",
+      "city": "Bilbao",
+      "q": "Museo Guggenheim Bilbao",
+      "info": "Tue–Sun 10–19, closed Mon. €15, buy on the official site. On in late Feb: Dan Flavin: Some Light (to 4 Apr), in situ: Zadie Xa (to 11 Apr), the collection. Pipilotti Rist ends Sun 21 Feb.",
+      "url": "https://www.guggenheim-bilbao.eus/en/hours-and-admission"
+    },
+    {
+      "id": "plazanueva",
+      "name": "Plaza Nueva, Casco Viejo",
+      "cat": "food",
+      "city": "Bilbao",
+      "q": "Plaza Nueva, Bilbao",
+      "info": "Pintxo bars: Gure Toki, Café Bar Bilbao, Sorginzulo. Most close Sunday afternoon.",
+      "photos": {
+        "search": "Plaza Nueva"
+      }
+    },
+    {
+      "id": "euskalmuseoa",
+      "name": "Euskal Museoa (Basque Museum)",
+      "cat": "museum",
+      "city": "Bilbao",
+      "q": "Plaza Miguel de Unamuno 4, Bilbao",
+      "info": "Renovated, reopened June 2026. Mon and Wed–Sat 10–19, Sun 10–14, closed Tue. €10, free on Wednesdays.",
+      "url": "https://www.euskalmuseoa.eus/es/visita/horarios-y-tarifas/",
+      "photos": {
+        "search": "Euskal Museoa"
+      }
+    },
+    {
+      "id": "artxanda",
+      "name": "Funicular de Artxanda",
+      "cat": "sight",
+      "city": "Bilbao",
+      "q": "Funicular de Artxanda, Bilbao",
+      "info": "Daily from 7:15 (Sun 8:15) to 22:00. €3.50 one way, €6 return. View over Bilbao.",
+      "url": "https://funicularartxanda.bilbao.eus/en/opening-hours-and-prices/"
+    },
+    {
+      "id": "puentebizkaia",
+      "name": "Puente Bizkaia (Vizcaya Bridge)",
+      "cat": "sight",
+      "city": "Portugalete / Getxo",
+      "q": "Puente de Vizcaya, Portugalete",
+      "info": "UNESCO transporter bridge. Gondola 24 h (€0.60). Top walkway in winter 10–14 and 16–19, €11; lift at half capacity per current notice, so book.",
+      "url": "https://puente-colgante.com/en/tarifas-y-horarios/",
+      "photos": {
+        "search": "Vizcaya Bridge"
+      }
+    },
+    {
+      "id": "gaztelugatxe",
+      "name": "San Juan de Gaztelugatxe",
+      "cat": "sight",
+      "city": "Bermeo",
+      "q": "San Juan de Gaztelugatxe",
+      "short": "Gaztelugatxe",
+      "info": "Islet hermitage, 241 steps; allow about 2.5 h. Free. All of Feb 2026 needed no reservation; the 2027 calendar is not out yet. Skip in a storm.",
+      "url": "https://www.bizkaia.eus/es/gaztelugatxe"
+    },
+    {
+      "id": "bermeo",
+      "name": "Bermeo",
+      "cat": "sight",
+      "city": "Bermeo",
+      "q": "Bermeo, Bizkaia",
+      "short": "Bermeo",
+      "info": "Fishing port."
+    },
+    {
+      "id": "mundaka",
+      "name": "Mundaka",
+      "cat": "sight",
+      "city": "Mundaka",
+      "q": "Mundaka, Bizkaia",
+      "short": "Mundaka",
+      "info": "Surf village at the mouth of the Urdaibai estuary."
+    },
+    {
+      "id": "gernika",
+      "name": "Gernika Peace Museum",
+      "cat": "museum",
+      "city": "Gernika",
+      "q": "Museo de la Paz de Gernika",
+      "short": "Gernika",
+      "info": "Winter: Tue–Fri 10–18, Sat 10–14:30 and 16–18, Sun 10–14:30, closed Mon. €6.50.",
+      "url": "https://www.museodelapaz.eus/en/museum/visit-information/",
+      "photos": {
+        "search": "Museo de la Paz de Gernika"
+      }
+    },
+    {
+      "id": "casajuntas",
+      "name": "Casa de Juntas and the Tree of Gernika",
+      "cat": "sight",
+      "city": "Gernika",
+      "q": "Casa de Juntas de Gernika",
+      "info": "Winter 10–14 and 16–18, free. Closed on plenary days (phone 94 625 11 38).",
+      "photos": {
+        "search": "Casa de Juntas de Gernika"
+      }
+    },
+    {
+      "id": "concha",
+      "name": "La Concha",
+      "cat": "sight",
+      "city": "San Sebastián",
+      "q": "Playa de La Concha, San Sebastián",
+      "info": "The bay promenade, Parte Vieja to Ondarreta.",
+      "photos": {
+        "search": "Playa de La Concha"
+      }
+    },
+    {
+      "id": "peine",
+      "name": "Peine del Viento",
+      "cat": "sight",
+      "city": "San Sebastián",
+      "q": "Peine del Viento, San Sebastián",
+      "info": "Chillida's 'Comb of the Wind' sculptures in the rocks at the west end of the bay."
+    },
+    {
+      "id": "igueldo",
+      "name": "Monte Igueldo funicular",
+      "cat": "sight",
+      "city": "San Sebastián",
+      "q": "Monte Igueldo, Donostia",
+      "info": "Feb 2027 timetable not published; last February it ran daily 11–18 (weekends to 19). €5.50 return. Rides closed in winter.",
+      "url": "https://www.monteigueldo.es/organiza-tu-visita",
+      "photos": {
+        "search": "Funicular de Igueldo"
+      }
+    },
+    {
+      "id": "partevieja",
+      "name": "Parte Vieja",
+      "cat": "food",
+      "city": "San Sebastián",
+      "q": "Plaza de la Constitución, San Sebastián",
+      "info": "Old town pintxo bars: Gandarias (daily), La Cuchara de San Telmo and La Viña (closed Mon), Borda Berri, Txepetxa (anchovies), Bar Sport.",
+      "photos": {
+        "search": "Parte Vieja"
+      }
+    },
+    {
+      "id": "santelmo",
+      "name": "San Telmo Museoa",
+      "cat": "museum",
+      "city": "San Sebastián",
+      "q": "San Telmo Museoa, San Sebastián",
+      "info": "Basque history and Sert's murals in a former convent. Winter Tue–Sun 10–19, closed Mon. €10, free on Tuesdays.",
+      "url": "https://www.santelmomuseoa.eus"
+    },
+    {
+      "id": "urgull",
+      "name": "Monte Urgull",
+      "cat": "sight",
+      "city": "San Sebastián",
+      "q": "Monte Urgull, San Sebastián",
+      "info": "Short climb from the Parte Vieja to the castle and the Sagrado Corazón statue."
+    },
+    {
+      "id": "chillida",
+      "name": "Chillida Leku",
+      "cat": "museum",
+      "city": "Hernani",
+      "q": "Chillida Leku, Hernani",
+      "short": "Chillida Leku",
+      "info": "Eduardo Chillida's sculpture park and farmhouse. Open Fri, Sat, Sun, Mon 10–17 only. €14.",
+      "url": "https://www.museochillidaleku.com/en/visit-us/practical-information/"
+    },
+    {
+      "id": "balenciaga",
+      "name": "Cristóbal Balenciaga Museoa",
+      "cat": "museum",
+      "city": "Getaria",
+      "q": "Cristóbal Balenciaga Museoa, Getaria",
+      "short": "Getaria",
+      "info": "Nov–Feb Wed–Sun 10:30–17, closed Mon–Tue. €14. Timed slots, book at least 4 h ahead.",
+      "url": "https://www.cristobalbalenciagamuseoa.com/en/visit/opening-hours-and-prices/"
+    },
+    {
+      "id": "zumaia",
+      "name": "Zumaia flysch (Itzurun beach)",
+      "cat": "sight",
+      "city": "Zumaia",
+      "q": "Itzurun, Zumaia",
+      "short": "Zumaia",
+      "info": "Layered cliffs of the Basque Coast Geopark; San Telmo hermitage above the beach. Algorri centre is closed; boat trips unconfirmed for Feb.",
+      "photos": {
+        "search": "Itzurun"
+      }
+    },
+    {
+      "id": "hondarribia",
+      "name": "Hondarribia",
+      "cat": "sight",
+      "city": "Hondarribia",
+      "q": "Kale Nagusia, Hondarribia",
+      "short": "Hondarribia",
+      "info": "Walled old town (Kale Nagusia, Plaza de Armas) and the fishermen's quarter."
+    },
+    {
+      "id": "sjdl",
+      "name": "Saint-Jean-de-Luz",
+      "cat": "sight",
+      "city": "Saint-Jean-de-Luz",
+      "q": "Église Saint-Jean-Baptiste, Saint-Jean-de-Luz",
+      "short": "Saint-Jean-de-Luz",
+      "info": "Église Saint-Jean-Baptiste, where Louis XIV married; Maison Adam macarons (winter: Fri–Sun)."
+    },
+    {
+      "id": "bayonne",
+      "name": "Bayonne",
+      "cat": "sight",
+      "city": "Bayonne",
+      "q": "Cathédrale Sainte-Marie de Bayonne",
+      "short": "Bayonne",
+      "info": "Cathedral, Petit Bayonne, Musée Basque (Fri 10–18, €11), Cazenave hot chocolate (Tue–Sat to 19:00)."
+    },
+    {
+      "id": "biarritz",
+      "name": "Biarritz: Rocher de la Vierge",
+      "cat": "sight",
+      "city": "Biarritz",
+      "q": "Rocher de la Vierge, Biarritz",
+      "short": "Biarritz",
+      "info": "Footbridge to the rock, Grande Plage, Hôtel du Palais. Aquarium and Cité de l'Océan open daily to 19:00 in Feb (French school holidays, busy).",
+      "photos": {
+        "search": "Rocher de la Vierge"
+      }
+    },
+    {
+      "id": "f_riojano",
+      "name": "Bodega del Riojano",
+      "cat": "food",
+      "city": "Santander",
+      "q": "Bodega del Riojano, Santander",
+      "info": "Old wine cellar, raciones. Daily 12–16 and 20–24. Book on the website.",
+      "url": "https://www.bodegadelriojano.com"
+    },
+    {
+      "id": "f_conveniente",
+      "name": "La Conveniente",
+      "cat": "food",
+      "city": "Santander",
+      "q": "Calle Gómez Oreña 9, Santander",
+      "info": "Dinner only, about 19–24, closed Sun. No bookings: go early. Anchovies.",
+      "url": "https://www.laconveniente.es"
+    },
+    {
+      "id": "f_canadio",
+      "name": "Cañadío",
+      "cat": "food",
+      "city": "Santander",
+      "q": "Calle Gómez Oreña 15, Santander",
+      "info": "Rabas, chipirones. Mon–Sat 12–24. Book online.",
+      "url": "https://www.grupocanadio.com"
+    },
+    {
+      "id": "f_bardelpuerto",
+      "name": "Bar del Puerto",
+      "cat": "food",
+      "city": "Santander",
+      "q": "Calle Hernán Cortés 63, Santander",
+      "info": "Seafood. Closed Mon; Sun lunch only. Book by phone. About €50–80 pp.",
+      "url": "https://www.bardelpuerto.com"
+    },
+    {
+      "id": "f_elglobo",
+      "name": "El Globo",
+      "cat": "food",
+      "city": "Bilbao",
+      "q": "Diputazio kalea 8, Bilbao",
+      "info": "Pintxos, gratinated txangurro. Open daily (Sun 12–23).",
+      "url": "https://www.barelglobo.es"
+    },
+    {
+      "id": "f_losfueros",
+      "name": "Bar Los Fueros",
+      "cat": "food",
+      "city": "Bilbao",
+      "q": "Foru kalea 6, Bilbao",
+      "info": "Old-school raciones. Closed Tue; 13–15:30 and 20–22:30. Book online.",
+      "url": "https://www.losfueros.com"
+    },
+    {
+      "id": "f_nerua",
+      "name": "Nerua",
+      "cat": "food",
+      "city": "Bilbao",
+      "q": "Nerua, Bilbao",
+      "info": "Michelin-starred, inside the Guggenheim. Closed Mon; lunch Tue–Sun 13–14:30. Muina menu €110. Book via CoverManager.",
+      "url": "https://www.neruaguggenheimbilbao.com/reservas"
+    },
+    {
+      "id": "f_vinaensanche",
+      "name": "La Viña del Ensanche",
+      "cat": "food",
+      "city": "Bilbao",
+      "q": "Diputazio kalea 10, Bilbao",
+      "info": "Ibérico, charcuterie. Tue–Sat 13–15:30 and 20–21:30, closed Sun–Mon. Book online.",
+      "url": "https://www.lavinadelensanche.com"
+    },
+    {
+      "id": "f_nestor",
+      "name": "Bar Nestor",
+      "cat": "food",
+      "city": "San Sebastián",
+      "q": "Bar Nestor, Donostia",
+      "info": "Famous tortilla: one at lunch, one at dinner, about 16 portions. Put your name on the list in person at opening (~12:45). Closed Mon (unconfirmed)."
+    },
+    {
+      "id": "f_lavina",
+      "name": "La Viña",
+      "cat": "food",
+      "city": "San Sebastián",
+      "q": "Calle 31 de Agosto 3, San Sebastián",
+      "info": "Burnt cheesecake. Tue–Sun 10:30–16 and 19–23, closed Mon.",
+      "url": "https://www.lavinarestaurante.com"
+    },
+    {
+      "id": "f_petritegi",
+      "name": "Petritegi cider house",
+      "cat": "food",
+      "city": "Astigarraga",
+      "q": "Petritegi, Astigarraga",
+      "info": "Txotx season from 14 Jan 2027. Dinner Tue–Sat 20–21:30. Menu €44.50. Taxi about €15 each way.",
+      "url": "https://www.petritegi.com/es/menus-reserva"
+    },
+    {
+      "id": "f_gransol",
+      "name": "Bar Gran Sol",
+      "cat": "food",
+      "city": "Hondarribia",
+      "q": "Gran Sol, Hondarribia",
+      "info": "Award-winning pintxos. Lunch only, Tue–Sat (kitchen 12:30–15:30). No bookings.",
+      "url": "https://www.bargransol.com"
+    },
+    {
+      "id": "f_ahpe",
+      "name": "AHPĒ",
+      "cat": "food",
+      "city": "Biarritz",
+      "info": "Bib Gourmand. Tue–Sat 12–14 and 19:30–21:30. Tasting menu €64. Book by phone, +33 6 48 81 49 75.",
+      "lat": 43.472266,
+      "lon": -1.555849
+    },
+    {
+      "id": "f_elkano",
+      "name": "Elkano",
+      "cat": "food",
+      "city": "Getaria",
+      "q": "Herrerieta kalea 2, Getaria",
+      "info": "Whole grilled turbot. Winter: lunch only Mon–Sat 13–15:15, closed Sun. Book on the website or +34 943 14 00 24.",
+      "url": "https://www.restauranteelkano.com/reservas"
+    },
+    {
+      "id": "f_urola",
+      "name": "Casa Urola",
+      "cat": "food",
+      "city": "San Sebastián",
+      "q": "Fermín Calbetón 20, San Sebastián",
+      "info": "Michelin-listed. Closed Tue–Wed; dinner Thu–Sat. Book at least 24 h ahead.",
+      "url": "https://www.casaurolajatetxea.es"
+    },
+    {
+      "id": "o_gandarias",
+      "name": "Gandarias",
+      "cat": "food",
+      "city": "San Sebastián",
+      "address": "Calle 31 de Agosto 23, 20003 Donostia",
+      "lat": 43.32399,
+      "lon": -1.98577,
+      "tip": "Parte Vieja pintxo bar with a dining room, open all day, every day",
+      "info": "Hot and cold pintxos at the bar; Iberian ham, grilled meat and fish in the dining room. Bar 11:00–24:00 daily, dining room from 12:00; closed only 25 Dec and 1 Jan. À la carte about €70–75 pp. Book the dining room online; bar is walk-in.",
+      "url": "https://www.restaurantegandarias.com",
+      "optional": true
+    },
+    {
+      "id": "o_cuchara_san_telmo",
+      "name": "La Cuchara de San Telmo",
+      "cat": "food",
+      "city": "San Sebastián",
+      "address": "Calle 31 de Agosto 28 (entrance on Santa Korda), 20003 Donostia",
+      "lat": 43.3245,
+      "lon": -1.9853,
+      "tip": "Small bar near San Telmo; hot pintxos cooked to order",
+      "info": "Order from the menu or specials board at the counter. Tue 19:30–23:00; Wed–Sun 12:00–15:30 and 19:30–23:00; closed Mon. No booking; tiny, arrive at opening.",
+      "optional": true
+    },
+    {
+      "id": "o_borda_berri",
+      "name": "Borda Berri",
+      "cat": "food",
+      "city": "San Sebastián",
+      "address": "Fermín Calbetón 12, 20003 Donostia",
+      "lat": 43.32348,
+      "lon": -1.98382,
+      "tip": "Hot pintxos made to order; Idiazabal risotto and pork rib are the classics",
+      "info": "Order at the bar: Idiazabal cheese risotto, beef cheek, pork rib, kokotxas. About €25 pp without drinks. No booking. Opening hours not confirmed; one listing gives 12:30–15:30 and 19:30–23:00, Sun evening closed.",
+      "optional": true
+    },
+    {
+      "id": "o_txepetxa",
+      "name": "Bar Txepetxa",
+      "cat": "food",
+      "city": "San Sebastián",
+      "address": "Calle Pescadería 5, 20003 Donostia",
+      "lat": 43.32377,
+      "lon": -1.98398,
+      "tip": "Anchovy specialist: marinated anchovies on toast with a choice of toppings",
+      "info": "Anchovy pintxos: jardinera (peppers and onion), spider-crab cream, sea urchin roe, black olive. Tue 19:00–23:00; Wed–Sat 12:00–15:00 and 19:00–23:00; Sun 12:00–15:00; closed Mon. Counter service, no booking.",
+      "url": "https://bartxepetxa.es",
+      "optional": true
+    },
+    {
+      "id": "o_bodegon_alejandro",
+      "name": "Bodegón Alejandro",
+      "cat": "food",
+      "city": "San Sebastián",
+      "address": "Fermín Calbetón 4, 20003 Donostia",
+      "lat": 43.32358,
+      "lon": -1.98338,
+      "tip": "Sit-down Basque cooking in a Parte Vieja cellar; à la carte or tasting menu",
+      "info": "Fried anchovies, cod pil-pil, Iberian pork; warm pistachio soufflé. Open daily 13:00–15:00 and 20:00–22:00. Michelin-listed, €€€. Book online or on +34 943 427 158.",
+      "url": "https://www.bodegonalejandro.com",
+      "optional": true
+    },
+    {
+      "id": "o_ganbara",
+      "name": "Ganbara",
+      "cat": "food",
+      "city": "San Sebastián",
+      "address": "San Jerónimo 21, 20003 Donostia",
+      "lat": 43.3234,
+      "lon": -1.98553,
+      "tip": "Old-town pintxo bar known for seasonal wild mushrooms",
+      "info": "Sautéed wild mushrooms (setas), spider-crab tartlet. Tue–Sat 12:30–15:30 and 19:00–22:30; closed Sun and Mon. Michelin-listed, €. Bar is walk-in.",
+      "url": "https://www.ganbarajatetxea.com",
+      "optional": true
+    },
+    {
+      "id": "o_otaegui",
+      "name": "Casa Otaegui",
+      "cat": "food",
+      "city": "San Sebastián",
+      "address": "Narrika 15, 20003 Donostia",
+      "lat": 43.32318,
+      "lon": -1.98417,
+      "tip": "The city's oldest pastry shop (1886); home of the pantxineta",
+      "info": "Pantxineta: puff pastry, custard and toasted almonds. Also branches at San Martín 30 and Matia 3. Hours not confirmed; third-party listings give Mon–Sat about 09:00–20:00, Sun morning.",
+      "url": "https://www.pasteleriaotaegui.com",
+      "optional": true
+    },
+    {
+      "id": "o_zapiain",
+      "name": "Zapiain Sagardotegia",
+      "cat": "food",
+      "city": "Astigarraga",
+      "address": "Kale Nagusia 96, 20115 Astigarraga",
+      "lat": 43.28194,
+      "lon": -1.94246,
+      "tip": "Cider house alternative to Petritegi; txotx season runs through February",
+      "info": "Set cider-house menu with cider from the barrel (cod omelette, fried cod with peppers, txuleta, cheese with walnuts). 2026 season 22 Jan–30 Apr: dinner Mon–Fri at 20:00 or 21:00, lunch Fri only, closed Sat–Sun. 2027 dates not yet published. Book online or +34 943 330 033; about €40–50 pp.",
+      "url": "https://www.zapiain.eus",
+      "optional": true
+    },
+    {
+      "id": "o_gaintza",
+      "name": "Gaintza (txakoli winery)",
+      "cat": "food",
+      "city": "Getaria",
+      "address": "Barrio Akerregi 105, 20808 Getaria",
+      "lat": 43.30272,
+      "lon": -2.20969,
+      "tip": "Family txakoli winery above Getaria; Saturday-morning visit fits the 27 Feb plan",
+      "info": "Guided visit 90 min with 3 txakolis and 3 pintxos, €25. Tue–Sat 11:30 except public holidays; winery closed 15 Dec–15 Jan. Booking required (WhatsApp +34 943 14 00 32 or web form), minimum 2 people.",
+      "url": "https://www.gaintza.com",
+      "optional": true
+    },
+    {
+      "id": "o_kaia_kaipe",
+      "name": "Kaia Kaipe",
+      "cat": "food",
+      "city": "Getaria",
+      "address": "General Arnao 4, 20808 Getaria",
+      "lat": 43.30468,
+      "lon": -2.20333,
+      "tip": "Harbour-view seafood grill (since 1962); alternative to Elkano for lunch",
+      "info": "Grilled turbot for two, prawns, fish from the street grill; large wine cellar. Sept–May: lunch 13:00–15:30 daily except Tue; dinner Fri–Sat 20:00–22:30. Michelin-listed, €€€. Book online with card guarantee; €50 pp charge for cancellations under 24 h.",
+      "url": "https://www.kaia-kaipe.com",
+      "optional": true
+    },
+    {
+      "id": "o_maison_adam",
+      "name": "Maison Adam",
+      "cat": "food",
+      "city": "Saint-Jean-de-Luz",
+      "address": "6 place Louis XIV, 64500 Saint-Jean-de-Luz",
+      "lat": 43.38806,
+      "lon": -1.66392,
+      "tip": "Macarons made to a 1660 recipe, plus gâteau basque, on the main square",
+      "info": "Almond macarons and gâteau basque (cream or black cherry). Second shop at 49 rue Gambetta. One guide lists daily 10:00–19:30; not confirmed by the shop.",
+      "url": "https://www.maisonadam.fr",
+      "optional": true
+    },
+    {
+      "id": "o_cazenave",
+      "name": "Chocolat Cazenave",
+      "cat": "food",
+      "city": "Bayonne",
+      "address": "19 rue Port-Neuf, 64100 Bayonne",
+      "lat": 43.49227,
+      "lon": -1.47562,
+      "tip": "Arcaded chocolate shop and tea room; frothy hot chocolate with buttered toast",
+      "info": "Order the chocolat mousseux with toast. 2026 hours 09:15–12:00 and 14:00–19:00, Tue–Sat; Mon closed except in school holidays. Closed at lunchtime. Bars from €7.50/100 g.",
+      "url": "https://www.chocolats-bayonne-cazenave.fr",
+      "optional": true
+    },
+    {
+      "id": "o_leonie",
+      "name": "Léonie",
+      "cat": "food",
+      "city": "Biarritz",
+      "address": "7 avenue Larochefoucauld, 64200 Biarritz",
+      "lat": 43.48288,
+      "lon": -1.54423,
+      "tip": "Neighbourhood bistro; French classics with Basque produce, chalkboard menu",
+      "info": "Lunch and dinner Thu–Mon (12:00–13:30, 19:30–21:30); closed Tue and Wed. Weekday lunch €17 main, €22 main and dessert (Dec 2026). Michelin-listed, €€. Book by phone 05 59 41 01 26.",
+      "url": "https://www.restaurant-biarritz-leonie.com",
+      "optional": true
+    },
+    {
+      "id": "o_la_grange",
+      "name": "La Grange",
+      "cat": "food",
+      "city": "Bayonne",
+      "address": "26 quai Galuperie, 64100 Bayonne",
+      "lat": 43.49061,
+      "lon": -1.47398,
+      "tip": "Riverside restaurant under the Petit Bayonne arcades on the Nive",
+      "info": "Traditional cooking with Basque touches; lunch formula and set menus. Tue–Sat 12:00–13:30 and 19:30–21:30; closed Sun and Mon. Michelin-listed, €€. Book on +33 5 59 46 17 84.",
+      "url": "https://www.lagrange-bayonne.fr",
+      "optional": true
+    },
+    {
+      "id": "o_la_table_grave",
+      "name": "La Table – Sébastien Gravé",
+      "cat": "food",
+      "city": "Bayonne",
+      "address": "21 quai Amiral Dubourdieu, 64100 Bayonne",
+      "lat": 43.49171,
+      "lon": -1.47455,
+      "tip": "Chef's bistro on the Nive: counter, shared table or a table in the kitchen",
+      "info": "Local produce, e.g. Saint-Jean-de-Luz hake, Basque trout; à la carte, tasting and lunch menus. Wed–Sat 12:00–14:00 and 19:00–22:00; closed Sun–Tue. Michelin-listed, €€. Book online or +33 5 59 46 14 94. February closure not stated.",
+      "url": "https://latable-sebastiengrave.fr",
+      "optional": true
+    },
+    {
+      "id": "o_pasai_donibane",
+      "name": "Pasai Donibane",
+      "cat": "sight",
+      "city": "Pasaia",
+      "address": "Santiago plaza, 20110 Pasaia",
+      "lat": 43.32721,
+      "lon": -1.92008,
+      "tip": "One-street fishing village on the Pasaia inlet; cross by small ferry from San Pedro",
+      "info": "Walk Donibane kalea to the square. The motora ferry from Pasai San Pedro runs all year, about 06:30–23:00 (later Fri–Sat), about €1.85. Victor Hugo's house is closed to the public; tourist office at Donibane 1. Pairs with Albaola across the water.",
+      "optional": true
+    },
+    {
+      "id": "o_miramar",
+      "name": "Miramar Palace and gardens",
+      "cat": "sight",
+      "city": "San Sebastián",
+      "address": "Paseo de Miraconcha 48, 20007 Donostia",
+      "lat": 43.31455,
+      "lon": -1.99772,
+      "tip": "1893 royal summer palace; lawns above La Concha with a view across the bay",
+      "info": "Built for Queen María Cristina, architect Selden Wornum. Gardens free; palace interior used for events and courses. Garden hours not confirmed.",
+      "url": "https://sansebastianturismoa.eus/en/to-do/culture-art-architecture/mansions-and-castles/miramar-palace",
+      "optional": true
+    },
+    {
+      "id": "o_santa_maria_coro",
+      "name": "Basílica de Santa María del Coro",
+      "cat": "sight",
+      "city": "San Sebastián",
+      "address": "Calle 31 de Agosto 46, 20003 Donostia",
+      "lat": 43.32397,
+      "lon": -1.98672,
+      "tip": "18th-century Baroque basilica at the foot of Monte Urgull, facing the Buen Pastor",
+      "info": "Carved Baroque portal; look back down Calle Mayor to the cathedral. Daily 10:00–13:00 and 16:00–19:00 (tourist office gives slightly different times). No fee listed.",
+      "optional": true
+    },
+    {
+      "id": "o_kursaal",
+      "name": "Kursaal and Zurriola beach",
+      "cat": "sight",
+      "city": "San Sebastián",
+      "address": "Avenida de Zurriola 1, 20002 Donostia",
+      "lat": 43.32442,
+      "lon": -1.97849,
+      "tip": "Moneo's two glass cubes (1999) at the river mouth, next to the surf beach",
+      "info": "Walk the Zurriola promenade from the Kursaal to Sagüés. Building is a congress centre and auditorium; outside is free to see.",
+      "url": "https://www.kursaal.eus",
+      "optional": true
+    },
+    {
+      "id": "o_guadalupe_jaizkibel",
+      "name": "Santuario de Guadalupe (Jaizkibel)",
+      "cat": "sight",
+      "city": "Hondarribia",
+      "address": "Gornutz-Montaña auzoa 26, GI-3440, 20280 Hondarribia",
+      "lat": 43.36695,
+      "lon": -1.82098,
+      "tip": "Hilltop sanctuary above Hondarribia; view over Txingudi bay and the Bidasoa",
+      "info": "Drive up from Hondarribia on the GI-3440 Jaizkibel road; car park by the church. Can continue along Jaizkibel to Pasaia. Church opening hours not confirmed.",
+      "optional": true
+    },
+    {
+      "id": "o_corniche_basque",
+      "name": "Corniche basque (Route de la Corniche)",
+      "cat": "sight",
+      "city": "Urrugne",
+      "address": "Route de la Corniche (D912), 64700 Hendaye",
+      "lat": 43.37758,
+      "lon": -1.73884,
+      "tip": "Cliff road between Socoa and Hendaye over layered flysch; scenic drive",
+      "info": "About 10 km of road along the cliffs, ending by Abbadia and the Deux Jumeaux rocks. The old coastal footpath here is closed for good (cliff collapse); the GR 8 is rerouted inland. Road open to cars as of the latest sources (2024 trial closure only).",
+      "url": "https://saint-jean-de-luz.com/en/sit/la-corniche-basque/",
+      "optional": true
+    },
+    {
+      "id": "o_fort_socoa",
+      "name": "Fort de Socoa",
+      "cat": "sight",
+      "city": "Ciboure",
+      "address": "Port de Socoa, 64500 Ciboure",
+      "lat": 43.39605,
+      "lon": -1.68347,
+      "tip": "17th-century fort and breakwater across the bay from Saint-Jean-de-Luz",
+      "info": "Begun 1627, remodelled by Vauban. Free, open all year; access to the foot of the fort and the breakwater (interior not confirmed). Walk from Ciboure port along Socoa beach.",
+      "url": "https://www.tourisme64.com/en/activities/ciboure/PCUAQU064FS000PW-fort-de-socoa/",
+      "optional": true
+    },
+    {
+      "id": "o_guethary",
+      "name": "Guéthary port",
+      "cat": "sight",
+      "city": "Guéthary",
+      "address": "Chemin du Port, 64210 Guéthary",
+      "lat": 43.42614,
+      "lon": -1.61004,
+      "tip": "Small fishing port and surf village between Saint-Jean-de-Luz and Biarritz",
+      "info": "Walk the port, the Terrasse and Cenitz hill (viewpoint over winter swell). Tourist-office loop 'Flânerie dans Guéthary' is 3.5 km, about 2 h.",
+      "optional": true
+    },
+    {
+      "id": "o_espelette",
+      "name": "Espelette (Château des barons d'Ezpeleta)",
+      "cat": "sight",
+      "city": "Espelette",
+      "address": "145 Karrika Nagusia, 64250 Espelette",
+      "lat": 43.3402,
+      "lon": -1.44594,
+      "tip": "Inland village of red-shuttered houses; home of the Espelette pepper",
+      "info": "The château holds the town hall, tourist office and free exhibitions (pepper and local history); open daily all year, about 09:00–12:30 and 14:00–17:30 (hours vary by source). Pepper strings are hung late Aug–Oct, so few in February. About 17 km south of Bayonne in a straight line.",
+      "url": "https://www.en-pays-basque.fr/en/visit/chateau-des-barons-dezpeleta/",
+      "optional": true
+    },
+    {
+      "id": "o_phare_biarritz",
+      "name": "Phare de Biarritz",
+      "cat": "sight",
+      "city": "Biarritz",
+      "address": "Esplanade Elisabeth II, 64200 Biarritz",
+      "lat": 43.49377,
+      "lon": -1.5539,
+      "tip": "Climb 248 steps up the lighthouse (73 m above the sea) for a view of the coast",
+      "info": "Jan–Apr: Sat–Sun 14:00–17:00, daily 14:00–17:00 in school holidays (zone A winter holidays 13 Feb–1 Mar 2027, so open daily during the trip). Last entry 30 min before closing; may close in strong wind. €5.",
+      "url": "https://www.tourisme64.com/activites/biarritz/PCUAQU064FS0000F-phare-de-biarritz/",
+      "optional": true
+    },
+    {
+      "id": "o_cote_des_basques",
+      "name": "Plage de la Côte des Basques",
+      "cat": "sight",
+      "city": "Biarritz",
+      "address": "Plage de la Côte des Basques, 64200 Biarritz",
+      "lat": 43.4749,
+      "lon": -1.56882,
+      "tip": "Cliff-backed surf beach; clifftop promenade for the sunset",
+      "info": "Park on top of the cliff. At high tide waves reach the sea wall and the sand disappears; no lifeguards in winter. Villa Belza stands on the rocks at the end of the promenade.",
+      "optional": true
+    },
+    {
+      "id": "o_san_salvador_getaria",
+      "name": "Iglesia de San Salvador",
+      "cat": "sight",
+      "city": "Getaria",
+      "address": "Kale Nagusia 39, 20808 Getaria",
+      "lat": 43.30447,
+      "lon": -2.20345,
+      "tip": "Gothic church with a sloping wooden floor; a passage under it leads to the port",
+      "info": "Unusual trapezoid plan and sloping nave floor. Opening hours not confirmed; one source says daily from 09:30 until the evening Mass.",
+      "optional": true
+    },
+    {
+      "id": "o_san_anton_getaria",
+      "name": "Monte San Antón (Ratón de Getaria)",
+      "cat": "sight",
+      "city": "Getaria",
+      "address": "San Anton Parkea, 20808 Getaria",
+      "lat": 43.31041,
+      "lon": -2.20122,
+      "tip": "Short car-free walk up Getaria's 'mouse' headland to the lighthouse",
+      "info": "About 2 km round trip, about 100 m climb, 45–60 min from the port. Lighthouse itself not open; viewpoints around it.",
+      "optional": true
+    },
+    {
+      "id": "o_musee_basque",
+      "name": "Musée Basque et de l'histoire de Bayonne",
+      "cat": "museum",
+      "city": "Bayonne",
+      "address": "37 quai des Corsaires, 64100 Bayonne",
+      "lat": 43.49109,
+      "lon": -1.4738,
+      "tip": "Basque culture and Bayonne history, on the Nive quay in Petit Bayonne",
+      "info": "Tue, Wed, Fri–Sun 10:00–18:00; Thu 13:00–20:00 (free 18:00–20:00); closed Mon and public holidays. €11; first Sunday of the month free. Full ticket gives reduced entry to Musée Bonnat-Helleu within a week.",
+      "url": "https://www.musee-basque.com",
+      "optional": true
+    },
+    {
+      "id": "o_bonnat_helleu",
+      "name": "Musée Bonnat-Helleu",
+      "cat": "museum",
+      "city": "Bayonne",
+      "address": "5 rue Jacques-Laffitte, 64100 Bayonne",
+      "lat": 43.49189,
+      "lon": -1.4722,
+      "tip": "Bayonne's fine-art museum, reopened Nov 2025 after about 15 years' closure",
+      "info": "Paintings, drawings, sculpture, decorative arts. Nov–Apr: Mon, Wed, Thu, Sat, Sun 10:00–18:00; Fri 12:00–20:00; closed Tue. €11 (+€3 during temporary shows); first Sunday free.",
+      "url": "https://mbh.bayonne.fr",
+      "optional": true
+    },
+    {
+      "id": "o_abbadia",
+      "name": "Château-Observatoire Abbadia",
+      "cat": "museum",
+      "city": "Hendaye",
+      "address": "Route de la Corniche, 64700 Hendaye",
+      "lat": 43.37743,
+      "lon": -1.74924,
+      "tip": "19th-century neo-Gothic castle and observatory on the cliffs at Hendaye",
+      "info": "Built 1864–1879 for explorer Antoine d'Abbadie. Guided or self-guided visits; booking required. 2026 prices €11.50 self-guided, €12.90 guided. Open all year after a January closure (2026 season from 27 Jan); February hours not confirmed. Parking 10 min walk.",
+      "url": "https://www.chateau-abbadia.fr",
+      "optional": true
+    },
+    {
+      "id": "o_albaola",
+      "name": "Albaola Itsas Kultur Faktoria",
+      "cat": "museum",
+      "city": "Pasaia",
+      "address": "Ondartxo ibilbidea 1, 20110 Pasai San Pedro",
+      "lat": 43.3292,
+      "lon": -1.92594,
+      "tip": "Shipyard rebuilding the 16th-century Basque whaling ship San Juan",
+      "info": "Winter hours (Sept–June): Tue and Sun 10:00–14:00; Wed–Sat 10:00–14:00 and 15:00–18:00; closed Mon. €10; with 30-min guided visit €14 (book by email or +34 943 39 24 26).",
+      "url": "https://albaola.org",
+      "optional": true
+    },
+    {
+      "id": "o_aquarium",
+      "name": "Aquarium Donostia",
+      "cat": "museum",
+      "city": "San Sebastián",
+      "address": "Plaza Carlos Blasco de Imaz 1, 20003 Donostia",
+      "lat": 43.3229,
+      "lon": -1.99212,
+      "tip": "Aquarium at the end of the fishing harbour, under Monte Urgull",
+      "info": "Winter: Tue–Fri 10:00–19:00; Sat–Sun and holidays 10:00–20:00; closed Mon (except bridge days). Last entry 60 min before closing. Adults €16.",
+      "url": "https://www.aquariumss.com",
+      "optional": true
+    },
+    {
+      "id": "f_alfredo",
+      "name": "Marisquería Alfredo",
+      "cat": "food",
+      "city": "Castro Urdiales",
+      "address": "Calle Santa María 2, 39700 Castro Urdiales",
+      "lat": 43.38402,
+      "lon": -3.2169,
+      "tip": "Seafood restaurant on the fishing port, open all day; pick fish from the display",
+      "info": "Seafood and fish: zamburiñas, stuffed scallop, octopus, fish of the day. Open daily 10:30–24 (own site). Book by phone +34 942 86 36 43. Prices not published.",
+      "url": "https://marisqueriaalfredo.com"
+    },
+    {
+      "id": "f_asador_el_puerto",
+      "name": "Asador El Puerto",
+      "cat": "food",
+      "city": "Castro Urdiales",
+      "address": "Calle Santa María s/n, 39700 Castro Urdiales",
+      "lat": 43.38398,
+      "lon": -3.216,
+      "tip": "Fish, seafood rice and harbour views, next door to Alfredo",
+      "info": "Grilled fish, seafood rice, lobster salad, scorpion-fish pâté. Fri 13–15:30; closed Tue. Book by phone +34 649 09 74 86 (10–13). Reviews: about €50 pp.",
+      "url": "http://www.asadorelpuerto.com",
+      "optional": true
+    },
+    {
+      "id": "f_el_remedio",
+      "name": "El Remedio",
+      "cat": "food",
+      "city": "Ruiloba",
+      "address": "Barrio Liandres s/n, 39527 Ruiloba",
+      "lat": 43.39188,
+      "lon": -4.26192,
+      "tip": "Michelin-listed, by a church on the cliffs 10 min east of Comillas, towards Santillana",
+      "info": "Traditional Cantabrian cooking; menu changes daily. Morcilla flan with Tresgallo cheese; fish of the day off the menu. Sat 13–15:30; closed Mon. Starters €15–28, mains €19–28. Book online or +34 942 107 813.",
+      "url": "https://restauranteelremedio.com"
+    },
+    {
+      "id": "f_gurea",
+      "name": "Restaurante Gurea",
+      "cat": "food",
+      "city": "Comillas",
+      "address": "Calle Ignacio Fernández de Castro 11, 39520 Comillas",
+      "lat": 43.38706,
+      "lon": -4.28916,
+      "tip": "Basque-Cantabrian cooking in town, a 5-minute walk from El Capricho",
+      "info": "Cocido montañés €18, cod with tomato, cachopo; mains €22–30. Hours not published (undated blog: daily 11–16:30 and 19:30–23:30). February opening unconfirmed: call +34 942 72 24 46.",
+      "url": "https://restaurantegurea.com",
+      "optional": true
+    },
+    {
+      "id": "f_1000_kolorau",
+      "name": "1000 Kolorau",
+      "cat": "food",
+      "city": "Gernika",
+      "address": "San Juan Ibarra plaza 9, 48300 Gernika-Lumo",
+      "lat": 43.31721,
+      "lon": -2.67783,
+      "tip": "Fish and grill on a square 250 m from the Peace Museum",
+      "info": "Grilled fish, lobster rice, seafood salad, tuna tartare. Restaurant Mon and Wed–Sun 13–16; closed Tue. Book on the website at least a day ahead, or +34 946 257 619. The menú del día can't be booked.",
+      "url": "https://1000kolorau.com"
+    },
+    {
+      "id": "f_zallo_barri",
+      "name": "Zallo Barri",
+      "cat": "food",
+      "city": "Gernika",
+      "address": "Juan Kaltzada kalea 79, 48300 Gernika-Lumo",
+      "lat": 43.30837,
+      "lon": -2.68007,
+      "tip": "Family restaurant since 1975 with a weekday set lunch; 10-minute walk to the museum",
+      "info": "Basque cooking: hake, cod, beef. Weekday lunch menu about €17 (Dec 2026 review); also à la carte. Lunch daily 13–15:30 (Google listing). Book on +34 946 25 18 00.",
+      "url": "https://www.zallobarri.com",
+      "optional": true
+    },
+    {
+      "id": "o_casa_lita",
+      "name": "Casa Lita",
+      "cat": "food",
+      "city": "Santander",
+      "address": "Paseo de Pereda 37, 39004 Santander",
+      "lat": 43.46261,
+      "lon": -3.79733,
+      "tip": "Large pintxo bar facing the bay at Puertochico, about 300 pintxos a day",
+      "info": "Cold and hot pintxos, Santoña anchovies. Closed Mon and Sun afternoon. No bookings.",
+      "url": "https://www.casalita.es",
+      "optional": true
+    },
+    {
+      "id": "o_agua_salada",
+      "name": "Agua Salada",
+      "cat": "food",
+      "city": "Santander",
+      "address": "Calle San Simón 2, 39003 Santander",
+      "lat": 43.46421,
+      "lon": -3.80257,
+      "tip": "Michelin Bib Gourmand bistro: Cantabrian base with Asian and Latin touches",
+      "info": "Half portions available. Wed–Sat 13:30–16 and 20:30–23, Sun 13:30–16 and 20:30–22:30; closed Mon–Tue. Book on CoverManager.",
+      "url": "https://restaurante.covermanager.com/restaurante-agua-salada",
+      "optional": true
+    },
+    {
+      "id": "o_mercado_esperanza",
+      "name": "Mercado de la Esperanza",
+      "cat": "food",
+      "city": "Santander",
+      "address": "Plaza de la Esperanza, 39002 Santander",
+      "lat": 43.46279,
+      "lon": -3.80998,
+      "tip": "Santander's central food market, with fish and seafood stalls",
+      "info": "Mon–Wed and Sat 8–14; Thu–Fri 8–14 and 17–19:30; closed Sun. Free.",
+      "optional": true
+    },
+    {
+      "id": "o_casa_quevedo",
+      "name": "Casa Quevedo",
+      "cat": "food",
+      "city": "Santillana del Mar",
+      "address": "Calle del Río 8, 39330 Santillana del Mar",
+      "lat": 43.39157,
+      "lon": -4.10622,
+      "tip": "Glass of fresh milk with sponge cake, the Santillana custom; sobaos and quesadas",
+      "info": "Bakery shop near the Colegiata. Milk and bizcocho under €2 (Escapada Rural). Daily 9–21 per Google listing; winter hours unconfirmed.",
+      "optional": true
+    },
+    {
+      "id": "o_gure_toki",
+      "name": "Gure Toki",
+      "cat": "food",
+      "city": "Bilbao",
+      "address": "Plaza Nueva 12, 48005 Bilbao",
+      "lat": 43.25939,
+      "lon": -2.92231,
+      "tip": "Prize-winning pintxo bar on Plaza Nueva; open Monday, closed Wednesday",
+      "info": "Best pintxo bar at the Euskadi–Navarra pintxo championship 2016. Mon–Tue and Thu–Sat 10–23, Sun 10–16; closed Wed. Bookings by phone +34 944 15 80 37.",
+      "optional": true
+    },
+    {
+      "id": "o_cafe_bar_bilbao",
+      "name": "Café Bar Bilbao",
+      "cat": "food",
+      "city": "Bilbao",
+      "address": "Plaza Nueva 6, 48005 Bilbao",
+      "lat": 43.25874,
+      "lon": -2.92252,
+      "tip": "Café-bar under the Plaza Nueva arcades; cod pil-pil and beef-cheek pintxos",
+      "info": "Pintxos: cod al pil-pil, carrilleras, tuna; txakoli. Tue–Thu 10:30–23:30, Fri–Sat 10:30–24, Sun 13:30–23; closed Mon (Gastroranking). Other listings give different hours.",
+      "optional": true
+    },
+    {
+      "id": "o_sorginzulo",
+      "name": "Sorginzulo",
+      "cat": "food",
+      "city": "Bilbao",
+      "address": "Plaza Nueva 12, 48005 Bilbao",
+      "lat": 43.25936,
+      "lon": -2.92226,
+      "tip": "Pintxo bar with a long prize list: tortilla, rabas, cod croquettes",
+      "info": "Repsol Solete 2025. Tortilla, rabas, croquetas, foie and carrillera pintxos. Mon–Sat 9:30–22:30, Sun 10–15:30 (listing). Second bar at No. 10.",
+      "url": "https://sorginzulo.com",
+      "optional": true
+    },
+    {
+      "id": "o_bistro_guggenheim",
+      "name": "Bistró Guggenheim Bilbao",
+      "cat": "food",
+      "city": "Bilbao",
+      "address": "Abandoibarra etorbidea 2, 48009 Bilbao",
+      "lat": 43.26857,
+      "lon": -2.93429,
+      "tip": "Cheaper sit-down lunch inside the Guggenheim building, Basque dishes",
+      "info": "Menu €31.40 (starter, main, dessert, bread, water); express €25.20; tasting €45.30. Lunch daily 13–15:30; dinner Fri–Sat 20–21:30. Book online or +34 944 239 333.",
+      "url": "https://www.bistroguggenheimbilbao.com",
+      "optional": true
+    },
+    {
+      "id": "o_cafe_iruna",
+      "name": "Café Iruña",
+      "cat": "food",
+      "city": "Bilbao",
+      "address": "Colón de Larreátegui 13, 48001 Bilbao",
+      "lat": 43.26246,
+      "lon": -2.92809,
+      "tip": "Café from 1903 with Mudéjar-style tiles and painted ceilings, by the Albia gardens",
+      "info": "Coffee and pintxos; grilled lamb pintxo moruno (per guides). Weekday menu €23.80. Mon–Thu 9–23, Fri 9–24, Sat 11–24, Sun 11–23.",
+      "url": "https://www.cafeirunabilbao.net",
+      "optional": true
+    },
+    {
+      "id": "o_arrese",
+      "name": "Pastelería Arrese",
+      "cat": "food",
+      "city": "Bilbao",
+      "address": "Gran Vía 24, 48001 Bilbao",
+      "lat": 43.26241,
+      "lon": -2.93138,
+      "tip": "Bilbao pastry shop since 1852: bollo de mantequilla, palmeras, truffles",
+      "info": "Bollo de mantequilla, chocolate palmera, pantxineta, truffles. Mon–Sat 9–21; Sun 9–15 and 17–20:30. Also at Fueros 2, by the old town.",
+      "url": "https://www.arrese.biz",
+      "optional": true
+    },
+    {
+      "id": "o_mercado_ribera",
+      "name": "Mercado de la Ribera",
+      "cat": "food",
+      "city": "Bilbao",
+      "address": "Erribera kalea s/n, 48005 Bilbao",
+      "lat": 43.25555,
+      "lon": -2.92434,
+      "tip": "Big covered market on the river at the edge of the old town; pintxo bars downstairs",
+      "info": "More than 40 stalls. Open Mon–Sat; stall hours vary; stalls closed Sun. Ground-floor pintxo bars keep their own hours.",
+      "url": "https://www.mercadodelaribera.biz",
+      "optional": true
+    },
+    {
+      "id": "o_itxas_bide",
+      "name": "Itxas Bide Taberna",
+      "cat": "food",
+      "city": "Getxo",
+      "address": "Ereaga kaia 20, 48991 Getxo",
+      "lat": 43.34896,
+      "lon": -3.01448,
+      "tip": "Bar in Algorta's old port known for its crunchy Idiazabal cheese croquette",
+      "info": "Pintxos at the bar; separate grilled-fish restaurant upstairs. Daily 9–23 (Google listing). Busy at weekends.",
+      "optional": true
+    },
+    {
+      "id": "o_zubizuri",
+      "name": "Zubizuri",
+      "cat": "sight",
+      "city": "Bilbao",
+      "address": "Paseo Campo Volantín, 48007 Bilbao",
+      "lat": 43.26632,
+      "lon": -2.9278,
+      "tip": "Calatrava's white footbridge (1997) over the river, linking Campo Volantín and Uribitarte",
+      "info": "Free, always open. Glass-brick deck is slippery when wet. About 10 min walk from the Guggenheim along the river.",
+      "optional": true
+    },
+    {
+      "id": "o_puerto_viejo_algorta",
+      "name": "Puerto Viejo de Algorta",
+      "cat": "sight",
+      "city": "Getxo",
+      "address": "Portu Zaharra, 48993 Getxo",
+      "lat": 43.35012,
+      "lon": -3.01423,
+      "tip": "Old fishing quarter of stepped lanes above the Abra bay; sunset views",
+      "info": "Free. Usategi park viewpoint, Riberamune wall, fishermen's sculptures. From Puente Bizkaia walk the Grandes Villas promenade (about 3 km) or take Metro L1 to Algorta.",
+      "optional": true
+    },
+    {
+      "id": "o_elantxobe",
+      "name": "Elantxobe",
+      "cat": "sight",
+      "city": "Elantxobe",
+      "address": "48310 Elantxobe",
+      "lat": 43.40311,
+      "lon": -2.64046,
+      "tip": "Fishing village on a steep slope under Cape Ogoño, across the estuary from Mundaka",
+      "info": "Free. Steep lanes, working port, bus turntable at the top of the village, Ogoño viewpoint. About 25 min drive from Gernika.",
+      "optional": true
+    },
+    {
+      "id": "o_azkuna_zentroa",
+      "name": "Azkuna Zentroa – Alhóndiga Bilbao",
+      "cat": "sight",
+      "city": "Bilbao",
+      "address": "Arriquibar plaza 4, 48010 Bilbao",
+      "lat": 43.25969,
+      "lon": -2.93712,
+      "tip": "1909 wine warehouse turned culture centre by Philippe Starck, with 43 different columns",
+      "info": "Daily 9–21. Atrium, exhibitions, cinemas, pool, cafés. Guided visits offered (ask on site).",
+      "url": "https://www.azkunazentroa.eus",
+      "optional": true
+    },
+    {
+      "id": "o_bosque_oma",
+      "name": "Bosque de Oma (Omako Basoa)",
+      "cat": "sight",
+      "city": "Kortezubi",
+      "address": "Barrio Oma, 48315 Kortezubi",
+      "lat": 43.3293,
+      "lon": -2.62207,
+      "tip": "Agustín Ibarrola's painted forest, moved to a new site in 2023; walk from Santimamiñe",
+      "info": "Free self-guided visit 9:30–15, online booking required. 2.8 km (about 50 min) on foot from Santimamiñe; no cars. Guided Sat 11:00 in Spanish, €10.",
+      "url": "https://www.bizkaia.eus/es/web/bosque-oma-basoa",
+      "optional": true
+    },
+    {
+      "id": "o_cabo_mayor",
+      "name": "Faro de Cabo Mayor",
+      "cat": "sight",
+      "city": "Santander",
+      "address": "Avenida del Faro s/n, 39012 Santander",
+      "lat": 43.49033,
+      "lon": -3.79056,
+      "tip": "Lighthouse on the cliffs north of Sardinero, with a small free art centre",
+      "info": "Art centre, free: Tue–Thu 11–14, Fri–Sat 11–14 and 17–20, Sun 11–14; closed Mon. Clifftop paths around it.",
+      "optional": true
+    },
+    {
+      "id": "o_san_vicente",
+      "name": "San Vicente de la Barquera",
+      "cat": "sight",
+      "city": "San Vicente de la Barquera",
+      "address": "Calle Alta, 39540 San Vicente de la Barquera",
+      "lat": 43.38406,
+      "lon": -4.40395,
+      "tip": "Walled old town above an estuary with a long stone bridge; 15 min west of Comillas",
+      "info": "Free. Gothic church of Santa María de los Ángeles (13th–16th c.), castle, Puente de la Maza (28 arches). Church hours not confirmed. Three Michelin-listed seafood restaurants.",
+      "optional": true
+    },
+    {
+      "id": "o_seminario_comillas",
+      "name": "Seminario Mayor (former Pontifical University)",
+      "cat": "sight",
+      "city": "Comillas",
+      "address": "Seminario Pontificio, 39520 Comillas",
+      "lat": 43.38639,
+      "lon": -4.29887,
+      "tip": "Former Pontifical University on the hill west of Comillas; interior by guided tour only",
+      "info": "Guided tour about 45 min, €7. December 2026 hours: Mon–Fri and Sun 9:30–15:30, Sat 9:30–16:30; grounds 9:30–18. Parking €2.",
+      "url": "https://www.comillas.es",
+      "optional": true
+    },
+    {
+      "id": "o_portugalete",
+      "name": "Portugalete old town",
+      "cat": "sight",
+      "city": "Portugalete",
+      "address": "Elizako kantoia, 48920 Portugalete",
+      "lat": 43.31982,
+      "lon": -3.01674,
+      "tip": "Steep medieval lanes above Puente Bizkaia: Gothic basilica and the Salazar tower",
+      "info": "Free to walk. Reach it from Getxo on the bridge's gondola. Basilica and tower opening hours not confirmed.",
+      "optional": true
+    },
+    {
+      "id": "o_matxitxako",
+      "name": "Cabo Matxitxako lighthouses",
+      "cat": "sight",
+      "city": "Bermeo",
+      "address": "Cabo Matxitxako, 48370 Bermeo",
+      "lat": 43.45537,
+      "lon": -2.75282,
+      "tip": "Cape with an 1852 lighthouse tower and its replacement, between Gaztelugatxe and Bermeo",
+      "info": "Free. From Bermeo take the BI-3101, park by the gas plant and walk down; steep climb back. Lighthouse interiors closed.",
+      "optional": true
+    },
+    {
+      "id": "o_museo_maritimo_cantabrico",
+      "name": "Museo Marítimo del Cantábrico",
+      "cat": "museum",
+      "city": "Santander",
+      "address": "Calle San Martín de Bajamar s/n, 39004 Santander",
+      "lat": 43.46333,
+      "lon": -3.78368,
+      "tip": "Sea museum on the bay with a large aquarium tank, fishing and ship galleries",
+      "info": "Oct–May Tue–Sun 10–18 (last visit advised 16:30); closed Mon. €10. Marine biology, fishing, maritime history and technology.",
+      "url": "https://www.museosdecantabria.es",
+      "optional": true
+    },
+    {
+      "id": "o_mupac",
+      "name": "Museo de Prehistoria y Arqueología de Cantabria (MUPAC)",
+      "cat": "museum",
+      "city": "Santander",
+      "address": "Calle Bailén s/n (Mercado del Este), 39003 Santander",
+      "lat": 43.46226,
+      "lon": -3.804,
+      "tip": "Cantabria's prehistory and archaeology collection; pairs with the Altamira visit",
+      "info": "Oct–Apr Tue–Fri 10–14 and 17–19:30, Sat–Sun 10–14 and 17–20; closed Mon. €6.",
+      "url": "https://www.museosdecantabria.es",
+      "optional": true
+    },
+    {
+      "id": "o_sobrellano",
+      "name": "Palacio de Sobrellano",
+      "cat": "museum",
+      "city": "Comillas",
+      "address": "Barrio del Parque, 39520 Comillas",
+      "lat": 43.38353,
+      "lon": -4.29438,
+      "tip": "Neo-Gothic palace of the Marquis of Comillas, next to El Capricho",
+      "info": "Guided tours only, about 45 min, €7. December 2026 hours: Tue–Fri and Sun 9:30–15, Sat 9:30–16; closed Mon. Chapel-pantheon closed for restoration.",
+      "url": "https://www.comillas.es",
+      "optional": true
+    },
+    {
+      "id": "o_itsasmuseum",
+      "name": "Itsasmuseum Bilbao",
+      "cat": "museum",
+      "city": "Bilbao",
+      "address": "Ramón de la Sota kaia 1, 48013 Bilbao",
+      "lat": 43.2664,
+      "lon": -2.9462,
+      "tip": "Maritime museum in the old Euskalduna shipyard, with dry docks and the Carola crane",
+      "info": "Tue–Sun 11–19; closed Mon. Daily guided tours included. Free on Tuesdays outside Jul–Aug (Fever listing); standard price not confirmed. About 15 min walk from the Guggenheim.",
+      "url": "https://www.itsasmuseum.eus",
+      "optional": true
+    },
+    {
+      "id": "o_euskal_herria_museoa",
+      "name": "Euskal Herria Museoa",
+      "cat": "museum",
+      "city": "Gernika",
+      "address": "Allende Salazar kalea 5, 48300 Gernika-Lumo",
+      "lat": 43.31403,
+      "lon": -2.67957,
+      "tip": "Basque history, sport and folklore in the 18th-century Alegría palace",
+      "info": "Winter (1 Nov–28 Mar) Tue–Sat 10–17, Sun 11–15; closed Mon. €5; free Sat. Combined ticket with the Peace Museum.",
+      "url": "https://gernikainfo.eus/en/what-to-see/gernikas-museums/the-euskal-herria-museum/",
+      "optional": true
+    },
+    {
+      "id": "o_santimamine",
+      "name": "Cueva de Santimamiñe",
+      "cat": "museum",
+      "city": "Kortezubi",
+      "address": "Basondo auzoa, 48315 Kortezubi",
+      "lat": 43.34661,
+      "lon": -2.63663,
+      "tip": "Cave with Palaeolithic paintings: guided visit to the entrance, then a virtual tour",
+      "info": "Winter (16 Oct–14 Apr) Tue–Sun, tours at 10:00, 11:00, 12:00, 13:00; about 1 h 30. €5. Book ahead: santimamine@bizkaia.eus or +34 944 651 657. Cave interior closed since 2006.",
+      "optional": true
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk_flights",
+      "label": "Flights NYC to Bilbao and back, 2 people, one ticket (e.g. Iberia JFK–MAD–BIO)",
+      "cat": "Flights",
+      "day": "2027-02-18",
+      "cost": 1700,
+      "cur": "USD",
+      "status": "To book",
+      "bookBy": "Now",
+      "url": "https://www.iberia.com/es/cheap-flights/New-York-Bilbao/",
+      "note": "Evening JFK departure lands at BIO about 09:30–12:30 on Fri. Leave 2 h or more at Madrid for Schengen entry and the new EES fingerprint check. United's Newark–Bilbao nonstop only flies in summer.",
+      "source": "Kayak JFK–BIO typical round trip $710–1,002 per person (Dec 2026); estimate $850 each",
+      "conf": ""
+    },
+    {
+      "id": "bk_idp",
+      "label": "International Driving Permit, one per driver (AAA)",
+      "cat": "Other",
+      "day": "2027-02-18",
+      "cost": 60,
+      "cur": "USD",
+      "status": "To book",
+      "bookBy": "Early Feb",
+      "url": "https://www.aaa.com/vacation/idpf.html",
+      "note": "Spain's DGT advises an IDP with a US licence; France needs an IDP or official translation. $20 each plus photos, same day at a AAA office.",
+      "source": "AAA, $20 permit fee",
+      "conf": ""
+    },
+    {
+      "id": "bk_car",
+      "label": "Rental car at Bilbao Airport, 9 days, automatic compact SUV, France cross-border cover",
+      "cat": "Car",
+      "day": "2027-02-19",
+      "cost": 650,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "January",
+      "url": "https://www.kayak.com/Bilbao-Airport-Car-Rentals.BIO.cap.ksp",
+      "note": "Add the cross-border option at booking and check 'France' is on the agreement (about €55–125). Ask for a car with a DGT C or ECO label.",
+      "source": "Kayak BIO Feb averages $50–81/day; estimate incl. cross-border fee",
+      "conf": ""
+    },
+    {
+      "id": "bk_stay_santander",
+      "label": "Somewhere to stay in Santander, 2 nights",
+      "cat": "Accommodation",
+      "day": "2027-02-19",
+      "cost": 260,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "January",
+      "url": "https://www.booking.com/searchresults.html?ss=Santander&checkin=2027-02-19&checkout=2027-02-21&group_adults=2&no_rooms=1",
+      "note": "Hotel to pick. Look in: Centre or El Sardinero. Central garages about €16/night.",
+      "source": "Estimate €100–160/night for a central 3–4 star in February",
+      "conf": ""
+    },
+    {
+      "id": "bk_stay_bilbao",
+      "label": "Somewhere to stay in Bilbao, 3 nights",
+      "cat": "Accommodation",
+      "day": "2027-02-21",
+      "cost": 450,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "January",
+      "url": "https://www.booking.com/searchresults.html?ss=Bilbao&checkin=2027-02-21&checkout=2027-02-24&group_adults=2&no_rooms=1",
+      "note": "Hotel to pick. Look in: Abando / Ensanche. Garages about €25/night.",
+      "source": "Estimate €120–180/night for a central 4 star in February",
+      "conf": ""
+    },
+    {
+      "id": "bk_stay_ss",
+      "label": "Somewhere to stay in San Sebastián, 4 nights",
+      "cat": "Accommodation",
+      "day": "2027-02-24",
+      "cost": 680,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "January",
+      "url": "https://www.booking.com/searchresults.html?ss=San+Sebastián&checkin=2027-02-24&checkout=2027-02-28&group_adults=2&no_rooms=1",
+      "note": "Hotel to pick. Look in: Centro, Parte Vieja or Gros. Garages about €25–30/night.",
+      "source": "Estimate €140–220/night for a central 4 star in February",
+      "conf": ""
+    },
+    {
+      "id": "bk_faro",
+      "label": "Faro Santander tickets",
+      "cat": "Tickets",
+      "day": "2027-02-19",
+      "cost": 28,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "Now",
+      "url": "https://www.farosantander.com/en/home/visit",
+      "note": "Advance booking required. Masterworks show ends 22 Feb.",
+      "source": "farosantander.com, €14",
+      "conf": ""
+    },
+    {
+      "id": "bk_altamira",
+      "label": "Museo de Altamira",
+      "cat": "Tickets",
+      "day": "2027-02-20",
+      "cost": 6,
+      "cur": "EUR",
+      "status": "Pay on site",
+      "url": "https://www.cultura.gob.es/mnaltamira/visita/tarifas.html",
+      "source": "cultura.gob.es, €3",
+      "conf": ""
+    },
+    {
+      "id": "bk_capricho",
+      "label": "El Capricho de Gaudí, guided visit",
+      "cat": "Tickets",
+      "day": "2027-02-20",
+      "cost": 20,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "1–2 weeks before",
+      "url": "https://www.elcaprichodegaudi.com/horarios-tarifas",
+      "source": "elcaprichodegaudi.com, €10 guided",
+      "conf": ""
+    },
+    {
+      "id": "bk_botin",
+      "label": "Centro Botín",
+      "cat": "Tickets",
+      "day": "2027-02-21",
+      "cost": 18,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "Few days before",
+      "url": "https://www.centrobotin.org/en/visit/",
+      "source": "centrobotin.org, €9 online",
+      "conf": ""
+    },
+    {
+      "id": "bk_bellasartes",
+      "label": "Museo de Bellas Artes de Bilbao",
+      "cat": "Tickets",
+      "day": "2027-02-22",
+      "cost": 24,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "Week before",
+      "url": "https://www.bilbaomuseoa.eus/en/visit/plan-your-visit/",
+      "note": "Or buy the €20 joint ticket with the Guggenheim and skip the separate Guggenheim line.",
+      "source": "bilbaomuseoa.eus, €12",
+      "conf": ""
+    },
+    {
+      "id": "bk_euskal",
+      "label": "Euskal Museoa",
+      "cat": "Tickets",
+      "day": "2027-02-22",
+      "cost": 20,
+      "cur": "EUR",
+      "status": "Pay on site",
+      "url": "https://www.euskalmuseoa.eus/es/visita/horarios-y-tarifas/",
+      "source": "euskalmuseoa.eus, €10",
+      "conf": ""
+    },
+    {
+      "id": "bk_guggenheim",
+      "label": "Guggenheim Museum Bilbao",
+      "cat": "Tickets",
+      "day": "2027-02-23",
+      "cost": 30,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "Week before",
+      "url": "https://www.guggenheim-bilbao.eus/en/hours-and-admission",
+      "note": "Official site only. Non-refundable.",
+      "source": "guggenheim-bilbao.eus, €15",
+      "conf": ""
+    },
+    {
+      "id": "bk_puente",
+      "label": "Puente Bizkaia top walkway",
+      "cat": "Tickets",
+      "day": "2027-02-23",
+      "cost": 22,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "Week before",
+      "url": "https://puente-colgante.com/en/tarifas-y-horarios/",
+      "note": "Lift at half capacity per current notice.",
+      "source": "puente-colgante.com, €11",
+      "conf": ""
+    },
+    {
+      "id": "bk_gernika",
+      "label": "Gernika Peace Museum",
+      "cat": "Tickets",
+      "day": "2027-02-24",
+      "cost": 13,
+      "cur": "EUR",
+      "status": "Pay on site",
+      "url": "https://www.museodelapaz.eus/en/museum/visit-information/",
+      "source": "museodelapaz.eus, €6.50",
+      "conf": ""
+    },
+    {
+      "id": "bk_igueldo",
+      "label": "Monte Igueldo funicular",
+      "cat": "Tickets",
+      "day": "2027-02-25",
+      "cost": 11,
+      "cur": "EUR",
+      "status": "Pay on site",
+      "url": "https://www.monteigueldo.es/organiza-tu-visita",
+      "source": "monteigueldo.es, €5.50 return",
+      "conf": ""
+    },
+    {
+      "id": "bk_santelmo",
+      "label": "San Telmo Museoa",
+      "cat": "Tickets",
+      "day": "2027-02-25",
+      "cost": 20,
+      "cur": "EUR",
+      "status": "Pay on site",
+      "url": "https://www.santelmomuseoa.eus",
+      "source": "santelmomuseoa.eus, €10",
+      "conf": ""
+    },
+    {
+      "id": "bk_bayonne",
+      "label": "Musée Basque, Bayonne",
+      "cat": "Tickets",
+      "day": "2027-02-26",
+      "cost": 22,
+      "cur": "EUR",
+      "status": "Pay on site",
+      "url": "https://www.musee-basque.com/fr/30-horaire-et-tarifs.php",
+      "source": "musee-basque.com, €11",
+      "conf": ""
+    },
+    {
+      "id": "bk_chillida",
+      "label": "Chillida Leku",
+      "cat": "Tickets",
+      "day": "2027-02-27",
+      "cost": 28,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "Week before",
+      "url": "https://tickets.museochillidaleku.com",
+      "source": "museochillidaleku.com, €14",
+      "conf": ""
+    },
+    {
+      "id": "bk_balenciaga",
+      "label": "Cristóbal Balenciaga Museoa, timed slot",
+      "cat": "Tickets",
+      "day": "2027-02-27",
+      "cost": 28,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "Week before",
+      "url": "https://www.cristobalbalenciagamuseoa.com/en/visit/opening-hours-and-prices/",
+      "source": "cristobalbalenciagamuseoa.com, €14",
+      "conf": ""
+    },
+    {
+      "id": "bk_din_riojano",
+      "label": "Dinner, Bodega del Riojano, Santander",
+      "cat": "Restaurants",
+      "day": "2027-02-19",
+      "cost": 70,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "Week before",
+      "url": "https://www.bodegadelriojano.com",
+      "source": "Estimate €35 pp",
+      "conf": ""
+    },
+    {
+      "id": "bk_lunch_alfredo",
+      "label": "Lunch, Marisquería Alfredo, Castro Urdiales",
+      "cat": "Restaurants",
+      "day": "2027-02-19",
+      "cost": 100,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "Week before",
+      "url": "https://marisqueriaalfredo.com",
+      "note": "Open all day. Book by phone, +34 942 86 36 43.",
+      "source": "Estimate €50 pp; prices not published",
+      "conf": ""
+    },
+    {
+      "id": "bk_din_canadio",
+      "label": "Dinner, Cañadío, Santander",
+      "cat": "Restaurants",
+      "day": "2027-02-20",
+      "cost": 110,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "Week before",
+      "url": "https://www.grupocanadio.com",
+      "source": "Estimate €55 pp",
+      "conf": ""
+    },
+    {
+      "id": "bk_lunch_remedio",
+      "label": "Lunch, El Remedio, Ruiloba",
+      "cat": "Restaurants",
+      "day": "2027-02-20",
+      "cost": 100,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "Week before",
+      "url": "https://restauranteelremedio.com",
+      "note": "Saturday lunch 13–15:30. Book online.",
+      "source": "Estimate from the menu: starters €15–28, mains €19–28",
+      "conf": ""
+    },
+    {
+      "id": "bk_lunch_puerto",
+      "label": "Lunch, Bar del Puerto, Santander",
+      "cat": "Restaurants",
+      "day": "2027-02-21",
+      "cost": 130,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "Week before",
+      "url": "https://www.bardelpuerto.com",
+      "note": "Sunday lunch only. Book by phone.",
+      "source": "bardelpuerto.com, €50–80 pp",
+      "conf": ""
+    },
+    {
+      "id": "bk_din_fueros",
+      "label": "Dinner, Bar Los Fueros, Bilbao",
+      "cat": "Restaurants",
+      "day": "2027-02-22",
+      "cost": 80,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "Week before",
+      "url": "https://www.losfueros.com",
+      "source": "Estimate €40 pp",
+      "conf": ""
+    },
+    {
+      "id": "bk_nerua",
+      "label": "Lunch, Nerua (Guggenheim), Muina menu",
+      "cat": "Restaurants",
+      "day": "2027-02-23",
+      "cost": 220,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "Now",
+      "url": "https://www.neruaguggenheimbilbao.com/reservas",
+      "note": "€50 pp charge if cancelled within 24 h. Drinks extra.",
+      "source": "neruaguggenheimbilbao.com, €110 pp",
+      "conf": ""
+    },
+    {
+      "id": "bk_din_vina",
+      "label": "Dinner, La Viña del Ensanche, Bilbao",
+      "cat": "Restaurants",
+      "day": "2027-02-23",
+      "cost": 100,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "Week before",
+      "url": "https://www.lavinadelensanche.com",
+      "source": "Estimate €50 pp",
+      "conf": ""
+    },
+    {
+      "id": "bk_etxebarri",
+      "label": "Optional: lunch at Asador Etxebarri (Sun 21 or Wed 24)",
+      "cat": "Restaurants",
+      "day": "2027-02-24",
+      "cost": 600,
+      "cur": "EUR",
+      "status": "Optional",
+      "bookBy": "Request now",
+      "url": "https://www.sevenrooms.com/reservations/asadoretxebarri",
+      "note": "Request only, full prepayment, €300 pp. Fits Wed 24 instead of lunch in Gernika (Gernika to Axpe 40 min, Axpe to San Sebastián 1 h).",
+      "source": "asadoretxebarri.com, €300 pp",
+      "conf": ""
+    },
+    {
+      "id": "bk_lunch_kolorau",
+      "label": "Lunch, 1000 Kolorau, Gernika",
+      "cat": "Restaurants",
+      "day": "2027-02-24",
+      "cost": 80,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "Week before",
+      "url": "https://1000kolorau.com",
+      "note": "Book online at least a day ahead; the menú del día can't be booked.",
+      "source": "Estimate €40 pp",
+      "conf": ""
+    },
+    {
+      "id": "bk_sidreria",
+      "label": "Cider house dinner, Petritegi (Astigarraga)",
+      "cat": "Restaurants",
+      "day": "2027-02-25",
+      "cost": 89,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "Early January",
+      "url": "https://www.petritegi.com/es/menus-reserva",
+      "note": "Taxi there and back, about €15 each way.",
+      "source": "petritegi.com, €44.50 pp",
+      "conf": ""
+    },
+    {
+      "id": "bk_din_ahpe",
+      "label": "Dinner, AHPĒ, Biarritz",
+      "cat": "Restaurants",
+      "day": "2027-02-26",
+      "cost": 130,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "Now (French school holidays)",
+      "note": "Book by phone, +33 6 48 81 49 75.",
+      "source": "Michelin Guide, tasting €64 pp",
+      "conf": ""
+    },
+    {
+      "id": "bk_arzak",
+      "label": "Optional: tasting dinner at Arzak or Akelarre (Fri 26 or Sat 27)",
+      "cat": "Restaurants",
+      "day": "2027-02-26",
+      "cost": 630,
+      "cur": "EUR",
+      "status": "Optional",
+      "bookBy": "Request now",
+      "url": "https://www.arzak.es/es/reserva",
+      "note": "Arzak €315 pp, open Tue–Sat. Akelarre €395 pp, reopens 26 Feb. Martín Berasategui and Mugaritz are closed.",
+      "source": "arzak.es, €315 pp",
+      "conf": ""
+    },
+    {
+      "id": "bk_elkano",
+      "label": "Lunch, Elkano, Getaria",
+      "cat": "Restaurants",
+      "day": "2027-02-27",
+      "cost": 260,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "Now",
+      "url": "https://www.restauranteelkano.com/reservas",
+      "note": "Booking stands only once they confirm. Turbot about €90/kg.",
+      "source": "Estimate €130 pp; Gastroranking avg above €100",
+      "conf": ""
+    },
+    {
+      "id": "bk_din_urola",
+      "label": "Dinner, Casa Urola, San Sebastián",
+      "cat": "Restaurants",
+      "day": "2027-02-27",
+      "cost": 160,
+      "cur": "EUR",
+      "status": "To book",
+      "bookBy": "Week before",
+      "url": "https://www.casaurolajatetxea.es",
+      "source": "Estimate €80 pp",
+      "conf": ""
+    }
+  ],
+  "days": [
+    {
+      "date": "2027-02-18",
+      "title": "Fly New York to Bilbao",
+      "flight": "JFK → MAD → BIO",
+      "sleep": "On the plane",
+      "grey_rest": true,
+      "flights": [
+        {
+          "text": "JFK → MAD, evening, overnight",
+          "booking": "bk_flights"
+        }
+      ],
+      "items": [
+        {
+          "t": "17:00",
+          "text": "Leave for JFK",
+          "kind": "travel"
+        },
+        {
+          "t": "19:00",
+          "end": "23:00",
+          "text": "Overnight flight to Madrid",
+          "kind": "travel"
+        }
+      ],
+      "notes": "Bring the IDP for each driver, passports, EU plugs (type C/F), rain jackets and shoes with grip."
+    },
+    {
+      "date": "2027-02-19",
+      "title": "Land in Bilbao, drive to Santander",
+      "flight": "MAD → BIO",
+      "drive": [
+        "bio",
+        "castro",
+        "b_santander"
+      ],
+      "flights": [
+        {
+          "text": "MAD → BIO, lands about 11:00 (same ticket)"
+        }
+      ],
+      "car": {
+        "text": "Pick up at Bilbao Airport",
+        "booking": "bk_car"
+      },
+      "items": [
+        {
+          "t": "11:00",
+          "end": "12:30",
+          "text": "Land at BIO, pick up the car",
+          "kind": "drive",
+          "place": "bio"
+        },
+        {
+          "t": "13:00",
+          "end": "14:00",
+          "text": "Castro Urdiales: harbour, Santa María, castle lighthouse",
+          "kind": "sight",
+          "place": "castro"
+        },
+        {
+          "t": "14:00",
+          "end": "15:30",
+          "text": "Lunch at Marisquería Alfredo, by the harbour",
+          "kind": "food",
+          "place": "f_alfredo",
+          "booking": "bk_lunch_alfredo"
+        },
+        {
+          "t": "15:30",
+          "end": "16:30",
+          "text": "Drive to Santander, check in",
+          "kind": "drive",
+          "place": "b_santander"
+        },
+        {
+          "t": "16:30",
+          "end": "19:00",
+          "text": "Faro Santander, the new Banco Santander art centre",
+          "kind": "museum",
+          "place": "faro",
+          "booking": "bk_faro",
+          "note": "Masterworks show ends 22 Feb"
+        },
+        {
+          "t": "21:00",
+          "end": "23:00",
+          "text": "Dinner at Bodega del Riojano",
+          "kind": "food",
+          "place": "f_riojano",
+          "booking": "bk_din_riojano"
+        }
+      ],
+      "eat": "Backups: Cañadío, Casa Lita (pintxos on Paseo Pereda). Lunch backup: Asador El Puerto.",
+      "notes": "Jet-lag day: 1.5 h of easy motorway (A-8, free). Faro is closed Tuesdays, so Friday is the day."
+    },
+    {
+      "date": "2027-02-20",
+      "title": "Altamira, Comillas, Santillana del Mar",
+      "drive": [
+        "b_santander",
+        "altamira",
+        "capricho",
+        "f_el_remedio",
+        "santillana",
+        "b_santander"
+      ],
+      "items": [
+        {
+          "t": "09:30",
+          "text": "Drive to Altamira (30 min)",
+          "kind": "drive"
+        },
+        {
+          "t": "10:00",
+          "end": "11:30",
+          "text": "Museo de Altamira: the painted-cave replica",
+          "kind": "museum",
+          "place": "altamira",
+          "booking": "bk_altamira"
+        },
+        {
+          "t": "12:00",
+          "end": "13:30",
+          "text": "Comillas: Gaudí's El Capricho, guided",
+          "kind": "museum",
+          "place": "capricho",
+          "booking": "bk_capricho"
+        },
+        {
+          "t": "13:30",
+          "end": "15:00",
+          "text": "Lunch at El Remedio, Ruiloba, on the way to Santillana",
+          "kind": "food",
+          "place": "f_el_remedio",
+          "booking": "bk_lunch_remedio"
+        },
+        {
+          "t": "15:30",
+          "end": "17:30",
+          "text": "Santillana del Mar: old town and the Colegiata",
+          "kind": "sight",
+          "place": "santillana"
+        },
+        {
+          "t": "18:00",
+          "text": "Back to Santander (30 min)",
+          "kind": "drive"
+        },
+        {
+          "t": "20:00",
+          "end": "21:00",
+          "text": "Anchovies at La Conveniente (walk-in)",
+          "kind": "food",
+          "place": "f_conveniente"
+        },
+        {
+          "t": "21:00",
+          "end": "23:00",
+          "text": "Dinner at Cañadío",
+          "kind": "food",
+          "place": "f_canadio",
+          "booking": "bk_din_canadio"
+        }
+      ],
+      "eat": "La Conveniente opens about 19:00 and takes no bookings; Cañadío is on the same street. Lunch backup: Restaurante Gurea.",
+      "notes": "El Capricho's last entry is 16:30, so it goes before lunch."
+    },
+    {
+      "date": "2027-02-21",
+      "title": "Santander, then on to Bilbao",
+      "drive": [
+        "b_santander",
+        "magdalena",
+        "b_bilbao"
+      ],
+      "items": [
+        {
+          "t": "10:00",
+          "end": "11:30",
+          "text": "Centro Botín: Renzo Piano's building, Solange Pessoa show",
+          "kind": "museum",
+          "place": "botin",
+          "booking": "bk_botin"
+        },
+        {
+          "t": "11:30",
+          "end": "13:30",
+          "text": "La Magdalena peninsula and Sardinero beach",
+          "kind": "sight",
+          "place": "magdalena"
+        },
+        {
+          "t": "13:30",
+          "end": "15:30",
+          "text": "Lunch at Bar del Puerto (seafood)",
+          "kind": "food",
+          "place": "f_bardelpuerto",
+          "booking": "bk_lunch_puerto"
+        },
+        {
+          "t": "15:30",
+          "end": "17:00",
+          "text": "Drive to Bilbao, check in, park for 3 nights",
+          "kind": "drive",
+          "place": "b_bilbao"
+        },
+        {
+          "t": "17:00",
+          "end": "19:00",
+          "text": "Riverside walk past the Guggenheim to Zubizuri",
+          "kind": "sight",
+          "place": "guggenheim",
+          "note": "Optional: Pipilotti Rist's last day, half price 16–19"
+        },
+        {
+          "t": "20:30",
+          "end": "22:30",
+          "text": "Pintxos at El Globo",
+          "kind": "food",
+          "place": "f_elglobo"
+        }
+      ],
+      "eat": "Sunday night: Plaza Nueva bars close in the afternoon; El Globo is open.",
+      "notes": "Checkout before 12:00; leave the bags in the car."
+    },
+    {
+      "date": "2027-02-22",
+      "title": "Bilbao: the new Bellas Artes and the old town",
+      "items": [
+        {
+          "t": "10:00",
+          "end": "13:00",
+          "text": "Museo de Bellas Artes de Bilbao and the new Agravitas wing",
+          "kind": "museum",
+          "place": "bellasartes",
+          "booking": "bk_bellasartes"
+        },
+        {
+          "t": "13:30",
+          "end": "15:00",
+          "text": "Pintxo lunch in Plaza Nueva",
+          "kind": "food",
+          "place": "plazanueva"
+        },
+        {
+          "t": "15:00",
+          "end": "17:30",
+          "text": "Casco Viejo: Siete Calles, cathedral, Euskal Museoa",
+          "kind": "museum",
+          "place": "euskalmuseoa",
+          "booking": "bk_euskal"
+        },
+        {
+          "t": "18:00",
+          "end": "19:30",
+          "text": "Funicular de Artxanda at sunset (18:52)",
+          "kind": "sight",
+          "place": "artxanda"
+        },
+        {
+          "t": "21:00",
+          "end": "23:00",
+          "text": "Dinner at Bar Los Fueros",
+          "kind": "food",
+          "place": "f_losfueros",
+          "booking": "bk_din_fueros"
+        }
+      ],
+      "eat": "Plaza Nueva: Gure Toki, Café Bar Bilbao, Sorginzulo. El Globo is open every day.",
+      "notes": "Monday: Guggenheim closed, Bellas Artes open. On Tuesday the new wing is closed, so it has to be today."
+    },
+    {
+      "date": "2027-02-23",
+      "title": "Guggenheim and the Vizcaya Bridge",
+      "items": [
+        {
+          "t": "10:00",
+          "end": "13:30",
+          "text": "Guggenheim: Dan Flavin, Zadie Xa, the collection",
+          "kind": "museum",
+          "place": "guggenheim",
+          "booking": "bk_guggenheim"
+        },
+        {
+          "t": "14:00",
+          "end": "16:00",
+          "text": "Lunch at Nerua, inside the museum",
+          "kind": "food",
+          "place": "f_nerua",
+          "booking": "bk_nerua"
+        },
+        {
+          "t": "16:00",
+          "end": "19:00",
+          "text": "Metro L1 to Areeta: Puente Bizkaia walkway, Getxo seafront",
+          "kind": "sight",
+          "place": "puentebizkaia",
+          "booking": "bk_puente"
+        },
+        {
+          "t": "21:00",
+          "end": "23:00",
+          "text": "Dinner at La Viña del Ensanche",
+          "kind": "food",
+          "place": "f_vinaensanche",
+          "booking": "bk_din_vina"
+        }
+      ],
+      "eat": "Cheaper lunch: Bistró Guggenheim or El Globo.",
+      "notes": "Car stays in the garage. Metro from Moyua to Areeta about 25 min."
+    },
+    {
+      "date": "2027-02-24",
+      "title": "Coast road to San Sebastián",
+      "drive": [
+        "b_bilbao",
+        "gaztelugatxe",
+        "bermeo",
+        "mundaka",
+        "gernika",
+        "b_ss"
+      ],
+      "items": [
+        {
+          "t": "09:00",
+          "text": "Check out, drive to Gaztelugatxe (45 min)",
+          "kind": "drive"
+        },
+        {
+          "t": "10:00",
+          "end": "12:30",
+          "text": "San Juan de Gaztelugatxe: 241 steps to the islet",
+          "kind": "sight",
+          "place": "gaztelugatxe"
+        },
+        {
+          "t": "12:30",
+          "end": "13:00",
+          "text": "Bermeo harbour",
+          "kind": "sight",
+          "place": "bermeo"
+        },
+        {
+          "t": "13:00",
+          "end": "13:30",
+          "text": "Mundaka, the surf village",
+          "kind": "sight",
+          "place": "mundaka"
+        },
+        {
+          "t": "14:00",
+          "end": "15:00",
+          "text": "Lunch at 1000 Kolorau, Gernika",
+          "kind": "food",
+          "place": "f_1000_kolorau",
+          "booking": "bk_lunch_kolorau"
+        },
+        {
+          "t": "15:00",
+          "end": "16:30",
+          "text": "Gernika Peace Museum",
+          "kind": "museum",
+          "place": "gernika",
+          "booking": "bk_gernika"
+        },
+        {
+          "t": "16:30",
+          "end": "17:00",
+          "text": "Casa de Juntas and the Tree of Gernika",
+          "kind": "sight",
+          "place": "casajuntas"
+        },
+        {
+          "t": "17:00",
+          "end": "18:30",
+          "text": "Drive to San Sebastián, check in for 4 nights",
+          "kind": "drive",
+          "place": "b_ss"
+        },
+        {
+          "t": "20:30",
+          "end": "23:00",
+          "text": "First pintxo round in the Parte Vieja",
+          "kind": "food",
+          "place": "partevieja"
+        }
+      ],
+      "eat": "Parte Vieja: Gandarias, La Cuchara de San Telmo, Borda Berri, Txepetxa. Casa Urola is closed Wednesdays. Lunch backup: Zallo Barri.",
+      "notes": "Splurge option: Asador Etxebarri for lunch instead of Gernika (request on SevenRooms, €300 pp). AP-8 tolls about €12–14."
+    },
+    {
+      "date": "2027-02-25",
+      "title": "San Sebastián",
+      "items": [
+        {
+          "t": "10:00",
+          "end": "11:00",
+          "text": "Walk La Concha to Ondarreta",
+          "kind": "sight",
+          "place": "concha"
+        },
+        {
+          "t": "11:00",
+          "end": "11:30",
+          "text": "Peine del Viento",
+          "kind": "sight",
+          "place": "peine"
+        },
+        {
+          "t": "11:30",
+          "end": "12:30",
+          "text": "Monte Igueldo funicular: the view over the bay",
+          "kind": "sight",
+          "place": "igueldo",
+          "booking": "bk_igueldo"
+        },
+        {
+          "t": "12:45",
+          "end": "14:00",
+          "text": "Bar Nestor: sign the tortilla list, then lunch",
+          "kind": "food",
+          "place": "f_nestor"
+        },
+        {
+          "t": "14:00",
+          "end": "15:00",
+          "text": "Burnt cheesecake at La Viña",
+          "kind": "food",
+          "place": "f_lavina"
+        },
+        {
+          "t": "16:00",
+          "end": "17:30",
+          "text": "San Telmo Museoa",
+          "kind": "museum",
+          "place": "santelmo",
+          "booking": "bk_santelmo"
+        },
+        {
+          "t": "17:30",
+          "end": "19:00",
+          "text": "Up Monte Urgull for sunset (18:51)",
+          "kind": "sight",
+          "place": "urgull"
+        },
+        {
+          "t": "20:30",
+          "end": "23:00",
+          "text": "Cider house dinner at Petritegi, taxi",
+          "kind": "food",
+          "place": "f_petritegi",
+          "booking": "bk_sidreria"
+        }
+      ],
+      "eat": "Txotx season runs mid-January to spring. Book the return taxi in advance.",
+      "notes": "Igueldo's February timetable is not published yet: check monteigueldo.es the week before."
+    },
+    {
+      "date": "2027-02-26",
+      "title": "French Basque coast",
+      "drive": [
+        "b_ss",
+        "hondarribia",
+        "sjdl",
+        "bayonne",
+        "biarritz",
+        "b_ss"
+      ],
+      "items": [
+        {
+          "t": "09:30",
+          "text": "Drive to Hondarribia (25 min)",
+          "kind": "drive"
+        },
+        {
+          "t": "10:00",
+          "end": "12:30",
+          "text": "Hondarribia: walled old town, fishermen's quarter",
+          "kind": "sight",
+          "place": "hondarribia"
+        },
+        {
+          "t": "12:30",
+          "end": "14:00",
+          "text": "Pintxo lunch at Bar Gran Sol",
+          "kind": "food",
+          "place": "f_gransol"
+        },
+        {
+          "t": "14:15",
+          "end": "15:30",
+          "text": "Saint-Jean-de-Luz: Louis XIV's wedding church, Maison Adam",
+          "kind": "sight",
+          "place": "sjdl"
+        },
+        {
+          "t": "16:00",
+          "end": "17:30",
+          "text": "Bayonne: cathedral, Musée Basque, Cazenave chocolate",
+          "kind": "museum",
+          "place": "bayonne",
+          "booking": "bk_bayonne"
+        },
+        {
+          "t": "17:45",
+          "end": "19:00",
+          "text": "Biarritz: Rocher de la Vierge at sunset (18:48)",
+          "kind": "sight",
+          "place": "biarritz"
+        },
+        {
+          "t": "19:30",
+          "end": "21:30",
+          "text": "Dinner at AHPĒ, Biarritz",
+          "kind": "food",
+          "place": "f_ahpe",
+          "booking": "bk_din_ahpe"
+        },
+        {
+          "t": "21:30",
+          "text": "Drive back to San Sebastián (50 min)",
+          "kind": "drive"
+        }
+      ],
+      "eat": "Biarritz backup: Léonie (Michelin-listed bistro). Bayonne: La Grange, La Table – Sébastien Gravé.",
+      "notes": "French school holidays (13 Feb – 1 Mar): busy. A63 tolls by card. No Crit'Air sticker needed."
+    },
+    {
+      "date": "2027-02-27",
+      "title": "Chillida Leku, Getaria, Zumaia",
+      "drive": [
+        "b_ss",
+        "chillida",
+        "balenciaga",
+        "zumaia",
+        "b_ss"
+      ],
+      "items": [
+        {
+          "t": "10:00",
+          "end": "12:00",
+          "text": "Chillida Leku sculpture park",
+          "kind": "museum",
+          "place": "chillida",
+          "booking": "bk_chillida"
+        },
+        {
+          "t": "12:15",
+          "text": "Drive to Getaria (40 min)",
+          "kind": "drive"
+        },
+        {
+          "t": "13:30",
+          "end": "15:30",
+          "text": "Lunch at Elkano: grilled turbot, txakoli",
+          "kind": "food",
+          "place": "f_elkano",
+          "booking": "bk_elkano"
+        },
+        {
+          "t": "15:30",
+          "end": "16:30",
+          "text": "Cristóbal Balenciaga Museoa",
+          "kind": "museum",
+          "place": "balenciaga",
+          "booking": "bk_balenciaga"
+        },
+        {
+          "t": "17:00",
+          "end": "19:00",
+          "text": "Zumaia: flysch cliffs at Itzurun, sunset (18:55)",
+          "kind": "sight",
+          "place": "zumaia"
+        },
+        {
+          "t": "19:00",
+          "text": "Drive back to San Sebastián (35 min)",
+          "kind": "drive"
+        },
+        {
+          "t": "21:00",
+          "end": "23:00",
+          "text": "Last dinner at Casa Urola",
+          "kind": "food",
+          "place": "f_urola",
+          "booking": "bk_din_urola"
+        }
+      ],
+      "eat": "Backup: Bodegón Alejandro (open daily, tasting menu €64). Kaia Kaipe in Getaria if Elkano is full.",
+      "notes": "Chillida Leku opens Fri–Mon only. Fill the tank for tomorrow."
+    },
+    {
+      "date": "2027-02-28",
+      "title": "Fly home",
+      "flight": "BIO → MAD → JFK",
+      "drive": [
+        "b_ss",
+        "bio"
+      ],
+      "grey_rest": true,
+      "flights": [
+        {
+          "text": "BIO → MAD → JFK (same ticket)"
+        }
+      ],
+      "car": {
+        "text": "Return at Bilbao Airport, full tank"
+      },
+      "items": [
+        {
+          "t": "08:00",
+          "end": "09:30",
+          "text": "Drive to Bilbao Airport (1h15, AP-8 tolls)",
+          "kind": "drive"
+        },
+        {
+          "t": "09:30",
+          "end": "10:00",
+          "text": "Return the car, check in",
+          "kind": "travel",
+          "place": "bio"
+        },
+        {
+          "t": "11:00",
+          "end": "20:00",
+          "text": "Fly BIO → MAD → JFK, lands the same day",
+          "kind": "travel"
+        }
+      ],
+      "notes": "Pick the return flight before booking this day: BIO–MAD departures start about 06:45."
+    }
+  ],
+  "budgetCats": [
+    "Flights",
+    "Car",
+    "Accommodation",
+    "Tickets",
+    "Restaurants",
+    "Other"
+  ],
+  "budget": {
+    "usdPerEur": 1.08,
+    "fxSource": "Source: ECB reference rate, December 2026, about 1.08 (poundsterlinglive.com ECB history; exchangerate.guru 18 Dec 2026: 1.07)",
+    "fuelL100": 6.5,
+    "fuelNote": "Assumption: compact SUV, petrol",
+    "fuelPrice": 1.6,
+    "fuelPriceSource": "Source: Spain petrol 95 averaged €1.43/L on 23 Dec 2026 (Geoportal, via Vozpópuli); a 20-cent tax cut ends 31 Dec 2026, so €1.60 assumed",
+    "tolls": 45,
+    "tollsNote": "AP-8 Bilbao–San Sebastián about €12–14 each way (Wed 24, Sun 28); A63 border to Biarritz about €6 each way (Fri 26); A-8 to Santander free",
+    "parking": 260,
+    "parkingNote": "Typical central garages: Santander about €16 x 2 nights, Bilbao €25 x 3, San Sebastián €29 x 4 = €223, plus street parking at sights",
+    "mealsPerDay": 80,
+    "mealsNote": "Assumption: breakfasts, coffees and the meals not reserved in Bookings, for 2",
+    "mealDays": 10,
+    "extras": 150,
+    "extrasNote": "Assumption: cider-house taxis (about €30), metro, tips, chocolate, txakoli"
+  },
+  "notes": [
+    {
+      "h": "Before you go",
+      "lines": [
+        "International Driving Permit: Spain's DGT advises one with a US licence, and France requires one or an official translation. AAA issues them for $20 plus photos; each driver needs their own.",
+        "Entry: you enter Schengen in Madrid. The EU Entry/Exit System takes fingerprints and a photo on first entry, so allow at least 2 hours to connect. ETIAS is not required yet (planned for Q2 2027).",
+        "Flights: United's Newark–Bilbao nonstop only flies in summer. Iberia sells JFK–Madrid–Bilbao on one ticket. NYC's mid-winter school break may push fares up around 18 Feb.",
+        "French school holidays (zone A) run 13 Feb – 1 Mar 2027, so Biarritz and Saint-Jean-de-Luz will be busier than usual."
+      ]
+    },
+    {
+      "h": "Car and driving",
+      "lines": [
+        "Pick up at Bilbao Airport (desks on level 0: Avis, Europcar, Hertz, Enterprise, Sixt). Add the cross-border option for France when booking (about €55–125) and check that France is written on the agreement.",
+        "Low-emission zones: check the windscreen label is C or ECO. Bilbao's zone (Mon–Fri 7–20) bans B-label cars; San Sebastián's (24/7) and Santander's only ban cars with no label.",
+        "Tolls: the AP-8 between Bilbao and San Sebastián has toll plazas (card or cash, about €12–14 one way). The A-8 to Santander and the coast roads are free. A63 in France: about €4 at Biriatou.",
+        "No winter tyres needed on this coastal route. Chains or winter tyres are only required if you detour inland into the Pyrenees mountain communes.",
+        "France: no Crit'Air sticker needed for these towns as of December 2026 (the Pays Basque low-emission zone was suspended).",
+        "In Bilbao and San Sebastián leave the car in a garage; walk, take the metro or a taxi."
+      ]
+    },
+    {
+      "h": "Timing and weather",
+      "lines": [
+        "Sunrise about 08:00, sunset 18:45–19:00. Highs 11–14 °C, lows 5–6 °C, rain on about 4 days out of 10. Gaztelugatxe's steps are slippery in rain.",
+        "Lunch is 13:30–15:30 and dinner starts 20:30–21:00. Pintxo bars: order at the bar, pay at the end; busiest 13–15 and 20–22."
+      ]
+    },
+    {
+      "h": "Opening days that shape the plan",
+      "lines": [
+        "Mondays: Guggenheim, Centro Botín, Altamira, San Telmo, Gernika Peace Museum, Balenciaga and the Musée Basque are closed.",
+        "Tuesdays: Faro Santander and Euskal Museoa are closed. Bellas Artes opens only its collection (free); the new Agravitas wing and the shows are closed.",
+        "Chillida Leku opens Friday to Monday only. Elkano serves lunch only in winter and is closed Sundays. Bar Gran Sol is lunch only, Tuesday to Saturday.",
+        "Ending during the trip: Pipilotti Rist at the Guggenheim (Sun 21, half price 16–19 that day); Masterworks at Faro Santander (Mon 22).",
+        "Not running in February: the Petit Train de la Rhune, the Algorri flysch centre in Zumaia, and the Victor Hugo House interior in Pasaia. Martín Berasategui and Mugaritz are closed; Akelarre reopens 26 Feb."
+      ]
+    },
+    {
+      "h": "Book first",
+      "lines": [
+        "1. Flights. 2. Faro Santander (booking required). 3. Nerua, Elkano, AHPĒ. 4. Petritegi cider house in early January (Fridays and Saturdays fill first). 5. Asador Etxebarri, Arzak or Akelarre if you want a splurge: requests are open now.",
+        "Everything else in the Bookings tab can be booked a week or two ahead, or paid on the day."
+      ]
+    },
+    {
+      "h": "Map",
+      "lines": [
+        "Local map: in Terminal, run  ~/projects/travels/serve basque  (opens http://localhost:4180/trips/2027-02-basque-country/).",
+        "On a phone: in Google My Maps choose Create a new map, then Import, and pick the .kml file in this Drive folder."
+      ]
+    }
+  ]
+}

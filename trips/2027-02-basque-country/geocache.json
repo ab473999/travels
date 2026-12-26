@@ -1,0 +1,309 @@
+{
+ "Aeropuerto de Bilbao, Loiu": {
+  "lat": 43.30176,
+  "lon": -2.918994,
+  "match": "Bilboko aireportua, Polígono Industrial Aeroportuario, Aireportuko industrialdea, Derio, Bizkaia, Euskadi, 48160, España"
+ },
+ "Iglesia de Santa María de la Asunción, Castro Urdiales": {
+  "lat": 43.384588,
+  "lon": -3.215651,
+  "match": "Iglesia de Santa María de la Asunción, Plaza 11 de Mayo, Ostende, Atalaya de San Juan, Castro-Urdiales, Cantabria, 39700, España"
+ },
+ "Avenida de Alfonso XIII 6, Santander": {
+  "lat": 7.110899,
+  "lon": -73.132162,
+  "match": "Avenida Calle 45, Chorreras de Don Juan, Comuna 5 - García Rovira, Perímetro Urbano Bucaramanga, Bucaramanga, Metropolitana, Santander, RAP Gran Santander, 680006, Colombia"
+ },
+ "Paseo de Pereda 9, Santander": {
+  "lat": 43.462071,
+  "lon": -3.803446,
+  "match": "Faro Santander, 9, Paseo de Pereda, Ensanche, Tetuán, Santander, Cantabria, 39003, España"
+ },
+ "Centro Botín, Santander": {
+  "lat": 43.460217,
+  "lon": -3.804317,
+  "match": "Centro Botín, Muelle de Albareda, Ensanche, Tetuán, Santander, Cantabria, 39004, España"
+ },
+ "Palacio de la Magdalena, Santander": {
+  "lat": 43.469221,
+  "lon": -3.766075,
+  "match": "Palacio de La Magdalena, Calle de la Familia Real, Santander, Cantabria, 39005, España"
+ },
+ "Museo Nacional y Centro de Investigación de Altamira": {
+  "lat": 43.377406,
+  "lon": -4.122397,
+  "match": "Museo Nacional y Centro de Investigación de Altamira, Acceso a las Cuevas de Altamira, Herrán, Santillana del Mar, Cantabria, 39360, España"
+ },
+ "Colegiata de Santa Juliana, Santillana del Mar": null,
+ "El Capricho, Comillas": {
+  "lat": 43.383683,
+  "lon": -4.292696,
+  "match": "El Capricho de Gaudí, Barrio del Parque, Urbanización Viña de El Sardinero, Rubárcena, Comillas, Cantabria, 39520, España"
+ },
+ "Alameda de Mazarredo 61, Bilbao": null,
+ "Museo de Bellas Artes de Bilbao": {
+  "lat": 43.265459,
+  "lon": -2.938101,
+  "match": "Bilboko Arte Eder museoa, 2, Museo plaza, Abandoibarra, Indautxu, Abando, Bilbao, Bizkaia, Euskadi, 48009, España"
+ },
+ "Museo Guggenheim Bilbao": {
+  "lat": 43.268428,
+  "lon": -2.934061,
+  "match": "Bilboko Guggenheim museoa, 2, Lehendakari Leizaola kalea, Indautxu, Abando, Bilbao, Bizkaia, Euskadi, 48009, España"
+ },
+ "Plaza Nueva, Bilbao": {
+  "lat": 43.259014,
+  "lon": -2.922689,
+  "match": "Plaza Barria, Casco Viejo, Ibaiondo, Bilbao, Bizkaia, Euskadi, 48005, España"
+ },
+ "Mercado de la Ribera, Bilbao": {
+  "lat": 43.255551,
+  "lon": -2.924343,
+  "match": "Erriberako Merkatua, Artekale, Casco Viejo, Ibaiondo, Bilbao, Bizkaia, Euskadi, 48005, España"
+ },
+ "Plaza Miguel de Unamuno 4, Bilbao": {
+  "lat": 43.258028,
+  "lon": -2.921847,
+  "match": "Euskal Museoa, 4, Miguel de Unamuno plaza, Casco Viejo, Ibaiondo, Bilbao, Bizkaia, Euskadi, 48006, España"
+ },
+ "Funicular de Artxanda, Bilbao": {
+  "lat": 43.270564,
+  "lon": -2.923195,
+  "match": "Funicular de Artxanda, Mirador a Bilbao etxaldea, Asunción, Uribarri, Bilbao, Bizkaia, Euskadi, 48007, España"
+ },
+ "Puente de Vizcaya, Portugalete": {
+  "lat": 43.32321,
+  "lon": -3.017131,
+  "match": "Bizkaia Zubia, Errepelega, Kanpanzar, Portugalete, Bizkaia, Euskadi, 48920, España"
+ },
+ "San Juan de Gaztelugatxe": {
+  "lat": 43.44741,
+  "lon": -2.784829,
+  "match": "Gaztelugatxeko Doniane / San Juan de Gaztelugatxe, Gibelortzagako San Pelaio, Gibelarrotzagako - San Pelaio, Bakio, Bizkaia, Euskadi, 48130, España"
+ },
+ "Bermeo, Bizkaia": {
+  "lat": 43.419424,
+  "lon": -2.723156,
+  "match": "Bermeo, Bizkaia, Euskadi, 48370, España"
+ },
+ "Mundaka, Bizkaia": {
+  "lat": 43.407824,
+  "lon": -2.699283,
+  "match": "Mundaka, Bizkaia, Euskadi, 48360, España"
+ },
+ "Gernikako Bakearen Museoa": null,
+ "Casa de Juntas de Gernika": {
+  "lat": 43.31306,
+  "lon": -2.679686,
+  "match": "Gernikako Batzar Etxea, Santa Klara kalea, Agirregana, Gernika-Lumo, Bizkaia, Euskadi, 48300, España"
+ },
+ "Calle Zubieta 2, San Sebastián": {
+  "lat": 43.318151,
+  "lon": -1.984978,
+  "match": "Hotel de Londres y de Inglaterra, 2, Zubieta kalea, Erdialdea, Gune Erromantikoa, Erdialdea, Centro, Donostia / San Sebastián, Gipuzkoa, Euskadi, 20007, España"
+ },
+ "Playa de La Concha, San Sebastián": {
+  "lat": 43.317701,
+  "lon": -1.986368,
+  "match": "Kontxa hondartza, Erdialdea, Centro, Donostia / San Sebastián, Gipuzkoa, Euskadi, España"
+ },
+ "Peine del Viento, San Sebastián": {
+  "lat": 43.321694,
+  "lon": -2.005554,
+  "match": "Haizearen orrazia, Haizearen Orrazia, Ondarreta, Antiguo-Ondarreta, Mendebaldea, Donostia / San Sebastián, Gipuzkoa, Euskadi, 20008, España"
+ },
+ "Funicular de Monte Igueldo": null,
+ "Plaza de la Constitución, San Sebastián": {
+  "lat": 43.323595,
+  "lon": -1.984877,
+  "match": "Konstituzio plaza, Parte Zaharra, Erdialdea, Centro, Donostia / San Sebastián, Gipuzkoa, Euskadi, 20003, España"
+ },
+ "San Telmo Museoa, San Sebastián": {
+  "lat": 43.32504,
+  "lon": -1.985,
+  "match": "San Telmo Museoa, Zuloaga plaza, Parte Zaharra, Erdialdea, Centro, Donostia / San Sebastián, Gipuzkoa, Euskadi, 20003, España"
+ },
+ "Monte Urgull, San Sebastián": {
+  "lat": 43.325353,
+  "lon": -1.988865,
+  "match": "Urgull mendia, Erdialdea, Centro, Donostia / San Sebastián, Gipuzkoa, Euskadi, España"
+ },
+ "Mercado de la Bretxa, San Sebastián": null,
+ "Chillida Leku, Hernani": {
+  "lat": 43.278719,
+  "lon": -1.998738,
+  "match": "Chillida-leku, 66, Jauregi bailara, Galarreta, Hernani, Gipuzkoa, Euskadi, 20120, España"
+ },
+ "Getaria, Gipuzkoa": {
+  "lat": 43.304456,
+  "lon": -2.203737,
+  "match": "Getaria, Gipuzkoa, Euskadi, 20808, España"
+ },
+ "Cristóbal Balenciaga Museoa, Getaria": {
+  "lat": 43.301464,
+  "lon": -2.204851,
+  "match": "Cristóbal Balenciaga museoa, Erruera kalea, Akerregi, Eitzaga, Getaria, Gipuzkoa, Euskadi, 20808, España"
+ },
+ "Itzurun, Zumaia": {
+  "lat": 43.300158,
+  "lon": -2.260675,
+  "match": "Itzurun hondartza, Zumaia, Gipuzkoa, Euskadi, 20750, España"
+ },
+ "Cathédrale Sainte-Marie de Bayonne": {
+  "lat": 43.490526,
+  "lon": -1.477295,
+  "match": "Cathédrale Sainte-Marie de Bayonne, Place Louis Pasteur, Lapurdi, Grand Bayonne, Bayonne, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64100, France"
+ },
+ "Musée Basque et de l'histoire de Bayonne": {
+  "lat": 43.491085,
+  "lon": -1.473799,
+  "match": "Musée Basque et de l'histoire de Bayonne, Parvis Jean Haritschelhar, Lapurdi, Petit Bayonne, Bayonne, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64100, France"
+ },
+ "Rocher de la Vierge, Biarritz": {
+  "lat": 43.484109,
+  "lon": -1.57047,
+  "match": "Rocher de la Vierge, Lapurdi, Biarritz, Bayonne, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64200, France"
+ },
+ "Les Halles, Biarritz": {
+  "lat": 43.48072,
+  "lon": -1.56174,
+  "match": "Les Contrebandiers, Rue des Halles, Lapurdi, Aguiléra, Biarritz, Bayonne, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64200, France"
+ },
+ "Église Saint-Jean-Baptiste, Saint-Jean-de-Luz": {
+  "lat": 43.388263,
+  "lon": -1.6627,
+  "match": "Église Saint-Jean-Baptiste, Rue de l'Église, Lapurdi, Urdazuri, Saint-Jean-de-Luz, Bayonne, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64500, France"
+ },
+ "Kale Nagusia, Hondarribia": {
+  "lat": 43.362602,
+  "lon": -1.791314,
+  "match": "Kale Nagusia, Alde Zaharra, Hondarribia, Gipuzkoa, Euskadi, 20280, España"
+ },
+ "Hotel Bahía, Santander, Cantabria": {
+  "lat": 43.460265,
+  "lon": -3.806436,
+  "match": "Hotel Bahia, 222, Calle de Cádiz, Correos, Monte, Santander, Cantabria, 39002, España"
+ },
+ "Santillana del Mar, Cantabria": {
+  "lat": 43.390651,
+  "lon": -4.108048,
+  "match": "Santillana del Mar, Cantabria, España"
+ },
+ "Gran Hotel Domine, Bilbao": null,
+ "Museo de la Paz de Gernika": {
+  "lat": 43.315059,
+  "lon": -2.678387,
+  "match": "Museo de la Paz de Gernika, Artekalea, Errenteria, Gernika-Lumo, Bizkaia, Euskadi, 48300, España"
+ },
+ "Monte Igueldo, Donostia": {
+  "lat": 43.321044,
+  "lon": -2.009651,
+  "match": "Igeldo mendia, 183, Igeldo pasealekua, Parkea, Antiguo-Ondarreta, Mendebaldea, Donostia / San Sebastián, Gipuzkoa, Euskadi, 20008, España"
+ },
+ "La Bretxa, Donostia": null,
+ "Halles de Biarritz": {
+  "lat": 43.481858,
+  "lon": -1.562863,
+  "match": "Halles, Rue Gambetta, Lapurdi, Biarritz, Bayonne, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64200, France"
+ },
+ "Bodega del Riojano, Santander": {
+  "lat": 43.464116,
+  "lon": -3.804221,
+  "match": "Bodega del Riojano, 5, Calle del Río de la Pila, Correos, Monte, Santander, Cantabria, 39003, España"
+ },
+ "Calle Gómez Oreña 9, Santander": {
+  "lat": 43.463552,
+  "lon": -3.802522,
+  "match": "9, Calle de Gómez Oreña, Ensanche, Tetuán, Santander, Cantabria, 39003, España"
+ },
+ "Calle Calderón de la Barca 9, Santander": {
+  "lat": 38.083884,
+  "lon": -0.944865,
+  "match": "Banco Santander, 9, Calle Calderón de la Barca, Obispo Rocamora, Orihuela, el Baix Segura / La Vega Baja, Alacant / Alicante, Comunitat Valenciana, 03300, España"
+ },
+ "Calle de la Diputación 10, Bilbao": null,
+ "Nerua, Bilbao": {
+  "lat": 43.268861,
+  "lon": -2.932549,
+  "match": "Nerua, Salbe zubia, Uribitarte, Abando, Bilbao, Bizkaia, Euskadi, 48001, España"
+ },
+ "Bar Nestor, Donostia": {
+  "lat": 43.323883,
+  "lon": -1.983701,
+  "match": "Nestor, Arrandegi kalea, Parte Zaharra, Gune Erromantikoa, Erdialdea, Centro, Donostia / San Sebastián, Gipuzkoa, Euskadi, 20003, España"
+ },
+ "Calle 31 de Agosto 3, San Sebastián": {
+  "lat": 43.324352,
+  "lon": -1.984845,
+  "match": "Cafe de Finca, 3, Abuztuaren 31 kalea, Parte Zaharra, Erdialdea, Centro, Donostia / San Sebastián, Gipuzkoa, Euskadi, 20003, España"
+ },
+ "Calle 31 de Agosto 23, San Sebastián": {
+  "lat": 43.323994,
+  "lon": -1.985767,
+  "match": "Gandarias Jatetxea, 23, Abuztuaren 31 kalea, Parte Zaharra, Erdialdea, Centro, Donostia / San Sebastián, Gipuzkoa, Euskadi, 20003, España"
+ },
+ "Petritegi, Astigarraga": {
+  "lat": 43.290068,
+  "lon": -1.941546,
+  "match": "Petritegi, Petritegi bidea, Mendiaundi, Astigarraga, Gipuzkoa, Euskadi, 20115, España"
+ },
+ "Elkano jatetxea, Getaria": null,
+ "Gran Sol, Hondarribia": {
+  "lat": 43.36864,
+  "lon": -1.7942,
+  "match": "Gran Sol, 65, San Pedro kalea, Portua, Hondarribia, Gipuzkoa, Euskadi, 20280, España"
+ },
+ "Mazarredo zumarkalea 61, Bilbao": {
+  "lat": 43.267406,
+  "lon": -2.933843,
+  "match": "Hotel The Artist - Grand Hotel of Art, 61, Mazarredo zumarkalea, Abandoibarra, Abando, Bilbao, Bizkaia, Euskadi, 48009, España"
+ },
+ "Bretxa, Donostia": {
+  "lat": 43.323465,
+  "lon": -1.982741,
+  "match": "Bretxa, Bretxa plaza, Parte Zaharra, Gune Erromantikoa, Erdialdea, Centro, Donostia / San Sebastián, Gipuzkoa, Euskadi, 20003, España"
+ },
+ "Calle Calderón de la Barca 9, Santander, Cantabria": {
+  "lat": 43.459608,
+  "lon": -3.808137,
+  "match": "El Italiano, 9, Calle de Calderón de la Barca, Correos, Monte, Santander, Cantabria, 39002, España"
+ },
+ "Diputazio kalea 10, Bilbao": {
+  "lat": 43.261677,
+  "lon": -2.932728,
+  "match": "10, Diputazio kalea, Uribitarte, Abando, Bilbao, Bizkaia, Euskadi, 48008, España"
+ },
+ "Herrerieta kalea 2, Getaria": {
+  "lat": 43.302971,
+  "lon": -2.20513,
+  "match": "2, Herrerieta kalea, Akerregi, Eitzaga, Getaria, Gipuzkoa, Euskadi, 20808, España"
+ },
+ "Calle Gómez Oreña 15, Santander": {
+  "lat": 43.463661,
+  "lon": -3.801909,
+  "match": "Restaurante Cañadío, 15, Calle de Gómez Oreña, Ensanche, Tetuán, Santander, Cantabria, 39003, España"
+ },
+ "Calle Hernán Cortés 63, Santander": {
+  "lat": 43.463336,
+  "lon": -3.796905,
+  "match": "Restaurante Bar del Puerto, 63, Calle de Hernán Cortés, Puerto Chico, Tetuán, Santander, Cantabria, 39003, España"
+ },
+ "Diputazio kalea 8, Bilbao": {
+  "lat": 43.261163,
+  "lon": -2.93427,
+  "match": "De Santa Rosalía, 8, Diputazio kalea, Uribitarte, Abando, Bilbao, Bizkaia, Euskadi, 48008, España"
+ },
+ "Calle de los Fueros 6, Bilbao": null,
+ "34 Avenue du Président John Fitzgerald Kennedy, Biarritz": null,
+ "Fermín Calbetón 20, San Sebastián": {
+  "lat": 43.323345,
+  "lon": -1.984467,
+  "match": "20, Fermin Calbeton kalea, Parte Zaharra, Erdialdea, Centro, Donostia / San Sebastián, Gipuzkoa, Euskadi, 20003, España"
+ },
+ "Foru kalea 6, Bilbao": {
+  "lat": 43.259599,
+  "lon": -2.923116,
+  "match": "6, Foru kalea, Casco Viejo, Ibaiondo, Bilbao, Bizkaia, Euskadi, 48005, España"
+ },
+ "Avenue du Président John Fitzgerald Kennedy, Biarritz": null
+}

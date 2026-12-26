@@ -1,0 +1,4715 @@
+{
+ "castro": [
+  {
+   "id": "de621a82b4",
+   "src": "photos/castro/de621a82b4.jpg",
+   "credit": "kallerna / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Castro-Urdiales_Bilbao.jpg",
+   "from": "File:Castro-Urdiales Bilbao.jpg"
+  },
+  {
+   "id": "695eff97e4",
+   "src": "photos/castro/695eff97e4.jpg",
+   "credit": "Coralma* / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Panorama_van_Castro_Urdiales.jpg",
+   "from": "File:Panorama van Castro Urdiales.jpg"
+  },
+  {
+   "id": "8e9ef2e738",
+   "src": "photos/castro/8e9ef2e738.jpg",
+   "credit": "Coralma* / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Iglesia_Santa_Mar%C3%ADa_de_la_Asunci%C3%B3n_van_Castro_Urdiales.jpg",
+   "from": "File:Iglesia Santa María de la Asunción van Castro Urdiales.jpg"
+  },
+  {
+   "id": "73a34e2231",
+   "src": "photos/castro/73a34e2231.jpg",
+   "credit": "Adam Cli / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Castro_Urdiales_3.jpg",
+   "from": "File:Castro Urdiales 3.jpg"
+  },
+  {
+   "id": "ccd29f934a",
+   "src": "photos/castro/ccd29f934a.jpg",
+   "credit": "Valdavia / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Museum_of_Prehistory_and_Archaeology_of_Cantabria_19_-_Figure_of_a_young_Neptune_(Castro_Urdiales).JPG",
+   "from": "File:Museum of Prehistory and Archaeology of Cantabria 19 - Figure of a young Neptune (Castro Urdiales).JPG"
+  },
+  {
+   "id": "4ba2834fe8",
+   "src": "photos/castro/4ba2834fe8.jpg",
+   "credit": "Andrew Parnell / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Castro_Urdiales.jpg",
+   "from": "File:Castro Urdiales.jpg"
+  },
+  {
+   "id": "4d0d0408bc",
+   "src": "photos/castro/4d0d0408bc.jpg",
+   "credit": "Jaume Meneses / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Sta_Maria_de_la_Asuncion_-_Castro_Urdiales.jpg",
+   "from": "File:Sta Maria de la Asuncion - Castro Urdiales.jpg"
+  },
+  {
+   "id": "775b2f8cde",
+   "src": "photos/castro/775b2f8cde.jpg",
+   "credit": "Desmondrx / Wikimedia Commons",
+   "license": "Public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:CastroUrdiales-v12.JPG",
+   "from": "File:CastroUrdiales-v12.JPG"
+  },
+  {
+   "id": "873d139930",
+   "src": "photos/castro/873d139930.jpg",
+   "credit": "GeomapCastro / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:20220217_Ruinas_del_castillo_de_Los_Templarios.jpg",
+   "from": "File:20220217 Ruinas del castillo de Los Templarios.jpg"
+  },
+  {
+   "id": "59f9f0b6aa",
+   "src": "photos/castro/59f9f0b6aa.jpg",
+   "credit": "GeomapCastro / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:20220311_Boca_norte_del_t%C3%BAnel_del_tranv%C3%ADa_a%C3%A9reo_de_D%C3%ADcido.jpg",
+   "from": "File:20220311 Boca norte del túnel del tranvía aéreo de Dícido.jpg"
+  }
+ ],
+ "faro": [
+  {
+   "id": "41fdb41c98",
+   "src": "photos/faro/41fdb41c98.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:20261014_Faro_Santander,_Santander,_Espa%C3%B1a_3.jpg",
+   "from": "File:20261014 Faro Santander, Santander, España 3.jpg"
+  },
+  {
+   "id": "fd3534d104",
+   "src": "photos/faro/fd3534d104.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:20260829_Edificio_del_Banco_Santander,_Santander_(Espa%C3%B1a).jpg",
+   "from": "File:20260829 Edificio del Banco Santander, Santander (España).jpg"
+  },
+  {
+   "id": "effa301029",
+   "src": "photos/faro/effa301029.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:20261014_Faro_Santander_Museum,_Santander,_Spain_2.jpg",
+   "from": "File:20261014 Faro Santander Museum, Santander, Spain 2.jpg"
+  },
+  {
+   "id": "a4a98bee30",
+   "src": "photos/faro/a4a98bee30.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:20261014_Faro_Santander_Museum,_Santander,_Spain_1.jpg",
+   "from": "File:20261014 Faro Santander Museum, Santander, Spain 1.jpg"
+  },
+  {
+   "id": "44152632bb",
+   "src": "photos/faro/44152632bb.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Faro_Santander_Museum_Arch,_Santander,_Spain_2.jpg",
+   "from": "File:Faro Santander Museum Arch, Santander, Spain 2.jpg"
+  },
+  {
+   "id": "d40db84dbe",
+   "src": "photos/faro/d40db84dbe.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Faro_Santander_Museum_Arch,_Santander,_Spain_1.jpg",
+   "from": "File:Faro Santander Museum Arch, Santander, Spain 1.jpg"
+  },
+  {
+   "id": "4cf484f1e5",
+   "src": "photos/faro/4cf484f1e5.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Faro_Santander_Museum_Arch,_Santander,_Spain_3.jpg",
+   "from": "File:Faro Santander Museum Arch, Santander, Spain 3.jpg"
+  },
+  {
+   "id": "9ca766286b",
+   "src": "photos/faro/9ca766286b.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Edificio_Banco_Santander_-_Faro_Santander_2026.jpg",
+   "from": "File:Edificio Banco Santander - Faro Santander 2026.jpg"
+  },
+  {
+   "id": "97aadb7287",
+   "src": "photos/faro/97aadb7287.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:20261014_Faro_Santander_Museum_Viewing_Terrace,_Santander,_Spain_1.jpg",
+   "from": "File:20261014 Faro Santander Museum Viewing Terrace, Santander, Spain 1.jpg"
+  },
+  {
+   "id": "4657ac4eb8",
+   "src": "photos/faro/4657ac4eb8.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:20261014_Faro_Santander_Museum_Viewing_Terrace,_Santander,_Spain_2.jpg",
+   "from": "File:20261014 Faro Santander Museum Viewing Terrace, Santander, Spain 2.jpg"
+  }
+ ],
+ "botin": [
+  {
+   "id": "4881c12668",
+   "src": "photos/botin/4881c12668.jpg",
+   "credit": "Angel de los Rios from Valladolid, Spain / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Centro_Bot%C3%ADn_(37578627575).jpg",
+   "from": "File:Centro Botín (37578627575).jpg"
+  },
+  {
+   "id": "2a5da190cd",
+   "src": "photos/botin/2a5da190cd.jpg",
+   "credit": "Ángel M. Felicísimo from Mérida, España / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Santander,_2021_(51717405306).jpg",
+   "from": "File:Santander, 2021 (51717405306).jpg"
+  },
+  {
+   "id": "5328356667",
+   "src": "photos/botin/5328356667.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Dami%C3%A1n_Ortega_-_Visi%C3%B3n_Expandida_-_Centro_Bot%C3%ADn_14.jpg",
+   "from": "File:Damián Ortega - Visión Expandida - Centro Botín 14.jpg"
+  },
+  {
+   "id": "270d521842",
+   "src": "photos/botin/270d521842.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Dami%C3%A1n_Ortega_-_Visi%C3%B3n_Expandida_-_Centro_Bot%C3%ADn_2.jpg",
+   "from": "File:Damián Ortega - Visión Expandida - Centro Botín 2.jpg"
+  },
+  {
+   "id": "8121e11d09",
+   "src": "photos/botin/8121e11d09.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Centro_Bot%C3%ADn_2_-_Santander.jpg",
+   "from": "File:Centro Botín 2 - Santander.jpg"
+  },
+  {
+   "id": "04649e0317",
+   "src": "photos/botin/04649e0317.jpg",
+   "credit": "Coralma* / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Centro_Bot%C3%ADn,_Santander_1.jpg",
+   "from": "File:Centro Botín, Santander 1.jpg"
+  },
+  {
+   "id": "188d459920",
+   "src": "photos/botin/188d459920.jpg",
+   "credit": "SGDWN / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Centro_Botin_looking_to_sea.jpg",
+   "from": "File:Centro Botin looking to sea.jpg"
+  },
+  {
+   "id": "2ae04f5fc0",
+   "src": "photos/botin/2ae04f5fc0.jpg",
+   "credit": "SGDWN / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Centro_Botin_lift.jpg",
+   "from": "File:Centro Botin lift.jpg"
+  },
+  {
+   "id": "9f099b53f0",
+   "src": "photos/botin/9f099b53f0.jpg",
+   "credit": "SGDWN / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Centro_Botin_looking_to_park.jpg",
+   "from": "File:Centro Botin looking to park.jpg"
+  },
+  {
+   "id": "1b04d464e0",
+   "src": "photos/botin/1b04d464e0.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Muelle_de_Albareda,_Santander.jpg",
+   "from": "File:Muelle de Albareda, Santander.jpg"
+  }
+ ],
+ "magdalena": [
+  {
+   "id": "49a0030364",
+   "src": "photos/magdalena/49a0030364.jpg",
+   "credit": "Fernandopascullo / Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Palacio_de_la_Magdalena.jpg",
+   "from": "File:Palacio de la Magdalena.jpg"
+  },
+  {
+   "id": "0ef3d9856e",
+   "src": "photos/magdalena/0ef3d9856e.jpg",
+   "credit": "Unknown / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Santander.Palacio.de.la.Magdalena.2.jpg",
+   "from": "File:Santander.Palacio.de.la.Magdalena.2.jpg"
+  },
+  {
+   "id": "b8ceba6e19",
+   "src": "photos/magdalena/b8ceba6e19.jpg",
+   "credit": "Noreenlam / Wikimedia Commons",
+   "license": "CC BY-SA 3.0 es",
+   "link": "https://commons.wikimedia.org/wiki/File:El_Palacio_de_la_Magdalena.jpg",
+   "from": "File:El Palacio de la Magdalena.jpg"
+  },
+  {
+   "id": "cadd0670a3",
+   "src": "photos/magdalena/cadd0670a3.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Comedor_de_gala_del_Palacio_de_la_Magdalena_(Santander).jpg",
+   "from": "File:Comedor de gala del Palacio de la Magdalena (Santander).jpg"
+  },
+  {
+   "id": "120f05aa19",
+   "src": "photos/magdalena/120f05aa19.jpg",
+   "credit": "Year of the dragon / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Santander.Isla.Magdalena.jpg",
+   "from": "File:Santander.Isla.Magdalena.jpg"
+  },
+  {
+   "id": "cf8fb260a9",
+   "src": "photos/magdalena/cf8fb260a9.jpg",
+   "credit": "Jesús Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Palacio_de_la_Magdalena_4.jpg",
+   "from": "File:Palacio de la Magdalena 4.jpg"
+  },
+  {
+   "id": "6b763360e5",
+   "src": "photos/magdalena/6b763360e5.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Busto_de_Victoria_Eugenia_de_Battenberg,_Conrad_Dressler.jpg",
+   "from": "File:Busto de Victoria Eugenia de Battenberg, Conrad Dressler.jpg"
+  },
+  {
+   "id": "a5750e9f65",
+   "src": "photos/magdalena/a5750e9f65.jpg",
+   "credit": "Roquex / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:LaMagdalena.jpg",
+   "from": "File:LaMagdalena.jpg"
+  },
+  {
+   "id": "ab23fd3607",
+   "src": "photos/magdalena/ab23fd3607.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Fachada_meridional_del_Palacio_de_la_Magdalena,_Santander.jpg",
+   "from": "File:Fachada meridional del Palacio de la Magdalena, Santander.jpg"
+  },
+  {
+   "id": "9a45e1b3b3",
+   "src": "photos/magdalena/9a45e1b3b3.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Recibidor_del_Palacio_de_la_Magdalena,_Santander.jpg",
+   "from": "File:Recibidor del Palacio de la Magdalena, Santander.jpg"
+  }
+ ],
+ "altamira": [
+  {
+   "id": "b5ba32e737",
+   "src": "photos/altamira/b5ba32e737.jpg",
+   "credit": "Alonso de Mendoza / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Entrada_al_Museo_de_Altamira.jpg",
+   "from": "File:Entrada al Museo de Altamira.jpg"
+  },
+  {
+   "id": "04d501f357",
+   "src": "photos/altamira/04d501f357.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Fragmento_de_mand%C3%ADbula_de_ciervo,_Cueva_de_El_Castillo.jpg",
+   "from": "File:Fragmento de mandíbula de ciervo, Cueva de El Castillo.jpg"
+  },
+  {
+   "id": "7785121e94",
+   "src": "photos/altamira/7785121e94.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Reproducci%C3%B3n_de_la_costilla_decorada_de_la_Cueva_de_Raymonden,_Museo_de_Altamira.jpg",
+   "from": "File:Reproducción de la costilla decorada de la Cueva de Raymonden, Museo de Altamira.jpg"
+  },
+  {
+   "id": "8dc71d5bf0",
+   "src": "photos/altamira/8dc71d5bf0.jpg",
+   "credit": "Cultura solutrense / Wikimedia Commons",
+   "license": "Public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Conjunto_de_colgantes,_Museo_Nacional_y_Centro_de_Investigaci%C3%B3n_de_Altamira.jpg",
+   "from": "File:Conjunto de colgantes, Museo Nacional y Centro de Investigación de Altamira.jpg"
+  },
+  {
+   "id": "8528d1efe6",
+   "src": "photos/altamira/8528d1efe6.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Museo_Nacional_y_Centro_de_Interpretaci%C3%B3n_de_Altamira.jpg",
+   "from": "File:Museo Nacional y Centro de Interpretación de Altamira.jpg"
+  },
+  {
+   "id": "a03074fcfe",
+   "src": "photos/altamira/a03074fcfe.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Molar_de_mamut,_Museo_Nacional_y_Centro_de_Investigaci%C3%B3n_de_Altamira.jpg",
+   "from": "File:Molar de mamut, Museo Nacional y Centro de Investigación de Altamira.jpg"
+  },
+  {
+   "id": "171d173cd4",
+   "src": "photos/altamira/171d173cd4.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Reproducci%C3%B3n_de_un_bast%C3%B3n_perforado_con_un_ciervo_grabado,_Museo_de_Altamira.jpg",
+   "from": "File:Reproducción de un bastón perforado con un ciervo grabado, Museo de Altamira.jpg"
+  },
+  {
+   "id": "94cb3ea54e",
+   "src": "photos/altamira/94cb3ea54e.jpg",
+   "credit": "Alonso de Mendoza / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Neocueva_de_Altamira.jpg",
+   "from": "File:Neocueva de Altamira.jpg"
+  },
+  {
+   "id": "a061cb33ff",
+   "src": "photos/altamira/a061cb33ff.jpg",
+   "credit": "MottaW / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:-museo-de-altamira-entrada-abril-2021.jpg",
+   "from": "File:-museo-de-altamira-entrada-abril-2021.jpg"
+  },
+  {
+   "id": "89e2998823",
+   "src": "photos/altamira/89e2998823.jpg",
+   "credit": "Alonso de Mendoza / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Acceso_a_la_Neocueva_de_Altamira.jpg",
+   "from": "File:Acceso a la Neocueva de Altamira.jpg"
+  }
+ ],
+ "capricho": [
+  {
+   "id": "479e6526e2",
+   "src": "photos/capricho/479e6526e2.jpg",
+   "credit": "Cotarelo75 / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Palacio_de_Gaud%C3%AD_-_Comillas_(Espa%C3%B1a).JPG",
+   "from": "File:Palacio de Gaudí - Comillas (España).JPG"
+  },
+  {
+   "id": "c9a32b68f6",
+   "src": "photos/capricho/c9a32b68f6.jpg",
+   "credit": "Draceane / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:El_Capricho_0442.jpg",
+   "from": "File:El Capricho 0442.jpg"
+  },
+  {
+   "id": "4f2b0ac451",
+   "src": "photos/capricho/4f2b0ac451.jpg",
+   "credit": "Triplecaña / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:El_Capricho_Gaud%C3%AD_02.jpg",
+   "from": "File:El Capricho Gaudí 02.jpg"
+  },
+  {
+   "id": "f7886400ce",
+   "src": "photos/capricho/f7886400ce.jpg",
+   "credit": "Canaan / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Azulejos_girasol_Vicens_Capricho.jpg",
+   "from": "File:Azulejos girasol Vicens Capricho.jpg"
+  },
+  {
+   "id": "81cb8bf6cf",
+   "src": "photos/capricho/81cb8bf6cf.jpg",
+   "credit": "Canaan / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Rajoles_Vicens.jpg",
+   "from": "File:Rajoles Vicens.jpg"
+  },
+  {
+   "id": "e4fa5b0b94",
+   "src": "photos/capricho/e4fa5b0b94.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Vista_nocturna_de_El_Capricho_de_Gaud%C3%AD_(Cantabria).jpg",
+   "from": "File:Vista nocturna de El Capricho de Gaudí (Cantabria).jpg"
+  },
+  {
+   "id": "8407d26477",
+   "src": "photos/capricho/8407d26477.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Concierto_en_El_Capricho_de_Gaud%C3%AD_(Cantabria).jpg",
+   "from": "File:Concierto en El Capricho de Gaudí (Cantabria).jpg"
+  },
+  {
+   "id": "5e99a90763",
+   "src": "photos/capricho/5e99a90763.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Vista_exterior_de_El_Capricho_de_Gaud%C3%AD_(Cantabria).jpg",
+   "from": "File:Vista exterior de El Capricho de Gaudí (Cantabria).jpg"
+  },
+  {
+   "id": "7906563ea9",
+   "src": "photos/capricho/7906563ea9.jpg",
+   "credit": "Triplecaña / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:El_Capricho_Gaud%C3%AD_01.jpg",
+   "from": "File:El Capricho Gaudí 01.jpg"
+  },
+  {
+   "id": "91cbd4cc36",
+   "src": "photos/capricho/91cbd4cc36.jpg",
+   "credit": "Xurxoe5 / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Capricho_de_Gaud%C3%AD_1.JPG",
+   "from": "File:Capricho de Gaudí 1.JPG"
+  }
+ ],
+ "santillana": [
+  {
+   "id": "c446ee0b43",
+   "src": "photos/santillana/c446ee0b43.jpg",
+   "credit": "Luis Rogelio HM / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Santillana_del_Mar_-_015_(40448804854).jpg",
+   "from": "File:Santillana del Mar - 015 (40448804854).jpg"
+  },
+  {
+   "id": "a589b4ee75",
+   "src": "photos/santillana/a589b4ee75.jpg",
+   "credit": "Falk2 / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:J23_138e_Plaza_Mayor.jpg",
+   "from": "File:J23 138e Plaza Mayor.jpg"
+  },
+  {
+   "id": "ee5449f185",
+   "src": "photos/santillana/ee5449f185.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Santillana_del_Mar_-_Ayuntamiento_1.jpg",
+   "from": "File:Santillana del Mar - Ayuntamiento 1.jpg"
+  },
+  {
+   "id": "d4b2b6f626",
+   "src": "photos/santillana/d4b2b6f626.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Santillana_del_Mar_-_Ayuntamiento_2.jpg",
+   "from": "File:Santillana del Mar - Ayuntamiento 2.jpg"
+  },
+  {
+   "id": "fc7b75726b",
+   "src": "photos/santillana/fc7b75726b.jpg",
+   "credit": "Turol Jones, un artista de cojones from Villanueva del Casca / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:WLM14ES_-_08072006_102625_12009_-_Santillana_Plaza_Mayor.jpg",
+   "from": "File:WLM14ES - 08072006 102625 12009 - Santillana Plaza Mayor.jpg"
+  },
+  {
+   "id": "66029c5dbe",
+   "src": "photos/santillana/66029c5dbe.jpg",
+   "credit": "Turol Jones, un artista de cojones from Villanueva del Casca / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:WLM14ES_-_08072006_103159_12035_-_Santillana_town_hall.jpg",
+   "from": "File:WLM14ES - 08072006 103159 12035 - Santillana town hall.jpg"
+  },
+  {
+   "id": "985d0859de",
+   "src": "photos/santillana/985d0859de.jpg",
+   "credit": "Turol Jones, un artista de cojones from Villanueva del Casca / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:WLM14ES_-_08072006_103236_12041_-_Santillana_town_hall.jpg",
+   "from": "File:WLM14ES - 08072006 103236 12041 - Santillana town hall.jpg"
+  },
+  {
+   "id": "032f7ffb0e",
+   "src": "photos/santillana/032f7ffb0e.jpg",
+   "credit": "Margavela from Barcelona, España / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:WLM14ES_-_Conjunto_Arquitectonico_de_Santillana_del_Mar_-_Margavela_(1).jpg",
+   "from": "File:WLM14ES - Conjunto Arquitectonico de Santillana del Mar - Margavela (1).jpg"
+  },
+  {
+   "id": "8045038156",
+   "src": "photos/santillana/8045038156.jpg",
+   "credit": "Luis Fermín TURIEL PEREDO / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Santillana_del_Mar_nucleo.jpg",
+   "from": "File:Santillana del Mar nucleo.jpg"
+  },
+  {
+   "id": "f764039838",
+   "src": "photos/santillana/f764039838.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Fuente,_Calle_del_R%C3%ADo_(Santillana_del_Mar).jpg",
+   "from": "File:Fuente, Calle del Río (Santillana del Mar).jpg"
+  }
+ ],
+ "b_santander": [
+  {
+   "id": "1b04d464e0",
+   "src": "photos/b_santander/1b04d464e0.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Muelle_de_Albareda,_Santander.jpg",
+   "from": "File:Muelle de Albareda, Santander.jpg"
+  },
+  {
+   "id": "c1213015a2",
+   "src": "photos/b_santander/c1213015a2.jpg",
+   "credit": "Noreenlam / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:El_Palacio_de_la_Magdalena_(2).jpg",
+   "from": "File:El Palacio de la Magdalena (2).jpg"
+  },
+  {
+   "id": "8f9ce87af0",
+   "src": "photos/b_santander/8f9ce87af0.jpg",
+   "credit": "Fernando / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Santander_Cathedral_2021_-_exterior_panoramic.jpg",
+   "from": "File:Santander Cathedral 2021 - exterior panoramic.jpg"
+  },
+  {
+   "id": "9a91171912",
+   "src": "photos/b_santander/9a91171912.jpg",
+   "credit": "Tiia Monto / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Santander_2016.jpg",
+   "from": "File:Santander 2016.jpg"
+  },
+  {
+   "id": "b51e7f11fa",
+   "src": "photos/b_santander/b51e7f11fa.jpg",
+   "credit": "Josep Panadero / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Santander.Banco.Santander.jpg",
+   "from": "File:Santander.Banco.Santander.jpg"
+  },
+  {
+   "id": "c5d2a632f7",
+   "src": "photos/b_santander/c5d2a632f7.jpg",
+   "credit": "Tiia Monto / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Arque_de_las_Llamas_14_cropped.jpg",
+   "from": "File:Arque de las Llamas 14 cropped.jpg"
+  },
+  {
+   "id": "61bd055380",
+   "src": "photos/b_santander/61bd055380.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Santander_-_Catedral_13.jpg",
+   "from": "File:Santander - Catedral 13.jpg"
+  },
+  {
+   "id": "1d9ccf89de",
+   "src": "photos/b_santander/1d9ccf89de.jpg",
+   "credit": "Tiia Monto / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Santander_-_beach_4.jpg",
+   "from": "File:Santander - beach 4.jpg"
+  },
+  {
+   "id": "99790b7740",
+   "src": "photos/b_santander/99790b7740.jpg",
+   "credit": "Tiia Monto / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Palacio_de_la_Magdalena_3.jpg",
+   "from": "File:Palacio de la Magdalena 3.jpg"
+  },
+  {
+   "id": "656c994d08",
+   "src": "photos/b_santander/656c994d08.jpg",
+   "credit": "Tiia Monto / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Playa_Del_Camello_2.jpg",
+   "from": "File:Playa Del Camello 2.jpg"
+  },
+  {
+   "id": "bf4609d643",
+   "src": "photos/b_santander/bf4609d643.jpg",
+   "credit": "Tomás Fano / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Cantabria._Santander._Palacete_del_Embarcadero._Paseo_de_Pereda._Spain_(2745625131).jpg",
+   "from": "File:Cantabria. Santander. Palacete del Embarcadero. Paseo de Pereda. Spain (2745625131).jpg"
+  },
+  {
+   "id": "79847e6e67",
+   "src": "photos/b_santander/79847e6e67.jpg",
+   "credit": "Josep Panadero / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Santander.Palacio.de.Deportes.jpg",
+   "from": "File:Santander.Palacio.de.Deportes.jpg"
+  },
+  {
+   "id": "e236514e1f",
+   "src": "photos/b_santander/e236514e1f.jpg",
+   "credit": "Maria Victoria Gomez Fernandez / Wikimedia Commons",
+   "license": "CC BY 2.5",
+   "link": "https://commons.wikimedia.org/wiki/File:Cabo_Menor.jpg",
+   "from": "File:Cabo Menor.jpg"
+  },
+  {
+   "id": "cc4765410a",
+   "src": "photos/b_santander/cc4765410a.jpg",
+   "credit": "Georg Braun / Frans Hogenberg / Wikimedia Commons",
+   "license": "Public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Santander_by_Braun_Hogenberg_(110198565).jpg",
+   "from": "File:Santander by Braun Hogenberg (110198565).jpg"
+  }
+ ],
+ "b_bilbao": [
+  {
+   "id": "b9595e9318",
+   "src": "photos/b_bilbao/b9595e9318.jpg",
+   "credit": "Tommie Hansen / Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Cityscape_-_Bilbao,_Spain_-_panoramio_(1).jpg",
+   "from": "File:Cityscape - Bilbao, Spain - panoramio (1).jpg"
+  },
+  {
+   "id": "e03d2613eb",
+   "src": "photos/b_bilbao/e03d2613eb.jpg",
+   "credit": "Planet - Imagery / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Planet_Imagery.jpg",
+   "from": "File:Bilbao - Planet Imagery.jpg"
+  },
+  {
+   "id": "60d973dd8b",
+   "src": "photos/b_bilbao/60d973dd8b.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Guggenheim_46.jpg",
+   "from": "File:Bilbao - Guggenheim 46.jpg"
+  },
+  {
+   "id": "81ceda99c5",
+   "src": "photos/b_bilbao/81ceda99c5.jpg",
+   "credit": "Jean-Pierre Dalbera / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Euskalduna_Palace_(April_2009).jpg",
+   "from": "File:Euskalduna Palace (April 2009).jpg"
+  },
+  {
+   "id": "137ac7f84c",
+   "src": "photos/b_bilbao/137ac7f84c.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Plaza_Barria_(Plaza_Nueva)_01.jpg",
+   "from": "File:Bilbao - Plaza Barria (Plaza Nueva) 01.jpg"
+  },
+  {
+   "id": "00ee9a9baf",
+   "src": "photos/b_bilbao/00ee9a9baf.jpg",
+   "credit": "Tony Hisgett from Birmingham, UK / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Zubizuri_bridge_Night_3_(3820816136).jpg",
+   "from": "File:Zubizuri bridge Night 3 (3820816136).jpg"
+  },
+  {
+   "id": "610729d9f7",
+   "src": "photos/b_bilbao/610729d9f7.jpg",
+   "credit": "Basotxerri / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Zubizuri_07.jpg",
+   "from": "File:Bilbao - Zubizuri 07.jpg"
+  },
+  {
+   "id": "79d760f32e",
+   "src": "photos/b_bilbao/79d760f32e.jpg",
+   "credit": "Basotxerri / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Plaza_Unamuno_01.jpg",
+   "from": "File:Bilbao - Plaza Unamuno 01.jpg"
+  },
+  {
+   "id": "a9fa7957a4",
+   "src": "photos/b_bilbao/a9fa7957a4.jpg",
+   "credit": "Валерий Дед / Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_San_Mam%C3%A9s_Stadium_4.jpg",
+   "from": "File:Bilbao San Mamés Stadium 4.jpg"
+  },
+  {
+   "id": "4ff7d4d125",
+   "src": "photos/b_bilbao/4ff7d4d125.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Gran_Via_2.jpg",
+   "from": "File:Bilbao - Gran Via 2.jpg"
+  },
+  {
+   "id": "c53beb1cf1",
+   "src": "photos/b_bilbao/c53beb1cf1.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Parque_de_Do%C3%B1a_Casilda_Iturr%C3%ADzar_01.jpg",
+   "from": "File:Bilbao - Parque de Doña Casilda Iturrízar 01.jpg"
+  },
+  {
+   "id": "e38a358d6b",
+   "src": "photos/b_bilbao/e38a358d6b.jpg",
+   "credit": "MuseoBBAABilbao / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:MBBAABilbao_Fachada_Antiguo.jpg",
+   "from": "File:MBBAABilbao Fachada Antiguo.jpg"
+  },
+  {
+   "id": "ac958d4654",
+   "src": "photos/b_bilbao/ac958d4654.jpg",
+   "credit": "Igerrak / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:San_anton_eliza.jpg",
+   "from": "File:San anton eliza.jpg"
+  },
+  {
+   "id": "5be02f102a",
+   "src": "photos/b_bilbao/5be02f102a.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Alh%C3%B3ndiga_02.jpg",
+   "from": "File:Bilbao - Alhóndiga 02.jpg"
+  }
+ ],
+ "b_ss": [
+  {
+   "id": "0fa1acc2bb",
+   "src": "photos/b_ss/0fa1acc2bb.jpg",
+   "credit": "Tom Page from London, UK / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Panorama_from_Monte_Igueldo_(5106955283).jpg",
+   "from": "File:Panorama from Monte Igueldo (5106955283).jpg"
+  },
+  {
+   "id": "27c3fee5b6",
+   "src": "photos/b_ss/27c3fee5b6.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:San_Sebasti%C3%A1n_-_Ayuntamiento_10.jpg",
+   "from": "File:San Sebastián - Ayuntamiento 10.jpg"
+  },
+  {
+   "id": "dbf333908f",
+   "src": "photos/b_ss/dbf333908f.jpg",
+   "credit": "Juanedc from Zaragoza, España / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Peine_del_Viento_(9194364604).jpg",
+   "from": "File:Peine del Viento (9194364604).jpg"
+  },
+  {
+   "id": "b2e556011a",
+   "src": "photos/b_ss/b2e556011a.jpg",
+   "credit": "generalpoteito / Wikimedia Commons",
+   "license": "CC BY-SA 2.5",
+   "link": "https://commons.wikimedia.org/wiki/File:San_Sebastian_Palacio_Kursaal.JPG",
+   "from": "File:San Sebastian Palacio Kursaal.JPG"
+  },
+  {
+   "id": "586d5f1f5a",
+   "src": "photos/b_ss/586d5f1f5a.jpg",
+   "credit": "Denis Dighton et al. / Wikimedia Commons",
+   "license": "Public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Ataque_a_San_Sebasti%C3%A1n_desde_Chofre.jpg",
+   "from": "File:Ataque a San Sebastián desde Chofre.jpg"
+  },
+  {
+   "id": "c1d4e868d3",
+   "src": "photos/b_ss/c1d4e868d3.jpg",
+   "credit": "User Spike / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:San_Sebastian_Basilica_of_Saint_Mary_of_Coro_002_edited.jpg",
+   "from": "File:San Sebastian Basilica of Saint Mary of Coro 002 edited.jpg"
+  },
+  {
+   "id": "6d62973dcb",
+   "src": "photos/b_ss/6d62973dcb.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:San_Sebastian_47.jpg",
+   "from": "File:San Sebastian 47.jpg"
+  },
+  {
+   "id": "d9757e76e8",
+   "src": "photos/b_ss/d9757e76e8.jpg",
+   "credit": "Jean Michel Etchecolonea / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Donosti_D%C3%A9putation_Forale.jpg",
+   "from": "File:Donosti Députation Forale.jpg"
+  },
+  {
+   "id": "21682d5792",
+   "src": "photos/b_ss/21682d5792.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:San_Sebastian_-_Teatro_Victoria_Eugenia.jpg",
+   "from": "File:San Sebastian - Teatro Victoria Eugenia.jpg"
+  },
+  {
+   "id": "f034363097",
+   "src": "photos/b_ss/f034363097.jpg",
+   "credit": "Mike_el Madrileño (https://www.flickr.com/photos/notunlike/) / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Hotel_Maria_Cristina_San_Sebastian.jpg",
+   "from": "File:Hotel Maria Cristina San Sebastian.jpg"
+  },
+  {
+   "id": "f71fe12ed6",
+   "src": "photos/b_ss/f71fe12ed6.jpg",
+   "credit": "Phillip Maiwald (Nikopol) / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Igueldo_lighthouse_at_San_Sebastian.jpg",
+   "from": "File:Igueldo lighthouse at San Sebastian.jpg"
+  },
+  {
+   "id": "556a189e6b",
+   "src": "photos/b_ss/556a189e6b.jpg",
+   "credit": "Unknown / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Amara_Errondotik_urumea.jpg",
+   "from": "File:Amara Errondotik urumea.jpg"
+  },
+  {
+   "id": "16a5142415",
+   "src": "photos/b_ss/16a5142415.jpg",
+   "credit": "Josu Goñi Etxabe / Wikimedia Commons",
+   "license": "Public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Patxillardegi_baserria_Donostia_2007.JPG",
+   "from": "File:Patxillardegi baserria Donostia 2007.JPG"
+  },
+  {
+   "id": "ceeeab5f27",
+   "src": "photos/b_ss/ceeeab5f27.jpg",
+   "credit": "Pablo Theissen / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Plaza_Constituci%C3%B3n.jpg",
+   "from": "File:Plaza Constitución.jpg"
+  }
+ ],
+ "bellasartes": [
+  {
+   "id": "5f1c4f072f",
+   "src": "photos/bellasartes/5f1c4f072f.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Raquel_Meller_como_Venus,_Julio_Romero_de_Torres.jpg",
+   "from": "File:Raquel Meller como Venus, Julio Romero de Torres.jpg"
+  },
+  {
+   "id": "6fe52142aa",
+   "src": "photos/bellasartes/6fe52142aa.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Sacrificio_de_Isaac,_Pedro_de_Orrente.jpg",
+   "from": "File:Sacrificio de Isaac, Pedro de Orrente.jpg"
+  },
+  {
+   "id": "2b2b903bbc",
+   "src": "photos/bellasartes/2b2b903bbc.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:La_Sagrada_Parentela,_Francisco_de_Herrera_el_Viejo.jpg",
+   "from": "File:La Sagrada Parentela, Francisco de Herrera el Viejo.jpg"
+  },
+  {
+   "id": "bb00cf6d8f",
+   "src": "photos/bellasartes/bb00cf6d8f.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Felipe_II,_Antonio_Moro.jpg",
+   "from": "File:Felipe II, Antonio Moro.jpg"
+  },
+  {
+   "id": "41f6d1033b",
+   "src": "photos/bellasartes/41f6d1033b.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:La_Inmaculada_Concepci%C3%B3n,_Jos%C3%A9_Antol%C3%ADnez.jpg",
+   "from": "File:La Inmaculada Concepción, José Antolínez.jpg"
+  },
+  {
+   "id": "acb43d68a9",
+   "src": "photos/bellasartes/acb43d68a9.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Canastilla_de_flores,_Juan_de_Arellano.jpg",
+   "from": "File:Canastilla de flores, Juan de Arellano.jpg"
+  },
+  {
+   "id": "57aa68b798",
+   "src": "photos/bellasartes/57aa68b798.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Santa_Isabel_de_Turingia,_Francisco_de_Zurbar%C3%A1n.jpg",
+   "from": "File:Santa Isabel de Turingia, Francisco de Zurbarán.jpg"
+  },
+  {
+   "id": "f6eba28c7b",
+   "src": "photos/bellasartes/f6eba28c7b.jpg",
+   "credit": "Pedro J Pacheco / Wikimedia Commons",
+   "license": "CC BY-SA 3.0 es",
+   "link": "https://commons.wikimedia.org/wiki/File:Museo_de_Bellas_Artes_de_Bilbao.jpg",
+   "from": "File:Museo de Bellas Artes de Bilbao.jpg"
+  },
+  {
+   "id": "429b452d73",
+   "src": "photos/bellasartes/429b452d73.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:La_Adoraci%C3%B3n_de_los_pastores,_Juan_Ribalta.jpg",
+   "from": "File:La Adoración de los pastores, Juan Ribalta.jpg"
+  },
+  {
+   "id": "23ce33a495",
+   "src": "photos/bellasartes/23ce33a495.jpg",
+   "credit": "Xabier / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Ampliaci%C3%B3n_del_Museo_de_Bellas_Artes_de_Bilbao_(2026)_9.jpg",
+   "from": "File:Ampliación del Museo de Bellas Artes de Bilbao (2026) 9.jpg"
+  }
+ ],
+ "guggenheim": [
+  {
+   "id": "9af703f6c2",
+   "src": "photos/guggenheim/9af703f6c2.jpg",
+   "credit": "Naotake Murayama / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim,_Bilbao_(31273245344).jpg",
+   "from": "File:Museo Guggenheim, Bilbao (31273245344).jpg"
+  },
+  {
+   "id": "4396565bfb",
+   "src": "photos/guggenheim/4396565bfb.jpg",
+   "credit": "Mikel Arrazola / Wikimedia Commons",
+   "license": "CC BY 3.0 es",
+   "link": "https://commons.wikimedia.org/wiki/File:Guggenheim_Bilbao_aerial_view.jpg",
+   "from": "File:Guggenheim Bilbao aerial view.jpg"
+  },
+  {
+   "id": "5762f7e915",
+   "src": "photos/guggenheim/5762f7e915.jpg",
+   "credit": "Xabier / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Interior_of_Guggenheim_Museum_Bilbao.jpg",
+   "from": "File:Interior of Guggenheim Museum Bilbao.jpg"
+  },
+  {
+   "id": "f4ae961bf5",
+   "src": "photos/guggenheim/f4ae961bf5.jpg",
+   "credit": "Ermell / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_Guggenheim_1190444.jpg",
+   "from": "File:Bilbao Guggenheim 1190444.jpg"
+  },
+  {
+   "id": "67aa2e968c",
+   "src": "photos/guggenheim/67aa2e968c.jpg",
+   "credit": "Jules Verne Times Two / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:-Tall_Tree_and_the_Eye-_by_Anish_Kapoor,_Guggenheim_Museum,_Bilbao,_Spain_(PPL3-Altered)_julesvernex2.jpg",
+   "from": "File:-Tall Tree and the Eye- by Anish Kapoor, Guggenheim Museum, Bilbao, Spain (PPL3-Altered) julesvernex2.jpg"
+  },
+  {
+   "id": "d17861acf2",
+   "src": "photos/guggenheim/d17861acf2.jpg",
+   "credit": "Jules Verne Times Two / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Interior_view_of_Guggenheim_Museum_entrance,_Bilbao,_Spain_(PPL1-Corrected)_julesvernex2.jpg",
+   "from": "File:Interior view of Guggenheim Museum entrance, Bilbao, Spain (PPL1-Corrected) julesvernex2.jpg"
+  },
+  {
+   "id": "4cdd69602c",
+   "src": "photos/guggenheim/4cdd69602c.jpg",
+   "credit": "Ermell / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_Guggenheim_1190400.jpg",
+   "from": "File:Bilbao Guggenheim 1190400.jpg"
+  },
+  {
+   "id": "e0bfe12de8",
+   "src": "photos/guggenheim/e0bfe12de8.jpg",
+   "credit": "Basotxerri / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Puente_La_Salve,_Guggenheim,_Torre_Iberdrola_01.jpg",
+   "from": "File:Bilbao - Puente La Salve, Guggenheim, Torre Iberdrola 01.jpg"
+  },
+  {
+   "id": "2593d8db69",
+   "src": "photos/guggenheim/2593d8db69.jpg",
+   "credit": "Jules Verne Times Two / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:-Puppy-,_by_Jeff_Koons,_Guggenheim_Museum,_Bilbao,_Spain_(PPL1-Corrected)_julesvernex2.jpg",
+   "from": "File:-Puppy-, by Jeff Koons, Guggenheim Museum, Bilbao, Spain (PPL1-Corrected) julesvernex2.jpg"
+  },
+  {
+   "id": "f54f8da318",
+   "src": "photos/guggenheim/f54f8da318.jpg",
+   "credit": "Basotxerri / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Museo_Guggenheim_01.jpg",
+   "from": "File:Bilbao - Museo Guggenheim 01.jpg"
+  }
+ ],
+ "plazanueva": [
+  {
+   "id": "c86012a228",
+   "src": "photos/plazanueva/c86012a228.jpg",
+   "credit": "Stegop / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao,_Plaza_Nueva,_52-2-4v.jpg",
+   "from": "File:Bilbao, Plaza Nueva, 52-2-4v.jpg"
+  },
+  {
+   "id": "1d94eb2a28",
+   "src": "photos/plazanueva/1d94eb2a28.jpg",
+   "credit": "Jose Luis Filpo Cabana / Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Euskaltzaindia._Plaza_Nueva_(Bilbao).jpg",
+   "from": "File:Euskaltzaindia. Plaza Nueva (Bilbao).jpg"
+  },
+  {
+   "id": "6882866f18",
+   "src": "photos/plazanueva/6882866f18.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Plaza_Nueva,_Bilbao.jpg",
+   "from": "File:Plaza Nueva, Bilbao.jpg"
+  },
+  {
+   "id": "983d97e3a6",
+   "src": "photos/plazanueva/983d97e3a6.jpg",
+   "credit": "Bizkaie.biz, Bizkaia irratia / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Ibilaldia_Abusu_2022.jpg",
+   "from": "File:Ibilaldia Abusu 2022.jpg"
+  },
+  {
+   "id": "6cfc5aa542",
+   "src": "photos/plazanueva/6cfc5aa542.jpg",
+   "credit": "No machine-readable author provided. Martin253~commonswiki a / Wikimedia Commons",
+   "license": "Public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Plaza_nueva_de_Bilbao.JPG",
+   "from": "File:Plaza nueva de Bilbao.JPG"
+  },
+  {
+   "id": "3e28445504",
+   "src": "photos/plazanueva/3e28445504.jpg",
+   "credit": "Fred Romero from Paris, France / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Euskaltzaindia_(28718834203).jpg",
+   "from": "File:Bilbao - Euskaltzaindia (28718834203).jpg"
+  },
+  {
+   "id": "6dc964a7a1",
+   "src": "photos/plazanueva/6dc964a7a1.jpg",
+   "credit": "Fred Romero from Paris, France / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Plaza_Barria_(29339788435).jpg",
+   "from": "File:Bilbao - Plaza Barria (29339788435).jpg"
+  },
+  {
+   "id": "137ac7f84c",
+   "src": "photos/plazanueva/137ac7f84c.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Plaza_Barria_(Plaza_Nueva)_01.jpg",
+   "from": "File:Bilbao - Plaza Barria (Plaza Nueva) 01.jpg"
+  },
+  {
+   "id": "a581156c0f",
+   "src": "photos/plazanueva/a581156c0f.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Plaza_Barria_(Plaza_Nueva)_02.jpg",
+   "from": "File:Bilbao - Plaza Barria (Plaza Nueva) 02.jpg"
+  },
+  {
+   "id": "f2a573703d",
+   "src": "photos/plazanueva/f2a573703d.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Plaza_Barria_02.JPG",
+   "from": "File:Bilbao - Plaza Barria 02.JPG"
+  }
+ ],
+ "euskalmuseoa": [
+  {
+   "id": "790d8ecaab",
+   "src": "photos/euskalmuseoa/790d8ecaab.jpg",
+   "credit": "Ksarasola / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bego%C3%B1a_Echevarria_Erakusketa_Euskal_Museoa_2018_07.jpg",
+   "from": "File:Begoña Echevarria Erakusketa Euskal Museoa 2018 07.jpg"
+  },
+  {
+   "id": "f845f36481",
+   "src": "photos/euskalmuseoa/f845f36481.jpg",
+   "credit": "Ksarasola / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bego%C3%B1a_Echevarria_Erakusketa_Euskal_Museoa_2018_06.jpg",
+   "from": "File:Begoña Echevarria Erakusketa Euskal Museoa 2018 06.jpg"
+  },
+  {
+   "id": "652041a2e1",
+   "src": "photos/euskalmuseoa/652041a2e1.jpg",
+   "credit": "Ksarasola / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bego%C3%B1a_Echevarria_Erakusketa_Euskal_Museoa_2018_05.jpg",
+   "from": "File:Begoña Echevarria Erakusketa Euskal Museoa 2018 05.jpg"
+  },
+  {
+   "id": "2e836c60c0",
+   "src": "photos/euskalmuseoa/2e836c60c0.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Sarc%C3%B3fagos_del_Claustro_de_San_Andr%C3%A9s,_Bilbao.jpg",
+   "from": "File:Sarcófagos del Claustro de San Andrés, Bilbao.jpg"
+  },
+  {
+   "id": "dece654a1c",
+   "src": "photos/euskalmuseoa/dece654a1c.jpg",
+   "credit": "Ksarasola / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bego%C3%B1a_Echevarria_Erakusketa_Euskal_Museoa_2018_12.jpg",
+   "from": "File:Begoña Echevarria Erakusketa Euskal Museoa 2018 12.jpg"
+  },
+  {
+   "id": "951d43e878",
+   "src": "photos/euskalmuseoa/951d43e878.jpg",
+   "credit": "Ksarasola / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bego%C3%B1a_Echevarria_EuskalMuseoa_20181216.jpg",
+   "from": "File:Begoña Echevarria EuskalMuseoa 20181216.jpg"
+  },
+  {
+   "id": "ca951e85a9",
+   "src": "photos/euskalmuseoa/ca951e85a9.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Museo_Arqueol%C3%B3gico,_Etnogr%C3%A1fico_e_Hist%C3%B3rico_Vasco_(Claustro_de_los_Santos_Juanes)_1.jpg",
+   "from": "File:Bilbao - Museo Arqueológico, Etnográfico e Histórico Vasco (Claustro de los Santos Juanes) 1.jpg"
+  },
+  {
+   "id": "0716da61de",
+   "src": "photos/euskalmuseoa/0716da61de.jpg",
+   "credit": "Ksarasola / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bego%C3%B1a_Echevarria_Erakusketa_Euskal_Museoa_2018_08.jpg",
+   "from": "File:Begoña Echevarria Erakusketa Euskal Museoa 2018 08.jpg"
+  },
+  {
+   "id": "5c64df075e",
+   "src": "photos/euskalmuseoa/5c64df075e.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Euskal_Museoa,_entrada.jpg",
+   "from": "File:Bilbao - Euskal Museoa, entrada.jpg"
+  },
+  {
+   "id": "53f046b9f2",
+   "src": "photos/euskalmuseoa/53f046b9f2.jpg",
+   "credit": "Serg!o / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Cabeza_Mesterika.jpg",
+   "from": "File:Cabeza Mesterika.jpg"
+  }
+ ],
+ "artxanda": [
+  {
+   "id": "e53dbbce40",
+   "src": "photos/artxanda/e53dbbce40.jpg",
+   "credit": "Thomas Cloer from München, Deutschland / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_Funicular_de_Archanda_-_174_(5237916).jpg",
+   "from": "File:Bilbao Funicular de Archanda - 174 (5237916).jpg"
+  },
+  {
+   "id": "29e5e4e023",
+   "src": "photos/artxanda/29e5e4e023.jpg",
+   "credit": "Jules Verne Times Two / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Intersection_of_two_Artxanda_funiculars,_Bilbao,_Spain_(PPL1-Corrected)_julesvernex2.jpg",
+   "from": "File:Intersection of two Artxanda funiculars, Bilbao, Spain (PPL1-Corrected) julesvernex2.jpg"
+  },
+  {
+   "id": "0b76ba50d2",
+   "src": "photos/artxanda/0b76ba50d2.jpg",
+   "credit": "Wayne77 / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao-22.jpg",
+   "from": "File:Bilbao-22.jpg"
+  },
+  {
+   "id": "3493a2e1ed",
+   "src": "photos/artxanda/3493a2e1ed.jpg",
+   "credit": "Alberto-g-rovi / Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Fonicular_de_Artxanda_(2).jpg",
+   "from": "File:Fonicular de Artxanda (2).jpg"
+  },
+  {
+   "id": "99e342d2e9",
+   "src": "photos/artxanda/99e342d2e9.jpg",
+   "credit": "Moniquiña / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Conductora_funicular_Archanda.jpg",
+   "from": "File:Conductora funicular Archanda.jpg"
+  },
+  {
+   "id": "184d69f60d",
+   "src": "photos/artxanda/184d69f60d.jpg",
+   "credit": "Wayne77 / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao-20.jpg",
+   "from": "File:Bilbao-20.jpg"
+  },
+  {
+   "id": "4020115bd5",
+   "src": "photos/artxanda/4020115bd5.jpg",
+   "credit": "Ardfern / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Funicular_Artxanda,_Bilbao,_July_2010_(02).JPG",
+   "from": "File:Funicular Artxanda, Bilbao, July 2010 (02).JPG"
+  },
+  {
+   "id": "591ae3b448",
+   "src": "photos/artxanda/591ae3b448.jpg",
+   "credit": "Tommie Hansen / Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Tram_to_the_mountain_i_Bilbao,_Spain_-_panoramio.jpg",
+   "from": "File:Tram to the mountain i Bilbao, Spain - panoramio.jpg"
+  },
+  {
+   "id": "1309ca5973",
+   "src": "photos/artxanda/1309ca5973.jpg",
+   "credit": "pere prlpz / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Funicular_d%27Artxanda_i_ajuntament_de_Bilbao_des_del_pont_de_l%27Arenal_P1270338.jpg",
+   "from": "File:Funicular d'Artxanda i ajuntament de Bilbao des del pont de l'Arenal P1270338.jpg"
+  },
+  {
+   "id": "10d5ec66ec",
+   "src": "photos/artxanda/10d5ec66ec.jpg",
+   "credit": "Ardfern / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Funicular_Artxanda,_Bilbao,_July_2010_(06).JPG",
+   "from": "File:Funicular Artxanda, Bilbao, July 2010 (06).JPG"
+  }
+ ],
+ "puentebizkaia": [
+  {
+   "id": "6e1bb67a31",
+   "src": "photos/puentebizkaia/6e1bb67a31.jpg",
+   "credit": "Ebaki / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bizkaia_zubia_-_Puente_Bizkaia.jpg",
+   "from": "File:Bizkaia zubia - Puente Bizkaia.jpg"
+  },
+  {
+   "id": "3753f66134",
+   "src": "photos/puentebizkaia/3753f66134.jpg",
+   "credit": "José Ligero Loarte / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Puente_de_Vizcaya_--_2021_--_Portugalete,_Espa%C3%B1a.jpg",
+   "from": "File:Puente de Vizcaya -- 2021 -- Portugalete, España.jpg"
+  },
+  {
+   "id": "493c7a1843",
+   "src": "photos/puentebizkaia/493c7a1843.jpg",
+   "credit": "Jose María Ligero Loarte / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Puente_de_Vizcaya,_detalle_--_2021_--_Portugalete,_Espa%C3%B1a.jpg",
+   "from": "File:Puente de Vizcaya, detalle -- 2021 -- Portugalete, España.jpg"
+  },
+  {
+   "id": "f30bc36041",
+   "src": "photos/puentebizkaia/f30bc36041.jpg",
+   "credit": "Niels Johannes / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Encounter_(IMO_9255775)_Getxo-Portugalete_2019.jpg",
+   "from": "File:Encounter (IMO 9255775) Getxo-Portugalete 2019.jpg"
+  },
+  {
+   "id": "d43d495bbe",
+   "src": "photos/puentebizkaia/d43d495bbe.jpg",
+   "credit": "Image details Casio EX ZR1000 Orikrin1998 CC-BY-3.0 / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Pont_de_Biscaye3.JPG",
+   "from": "File:Pont de Biscaye3.JPG"
+  },
+  {
+   "id": "dd6efc100e",
+   "src": "photos/puentebizkaia/dd6efc100e.jpg",
+   "credit": "MorenaClara / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Puente_Bizkaia_Colgante.jpg",
+   "from": "File:Puente Bizkaia Colgante.jpg"
+  },
+  {
+   "id": "7cce83a8e7",
+   "src": "photos/puentebizkaia/7cce83a8e7.jpg",
+   "credit": "Gorkaazk / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bizkaia_zubia_azpitik_ikusia.jpg",
+   "from": "File:Bizkaia zubia azpitik ikusia.jpg"
+  },
+  {
+   "id": "9359437fe9",
+   "src": "photos/puentebizkaia/9359437fe9.jpg",
+   "credit": "Tito / Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:2009_10_28_concurso_IX_puentes_ingenieros_bilbao_006.jpg",
+   "from": "File:2009 10 28 concurso IX puentes ingenieros bilbao 006.jpg"
+  },
+  {
+   "id": "4a8d4e3e32",
+   "src": "photos/puentebizkaia/4a8d4e3e32.jpg",
+   "credit": "Javierme Javier Mediavilla Ezquibela / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:2016_08_14_Bizkaia_Zubia_itsasadarra.jpg",
+   "from": "File:2016 08 14 Bizkaia Zubia itsasadarra.jpg"
+  },
+  {
+   "id": "4fa3f46a40",
+   "src": "photos/puentebizkaia/4fa3f46a40.jpg",
+   "credit": "Pacopac / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:3_km_an_h_speed_limit_road_signs.jpg",
+   "from": "File:3 km an h speed limit road signs.jpg"
+  }
+ ],
+ "gernika": [
+  {
+   "id": "84ec10e09f",
+   "src": "photos/gernika/84ec10e09f.jpg",
+   "credit": "TheFaico / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bakean_museoa.jpg",
+   "from": "File:Bakean museoa.jpg"
+  },
+  {
+   "id": "eb5e800f65",
+   "src": "photos/gernika/eb5e800f65.jpg",
+   "credit": "Adam Jones from Kelowna, BC, Canada / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Visitors_in_Hall_of_Museum_of_Peace_-_Gernika_(Guernica)_-_Bascay_-_Spain_(14605255276).jpg",
+   "from": "File:Visitors in Hall of Museum of Peace - Gernika (Guernica) - Bascay - Spain (14605255276).jpg"
+  },
+  {
+   "id": "24ea644562",
+   "src": "photos/gernika/24ea644562.jpg",
+   "credit": "museodelapaz.eus",
+   "license": "",
+   "link": "https://www.museodelapaz.eus/en/museum/visit-information/",
+   "from": "https://www.museodelapaz.eus/wp-content/uploads/2026/12/1.jpg"
+  },
+  {
+   "id": "3cf44f12db",
+   "src": "photos/gernika/3cf44f12db.jpg",
+   "credit": "museodelapaz.eus",
+   "license": "",
+   "link": "https://www.museodelapaz.eus/en/museum/visit-information/",
+   "from": "https://www.museodelapaz.eus/wp-content/uploads/2026/11/1-1536x865.jpg"
+  },
+  {
+   "id": "7d9282c1d2",
+   "src": "photos/gernika/7d9282c1d2.jpg",
+   "credit": "museodelapaz.eus",
+   "license": "",
+   "link": "https://www.museodelapaz.eus/en/museum/visit-information/",
+   "from": "https://www.museodelapaz.eus/wp-content/uploads/2024/12/A3A2686-1-2048x1365.jpg"
+  },
+  {
+   "id": "763aeba63c",
+   "src": "photos/gernika/763aeba63c.jpg",
+   "credit": "museodelapaz.eus",
+   "license": "",
+   "link": "https://www.museodelapaz.eus/en/museum/visit-information/",
+   "from": "https://www.museodelapaz.eus/wp-content/uploads/2024/12/A3A4680-2-1-1-2048x1365.jpg"
+  }
+ ],
+ "casajuntas": [
+  {
+   "id": "025df58f89",
+   "src": "photos/casajuntas/025df58f89.jpg",
+   "credit": "Telle / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Gernika_batzar_nagusiak1.jpg",
+   "from": "File:Gernika batzar nagusiak1.jpg"
+  },
+  {
+   "id": "dbb2f63c47",
+   "src": "photos/casajuntas/dbb2f63c47.jpg",
+   "credit": "Pere prlpz / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Casa_de_Juntes_de_Gernika_-_sala_i_vitrall.jpg",
+   "from": "File:Casa de Juntes de Gernika - sala i vitrall.jpg"
+  },
+  {
+   "id": "78d4b03a83",
+   "src": "photos/casajuntas/78d4b03a83.jpg",
+   "credit": "Jean Michel Etchecolonea / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Batzar_Vue_Generale.jpg",
+   "from": "File:Batzar Vue Generale.jpg"
+  },
+  {
+   "id": "8f1260817b",
+   "src": "photos/casajuntas/8f1260817b.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC BY-SA 3.0 es",
+   "link": "https://commons.wikimedia.org/wiki/File:Guernica_-_Casa_de_Juntas,_Tribuna_Juradera.jpg",
+   "from": "File:Guernica - Casa de Juntas, Tribuna Juradera.jpg"
+  },
+  {
+   "id": "31f0164365",
+   "src": "photos/casajuntas/31f0164365.jpg",
+   "credit": "Jean Michel Etchecolonea / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Batzar_Extrait_Discours.jpg",
+   "from": "File:Batzar Extrait Discours.jpg"
+  },
+  {
+   "id": "38fc52229f",
+   "src": "photos/casajuntas/38fc52229f.jpg",
+   "credit": "EAJ-PNV Gipuzkoa from Euskadi/Euskal Herria / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:2016_11_26_Gernika_(32620927471).jpg",
+   "from": "File:2016 11 26 Gernika (32620927471).jpg"
+  },
+  {
+   "id": "00ab52fe46",
+   "src": "photos/casajuntas/00ab52fe46.jpg",
+   "credit": "Roberto Chamoso G / Wikimedia Commons",
+   "license": "CC BY-SA 3.0 es",
+   "link": "https://commons.wikimedia.org/wiki/File:Ante_Dios_humillado_en_pie_sobre_la_tierra_vasca_en_recuerdo_de_los_antepasados_bajo_el_%C3%81rbol_de_Guernica_ante_vosotros_representantes_del_pueblo_juro_desempe%C3%B1ar_fielmente_mi.JPG",
+   "from": "File:Ante Dios humillado en pie sobre la tierra vasca en recuerdo de los antepasados bajo el Árbol de Guernica ante vosotros representantes del pueblo juro desempeñar fielmente mi.JPG"
+  },
+  {
+   "id": "3074ea3987",
+   "src": "photos/casajuntas/3074ea3987.jpg",
+   "credit": "Jean Michel Etchecolonea / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Batzar_Fa%C3%A7ade.jpg",
+   "from": "File:Batzar Façade.jpg"
+  },
+  {
+   "id": "c8ead0c855",
+   "src": "photos/casajuntas/c8ead0c855.jpg",
+   "credit": "txukrutman / Wikimedia Commons",
+   "license": "CC BY-SA 3.0 es",
+   "link": "https://commons.wikimedia.org/wiki/File:Casa_de_Juntas_2012-09-20_11-17-08.jpg",
+   "from": "File:Casa de Juntas 2012-09-20 11-17-08.jpg"
+  },
+  {
+   "id": "92c7576dc6",
+   "src": "photos/casajuntas/92c7576dc6.jpg",
+   "credit": "Roberto Chamoso G / Wikimedia Commons",
+   "license": "CC BY-SA 3.0 es",
+   "link": "https://commons.wikimedia.org/wiki/File:Casa_de_Juntas_de_Gernika-Gernikako_Batzarretxea._Gernika-Lumo,_Vizcaya-Bizkaia..JPG",
+   "from": "File:Casa de Juntas de Gernika-Gernikako Batzarretxea. Gernika-Lumo, Vizcaya-Bizkaia..JPG"
+  }
+ ],
+ "concha": [
+  {
+   "id": "5b8ee71d54",
+   "src": "photos/concha/5b8ee71d54.jpg",
+   "credit": "No machine-readable author provided. Josugoni assumed (based / Wikimedia Commons",
+   "license": "Public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Donostia_Kontxa_Loretope_gainetik2.JPG",
+   "from": "File:Donostia Kontxa Loretope gainetik2.JPG"
+  },
+  {
+   "id": "166037d3e6",
+   "src": "photos/concha/166037d3e6.jpg",
+   "credit": "Ermell / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:San_Sebastian_Kontxa_beach_190363.jpg",
+   "from": "File:San Sebastian Kontxa beach 190363.jpg"
+  },
+  {
+   "id": "6201728dc0",
+   "src": "photos/concha/6201728dc0.jpg",
+   "credit": "Ermell / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:San_Sebastian_La_Concha-20120902-RM-125922.jpg",
+   "from": "File:San Sebastian La Concha-20120902-RM-125922.jpg"
+  },
+  {
+   "id": "3a45eb024e",
+   "src": "photos/concha/3a45eb024e.jpg",
+   "credit": "Ermell / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:San_Sebastian_Kontxa_beach_1190650.jpg",
+   "from": "File:San Sebastian Kontxa beach 1190650.jpg"
+  },
+  {
+   "id": "d094271aba",
+   "src": "photos/concha/d094271aba.jpg",
+   "credit": "Sami Mlouhi / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Playa_de_la_Concha_-_Kontxa_hondartza_-_Beach_of_La_Concha_photo4.jpg",
+   "from": "File:Playa de la Concha - Kontxa hondartza - Beach of La Concha photo4.jpg"
+  },
+  {
+   "id": "646ffc869b",
+   "src": "photos/concha/646ffc869b.jpg",
+   "credit": "Mariordo (Mario Roberto Durán Ortiz) / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:San_Sebastian_Playa_de_La_Concha_06_2012_2505.jpg",
+   "from": "File:San Sebastian Playa de La Concha 06 2012 2505.jpg"
+  },
+  {
+   "id": "86bd484489",
+   "src": "photos/concha/86bd484489.jpg",
+   "credit": "Joxemai / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Kontxa_hondartza_0009.JPG",
+   "from": "File:Kontxa hondartza 0009.JPG"
+  },
+  {
+   "id": "db901d677f",
+   "src": "photos/concha/db901d677f.jpg",
+   "credit": "Joxemai / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Kontxa_ulia.JPG",
+   "from": "File:Kontxa ulia.JPG"
+  },
+  {
+   "id": "19681f804e",
+   "src": "photos/concha/19681f804e.jpg",
+   "credit": "Joxemai / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Urgull_kontxa.JPG",
+   "from": "File:Urgull kontxa.JPG"
+  },
+  {
+   "id": "143465647f",
+   "src": "photos/concha/143465647f.jpg",
+   "credit": "Joxemai / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Kontxa_0003.JPG",
+   "from": "File:Kontxa 0003.JPG"
+  }
+ ],
+ "bio": [],
+ "gaztelugatxe": [
+  {
+   "id": "1bd0e8a13d",
+   "src": "photos/gaztelugatxe/1bd0e8a13d.jpg",
+   "credit": "Pacopac / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Baselizari_Gaztelugatxeko_Doniene_01.jpg",
+   "from": "File:Baselizari Gaztelugatxeko Doniene 01.jpg"
+  },
+  {
+   "id": "9759756693",
+   "src": "photos/gaztelugatxe/9759756693.jpg",
+   "credit": "Telle / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Gaztelugatxe_doniene_baseliza.jpg",
+   "from": "File:Gaztelugatxe doniene baseliza.jpg"
+  },
+  {
+   "id": "ef8c182b93",
+   "src": "photos/gaztelugatxe/ef8c182b93.jpg",
+   "credit": "Pacopac / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Baselizari_Gaztelugatxeko_Doniene_02.jpg",
+   "from": "File:Baselizari Gaztelugatxeko Doniene 02.jpg"
+  },
+  {
+   "id": "ec297f1a22",
+   "src": "photos/gaztelugatxe/ec297f1a22.jpg",
+   "credit": "Telle / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Gaztelugatxe_doniene_baseliza_1.jpg",
+   "from": "File:Gaztelugatxe doniene baseliza 1.jpg"
+  },
+  {
+   "id": "2481d183cb",
+   "src": "photos/gaztelugatxe/2481d183cb.jpg",
+   "credit": "Telle / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Gaztelugatxe_doniene_baseliza_2.jpg",
+   "from": "File:Gaztelugatxe doniene baseliza 2.jpg"
+  },
+  {
+   "id": "33a5a99886",
+   "src": "photos/gaztelugatxe/33a5a99886.jpg",
+   "credit": "Telle / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Gaztelugatxe_doniene_baseliza_3.jpg",
+   "from": "File:Gaztelugatxe doniene baseliza 3.jpg"
+  },
+  {
+   "id": "d806c963d0",
+   "src": "photos/gaztelugatxe/d806c963d0.jpg",
+   "credit": "Telle / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Gaztelugatxe_doniene_baseliza_4.jpg",
+   "from": "File:Gaztelugatxe doniene baseliza 4.jpg"
+  },
+  {
+   "id": "631821555e",
+   "src": "photos/gaztelugatxe/631821555e.jpg",
+   "credit": "Ander Abadia Zallo / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Gaztelugatxe_klasikoa_02.jpg",
+   "from": "File:Gaztelugatxe klasikoa 02.jpg"
+  },
+  {
+   "id": "4d7172d35f",
+   "src": "photos/gaztelugatxe/4d7172d35f.jpg",
+   "credit": "Ander Abadia Zallo / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Gaztelugatxe_klasikoa.jpg",
+   "from": "File:Gaztelugatxe klasikoa.jpg"
+  },
+  {
+   "id": "6866641986",
+   "src": "photos/gaztelugatxe/6866641986.jpg",
+   "credit": "Gari Araolaza / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Gaztelugatxe.jpg",
+   "from": "File:Gaztelugatxe.jpg"
+  }
+ ],
+ "bermeo": [
+  {
+   "id": "372f5a908b",
+   "src": "photos/bermeo/372f5a908b.jpg",
+   "credit": "Telle / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bermeo_city_hall.jpg",
+   "from": "File:Bermeo city hall.jpg"
+  },
+  {
+   "id": "7871853fa3",
+   "src": "photos/bermeo/7871853fa3.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bermeo_-_Ayuntamiento_1.JPG",
+   "from": "File:Bermeo - Ayuntamiento 1.JPG"
+  },
+  {
+   "id": "0fc15fac78",
+   "src": "photos/bermeo/0fc15fac78.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bermeo_-_Ayuntamiento_2.JPG",
+   "from": "File:Bermeo - Ayuntamiento 2.JPG"
+  },
+  {
+   "id": "68fe6dbdbf",
+   "src": "photos/bermeo/68fe6dbdbf.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bermeo_-_Ayuntamiento_3.JPG",
+   "from": "File:Bermeo - Ayuntamiento 3.JPG"
+  },
+  {
+   "id": "a2d02c4c14",
+   "src": "photos/bermeo/a2d02c4c14.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bermeo_-_Ayuntamiento_4.JPG",
+   "from": "File:Bermeo - Ayuntamiento 4.JPG"
+  },
+  {
+   "id": "b7f7ac627a",
+   "src": "photos/bermeo/b7f7ac627a.jpg",
+   "credit": "Txo / Wikimedia Commons",
+   "license": "Public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Bermeo_ayuntamiento.JPG",
+   "from": "File:Bermeo ayuntamiento.JPG"
+  },
+  {
+   "id": "42543a72c0",
+   "src": "photos/bermeo/42543a72c0.jpg",
+   "credit": "Telle / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bermeo_mediaval_festivity.jpg",
+   "from": "File:Bermeo mediaval festivity.jpg"
+  },
+  {
+   "id": "e473cb9bbb",
+   "src": "photos/bermeo/e473cb9bbb.jpg",
+   "credit": "Auriartsan1 / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bermeoko_Udala.jpg",
+   "from": "File:Bermeoko Udala.jpg"
+  },
+  {
+   "id": "77e55c960e",
+   "src": "photos/bermeo/77e55c960e.jpg",
+   "credit": "Goiena / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Idurre_Bideguren_Bermeoko_alkatea3_tokikom.jpg",
+   "from": "File:Idurre Bideguren Bermeoko alkatea3 tokikom.jpg"
+  },
+  {
+   "id": "f99b2a7166",
+   "src": "photos/bermeo/f99b2a7166.jpg",
+   "credit": "Josi / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Aritzatxuko_hondartza.jpg",
+   "from": "File:Aritzatxuko hondartza.jpg"
+  }
+ ],
+ "mundaka": [
+  {
+   "id": "c7786c2926",
+   "src": "photos/mundaka/c7786c2926.jpg",
+   "credit": "kurtsik from Euskal Herria / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Mundaka_eta_Ogono.jpg",
+   "from": "File:Mundaka eta Ogono.jpg"
+  },
+  {
+   "id": "dd2293774e",
+   "src": "photos/mundaka/dd2293774e.jpg",
+   "credit": "Josi / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Mundaka_(Sahiesbidea-Variante)_(1977).jpg",
+   "from": "File:Mundaka (Sahiesbidea-Variante) (1977).jpg"
+  },
+  {
+   "id": "402ddf46a8",
+   "src": "photos/mundaka/402ddf46a8.jpg",
+   "credit": "Oraina / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:EAJ_alderdiko_egoitza_Mundakan.jpg",
+   "from": "File:EAJ alderdiko egoitza Mundakan.jpg"
+  },
+  {
+   "id": "197872edfa",
+   "src": "photos/mundaka/197872edfa.jpg",
+   "credit": "Telle / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Mundaka.JPG",
+   "from": "File:Mundaka.JPG"
+  },
+  {
+   "id": "6e17b60b20",
+   "src": "photos/mundaka/6e17b60b20.jpg",
+   "credit": "Oraina / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Gogoragarria_Mundaka_inguruan_hil_zen_gazte_bati.jpg",
+   "from": "File:Gogoragarria Mundaka inguruan hil zen gazte bati.jpg"
+  },
+  {
+   "id": "3a54aef10d",
+   "src": "photos/mundaka/3a54aef10d.jpg",
+   "credit": "Josi / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Mundaka_(Sahiesbidea-Variante)_(1990).jpg",
+   "from": "File:Mundaka (Sahiesbidea-Variante) (1990).jpg"
+  },
+  {
+   "id": "382af1589f",
+   "src": "photos/mundaka/382af1589f.jpg",
+   "credit": "Mikel Arrazola / Wikimedia Commons",
+   "license": "CC BY 3.0 es",
+   "link": "https://commons.wikimedia.org/wiki/File:Mundaka,_Euskal_Herria.jpg",
+   "from": "File:Mundaka, Euskal Herria.jpg"
+  },
+  {
+   "id": "db80bbbcc6",
+   "src": "photos/mundaka/db80bbbcc6.jpg",
+   "credit": "Ben Bender / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:48360_Mundaka,_Bizkaia,_Spain_-_panoramio.jpg",
+   "from": "File:48360 Mundaka, Bizkaia, Spain - panoramio.jpg"
+  },
+  {
+   "id": "8a789c05e0",
+   "src": "photos/mundaka/8a789c05e0.jpg",
+   "credit": "Frobles / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Casinodemundaca.JPG",
+   "from": "File:Casinodemundaca.JPG"
+  },
+  {
+   "id": "f4c598ec47",
+   "src": "photos/mundaka/f4c598ec47.jpg",
+   "credit": "MiguelAlanCS / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Mundaka_2023_-_51_pastel.jpg",
+   "from": "File:Mundaka 2023 - 51 pastel.jpg"
+  }
+ ],
+ "partevieja": [
+  {
+   "id": "c6dc5a4577",
+   "src": "photos/partevieja/c6dc5a4577.jpg",
+   "credit": "Mikel Arrazola / Wikimedia Commons",
+   "license": "CC BY 3.0 es",
+   "link": "https://commons.wikimedia.org/wiki/File:Donostiako_Alde_Zaharra,_Euskal_Herria.jpg",
+   "from": "File:Donostiako Alde Zaharra, Euskal Herria.jpg"
+  },
+  {
+   "id": "131fe1826e",
+   "src": "photos/partevieja/131fe1826e.jpg",
+   "credit": "Txapisotegi / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Etxebizitza_eskubidea_horma_irudia..jpg",
+   "from": "File:Etxebizitza eskubidea horma irudia..jpg"
+  },
+  {
+   "id": "966b745c99",
+   "src": "photos/partevieja/966b745c99.jpg",
+   "credit": "Txapisotegi / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Ka%C3%B1oyetan.jpg",
+   "from": "File:Kañoyetan.jpg"
+  },
+  {
+   "id": "e5219ba137",
+   "src": "photos/partevieja/e5219ba137.jpg",
+   "credit": "Txapisotegi / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:I%C3%B1igo_kalea.jpg",
+   "from": "File:Iñigo kalea.jpg"
+  },
+  {
+   "id": "dda218be20",
+   "src": "photos/partevieja/dda218be20.jpg",
+   "credit": "Txapisotegi / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Irrikitaldia_2025_(49481).jpg",
+   "from": "File:Irrikitaldia 2025 (49481).jpg"
+  },
+  {
+   "id": "66bfeb808f",
+   "src": "photos/partevieja/66bfeb808f.jpg",
+   "credit": "Txapisotegi / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Irrikitaldia_2025_(16217).jpg",
+   "from": "File:Irrikitaldia 2025 (16217).jpg"
+  },
+  {
+   "id": "4c42104576",
+   "src": "photos/partevieja/4c42104576.jpg",
+   "credit": "Txapisotegi / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Irrikitaldia_2025.jpg",
+   "from": "File:Irrikitaldia 2025.jpg"
+  },
+  {
+   "id": "a5607f1dde",
+   "src": "photos/partevieja/a5607f1dde.jpg",
+   "credit": "ataraliteratura / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:KOLDO_IZAGIRRE_Donostiako_parte_zaharrean.jpg",
+   "from": "File:KOLDO IZAGIRRE Donostiako parte zaharrean.jpg"
+  },
+  {
+   "id": "677e756ec4",
+   "src": "photos/partevieja/677e756ec4.jpg",
+   "credit": "Txapisotegi / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Poliziaren_aurkako_pankarta.jpg",
+   "from": "File:Poliziaren aurkako pankarta.jpg"
+  },
+  {
+   "id": "178d643796",
+   "src": "photos/partevieja/178d643796.jpg",
+   "credit": "Txapisotegi / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Gudari_Eguna_afixa.jpg",
+   "from": "File:Gudari Eguna afixa.jpg"
+  }
+ ],
+ "chillida": [
+  {
+   "id": "c4532ff6ef",
+   "src": "photos/chillida/c4532ff6ef.jpg",
+   "credit": "echiner1 from Valencia / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Chillida-Leku.jpg",
+   "from": "File:Chillida-Leku.jpg"
+  },
+  {
+   "id": "a31aabf3b5",
+   "src": "photos/chillida/a31aabf3b5.jpg",
+   "credit": "Rosino / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Leku06.jpg",
+   "from": "File:Leku06.jpg"
+  },
+  {
+   "id": "252f9b2020",
+   "src": "photos/chillida/252f9b2020.jpg",
+   "credit": "Anna / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Chillida_Leku_01.jpg",
+   "from": "File:Chillida Leku 01.jpg"
+  },
+  {
+   "id": "ef19c88d73",
+   "src": "photos/chillida/ef19c88d73.jpg",
+   "credit": "Isma Monfort / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Chillida_Leku_02.jpg",
+   "from": "File:Chillida Leku 02.jpg"
+  },
+  {
+   "id": "9632f40f11",
+   "src": "photos/chillida/9632f40f11.jpg",
+   "credit": "Isma Monfort / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Chillida_Leku_03.jpg",
+   "from": "File:Chillida Leku 03.jpg"
+  },
+  {
+   "id": "20979e8216",
+   "src": "photos/chillida/20979e8216.jpg",
+   "credit": "Isma Monfort / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Chillida_Leku_04.jpg",
+   "from": "File:Chillida Leku 04.jpg"
+  },
+  {
+   "id": "33efcb5084",
+   "src": "photos/chillida/33efcb5084.jpg",
+   "credit": "Isma Monfort / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Chillida_Leku_06.jpg",
+   "from": "File:Chillida Leku 06.jpg"
+  },
+  {
+   "id": "b66b1e9bfd",
+   "src": "photos/chillida/b66b1e9bfd.jpg",
+   "credit": "Esceptics / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Chillida_Leku_museum,_Hernani,_Spain.jpg",
+   "from": "File:Chillida Leku museum, Hernani, Spain.jpg"
+  },
+  {
+   "id": "423684d592",
+   "src": "photos/chillida/423684d592.jpg",
+   "credit": "Esceptics / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Chillida_Leku_Museum,_Hernani,_Spain.jpg",
+   "from": "File:Chillida Leku Museum, Hernani, Spain.jpg"
+  },
+  {
+   "id": "04ca895700",
+   "src": "photos/chillida/04ca895700.jpg",
+   "credit": "Angel de los Rios / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Chillida_Leku,_Guip%C3%BAzcua_-_Flickr_-_diocrio.jpg",
+   "from": "File:Chillida Leku, Guipúzcua - Flickr - diocrio.jpg"
+  }
+ ],
+ "peine": [
+  {
+   "id": "3d827d5406",
+   "src": "photos/peine/3d827d5406.jpg",
+   "credit": "Aldarabr / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Peine_de_los_vientos.jpg",
+   "from": "File:Peine de los vientos.jpg"
+  },
+  {
+   "id": "f04d6c09d3",
+   "src": "photos/peine/f04d6c09d3.jpg",
+   "credit": "Phillip Maiwald (Nikopol) / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Peine_del_viento_de_Eduardo_Chillida.jpg",
+   "from": "File:Peine del viento de Eduardo Chillida.jpg"
+  },
+  {
+   "id": "773d4e9356",
+   "src": "photos/peine/773d4e9356.jpg",
+   "credit": "Pixelillo / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Peine_de_los_vientos_de_Donostia.jpg",
+   "from": "File:Peine de los vientos de Donostia.jpg"
+  },
+  {
+   "id": "2e652ed87a",
+   "src": "photos/peine/2e652ed87a.jpg",
+   "credit": "Mssoller / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Peine_delviento.jpg",
+   "from": "File:Peine delviento.jpg"
+  },
+  {
+   "id": "b21d966181",
+   "src": "photos/peine/b21d966181.jpg",
+   "credit": "Javier Perez Montes / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:El_Peine_del_Viento_(pasado_y_futuro)_-_San_sebastian_01.jpg",
+   "from": "File:El Peine del Viento (pasado y futuro) - San sebastian 01.jpg"
+  },
+  {
+   "id": "11491307b8",
+   "src": "photos/peine/11491307b8.jpg",
+   "credit": "Kent Wang / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Peine_del_viento,_Donostia_04.jpg",
+   "from": "File:Peine del viento, Donostia 04.jpg"
+  },
+  {
+   "id": "f82150a91a",
+   "src": "photos/peine/f82150a91a.jpg",
+   "credit": "Rinzewind / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Haizearen_orrazia_0001.jpg",
+   "from": "File:Haizearen orrazia 0001.jpg"
+  },
+  {
+   "id": "c96dac66e0",
+   "src": "photos/peine/c96dac66e0.jpg",
+   "credit": "Christian Fenske (Gozatu! Donostia-San Sebastián) / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Die_Buffones_am_Peine_del_Viento_Bei_starkem_Wellengang_schie%C3%9Ft_die_Gischt_durch_%C3%96ffnungen_im_Fels.jpg",
+   "from": "File:Die Buffones am Peine del Viento Bei starkem Wellengang schießt die Gischt durch Öffnungen im Fels.jpg"
+  },
+  {
+   "id": "b6b42ab2ea",
+   "src": "photos/peine/b6b42ab2ea.jpg",
+   "credit": "Mery46 / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:El_peine_de_el_viento_Obra_de_Eduardo_Chillida,_Ubicada_en_San_Sebastian.jpg",
+   "from": "File:El peine de el viento Obra de Eduardo Chillida, Ubicada en San Sebastian.jpg"
+  },
+  {
+   "id": "a874dc2300",
+   "src": "photos/peine/a874dc2300.jpg",
+   "credit": "Mery46 / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:El_peine_de_el_viento,_Obra_de_Eduardo_Chillida,_Ubicada_en_San_Sebastian.jpg",
+   "from": "File:El peine de el viento, Obra de Eduardo Chillida, Ubicada en San Sebastian.jpg"
+  }
+ ],
+ "santelmo": [
+  {
+   "id": "82a6d7b195",
+   "src": "photos/santelmo/82a6d7b195.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:San_Sebastian_-_San_Telmo_07.jpg",
+   "from": "File:San Sebastian - San Telmo 07.jpg"
+  },
+  {
+   "id": "0e6348bc57",
+   "src": "photos/santelmo/0e6348bc57.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:San_Sebastian_-_San_Telmo_04.jpg",
+   "from": "File:San Sebastian - San Telmo 04.jpg"
+  },
+  {
+   "id": "7e3a584b1a",
+   "src": "photos/santelmo/7e3a584b1a.jpg",
+   "credit": "pere prlpz / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Trinitate_plaza_20180801_184409.jpg",
+   "from": "File:Trinitate plaza 20180801 184409.jpg"
+  },
+  {
+   "id": "da4d21012e",
+   "src": "photos/santelmo/da4d21012e.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:San_Sebastian_-_San_Telmo_06.jpg",
+   "from": "File:San Sebastian - San Telmo 06.jpg"
+  },
+  {
+   "id": "81d2ccc049",
+   "src": "photos/santelmo/81d2ccc049.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:San_Sebastian_-_San_Telmo_08.jpg",
+   "from": "File:San Sebastian - San Telmo 08.jpg"
+  },
+  {
+   "id": "84147132b9",
+   "src": "photos/santelmo/84147132b9.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:San_Sebastian_-_San_Telmo_05.jpg",
+   "from": "File:San Sebastian - San Telmo 05.jpg"
+  },
+  {
+   "id": "7fd67a9f86",
+   "src": "photos/santelmo/7fd67a9f86.jpg",
+   "credit": "Joxemai / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:San_telmo_2017_04_01.jpg",
+   "from": "File:San telmo 2017 04 01.jpg"
+  },
+  {
+   "id": "006f7f0e12",
+   "src": "photos/santelmo/006f7f0e12.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:San_Sebastian_-_San_Telmo_02.jpg",
+   "from": "File:San Sebastian - San Telmo 02.jpg"
+  },
+  {
+   "id": "f18b361943",
+   "src": "photos/santelmo/f18b361943.jpg",
+   "credit": "pere prlpz / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Zuloaga_plaza_20180801_183257.jpg",
+   "from": "File:Zuloaga plaza 20180801 183257.jpg"
+  },
+  {
+   "id": "c6e66e6372",
+   "src": "photos/santelmo/c6e66e6372.jpg",
+   "credit": "Joxemai / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:San_telmo_2017_04_02.jpg",
+   "from": "File:San telmo 2017 04 02.jpg"
+  }
+ ],
+ "hondarribia": [],
+ "biarritz": [
+  {
+   "id": "f5791cc321",
+   "src": "photos/biarritz/f5791cc321.jpg",
+   "credit": "Jörg Braukmann / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Rocher_de_la_Vierge_2022.jpg",
+   "from": "File:Rocher de la Vierge 2022.jpg"
+  },
+  {
+   "id": "a0a10b408a",
+   "src": "photos/biarritz/a0a10b408a.jpg",
+   "credit": "Damien / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Biarritz_rocher_de_la_vierge_6_(5849380573).jpg",
+   "from": "File:Biarritz rocher de la vierge 6 (5849380573).jpg"
+  },
+  {
+   "id": "ef21b361cc",
+   "src": "photos/biarritz/ef21b361cc.jpg",
+   "credit": "Artistosteles / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Roca_de_la_Virgen,_Biarritz_2.jpg",
+   "from": "File:Roca de la Virgen, Biarritz 2.jpg"
+  },
+  {
+   "id": "e724daf9a7",
+   "src": "photos/biarritz/e724daf9a7.jpg",
+   "credit": "Christian David / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Rocher_de_la_Vierge_depuis_Biarritz.jpg",
+   "from": "File:Rocher de la Vierge depuis Biarritz.jpg"
+  },
+  {
+   "id": "cceadf02a5",
+   "src": "photos/biarritz/cceadf02a5.jpg",
+   "credit": "Christian David / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Rocher_de_la_Vierge_depuis_l%27esplanade_(1).jpg",
+   "from": "File:Rocher de la Vierge depuis l'esplanade (1).jpg"
+  },
+  {
+   "id": "dc8dbbdfb0",
+   "src": "photos/biarritz/dc8dbbdfb0.jpg",
+   "credit": "Artistosteles / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Roca_de_la_Virgen,_Biarritz_4.jpg",
+   "from": "File:Roca de la Virgen, Biarritz 4.jpg"
+  },
+  {
+   "id": "4290d2f016",
+   "src": "photos/biarritz/4290d2f016.jpg",
+   "credit": "Artistosteles / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Roca_de_la_Virgen,_Biarritz_6.jpg",
+   "from": "File:Roca de la Virgen, Biarritz 6.jpg"
+  },
+  {
+   "id": "1594cb9364",
+   "src": "photos/biarritz/1594cb9364.jpg",
+   "credit": "W. Bulach / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:00_2788_Rocher_de_la_Vierge,_Biarritz.jpg",
+   "from": "File:00 2788 Rocher de la Vierge, Biarritz.jpg"
+  },
+  {
+   "id": "f9f5187972",
+   "src": "photos/biarritz/f9f5187972.jpg",
+   "credit": "Morier, E. (18..-19..? ; photographe). Photographe Maugendre / Wikimedia Commons",
+   "license": "Public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:496_phot._en_6_albums,_don_du_baron_Bertrand_en_1894_-_btv1b8594569r_(0172_of_1046).jpg",
+   "from": "File:496 phot. en 6 albums, don du baron Bertrand en 1894 - btv1b8594569r (0172 of 1046).jpg"
+  },
+  {
+   "id": "e7452b5e0a",
+   "src": "photos/biarritz/e7452b5e0a.jpg",
+   "credit": "Magdus Laszló Hunga… / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:64200_Biarritz,_France_-_panoramio_(4).jpg",
+   "from": "File:64200 Biarritz, France - panoramio (4).jpg"
+  }
+ ],
+ "igueldo": [
+  {
+   "id": "cd4cfcaa37",
+   "src": "photos/igueldo/cd4cfcaa37.jpg",
+   "credit": "O. Morand / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Igeldo_funicular_1.jpg",
+   "from": "File:Igeldo funicular 1.jpg"
+  },
+  {
+   "id": "2eb5b8d3ea",
+   "src": "photos/igueldo/2eb5b8d3ea.jpg",
+   "credit": "Theklan / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Agua_de_Burlada_-_iragarkia_Igeldoko_funikularrean.jpg",
+   "from": "File:Agua de Burlada - iragarkia Igeldoko funikularrean.jpg"
+  },
+  {
+   "id": "b98c9d7f7f",
+   "src": "photos/igueldo/b98c9d7f7f.jpg",
+   "credit": "Sneeuwvlakte / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Cable_car_-_Donostia_-_entrance_building_(2026-08-09)-1.jpg",
+   "from": "File:Cable car - Donostia - entrance building (2026-08-09)-1.jpg"
+  },
+  {
+   "id": "50dabde316",
+   "src": "photos/igueldo/50dabde316.jpg",
+   "credit": "Sneeuwvlakte / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Cable_car_-_Donostia_-_entrance_building_(2026-08-09)-2.jpg",
+   "from": "File:Cable car - Donostia - entrance building (2026-08-09)-2.jpg"
+  },
+  {
+   "id": "b4c293f814",
+   "src": "photos/igueldo/b4c293f814.jpg",
+   "credit": "Theklan / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Escamas_Baquesil_-_iragarki_zaharra_Igeldoko_funikularrean.jpg",
+   "from": "File:Escamas Baquesil - iragarki zaharra Igeldoko funikularrean.jpg"
+  },
+  {
+   "id": "e4c4a74619",
+   "src": "photos/igueldo/e4c4a74619.jpg",
+   "credit": "Alberto-g-rovi / Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Fonicular_Monte_Igueldo_(1).jpg",
+   "from": "File:Fonicular Monte Igueldo (1).jpg"
+  },
+  {
+   "id": "0fe83446ae",
+   "src": "photos/igueldo/0fe83446ae.jpg",
+   "credit": "Luistxo / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Funikularra.jpg",
+   "from": "File:Funikularra.jpg"
+  },
+  {
+   "id": "d5c7a56930",
+   "src": "photos/igueldo/d5c7a56930.jpg",
+   "credit": "Luistxo / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Funikularrak_gurutzatzean.jpg",
+   "from": "File:Funikularrak gurutzatzean.jpg"
+  },
+  {
+   "id": "86cae399c9",
+   "src": "photos/igueldo/86cae399c9.jpg",
+   "credit": "Luistxo / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Igeldo_2409.jpg",
+   "from": "File:Igeldo 2409.jpg"
+  }
+ ],
+ "balenciaga": [
+  {
+   "id": "f8f9347d3c",
+   "src": "photos/balenciaga/f8f9347d3c.jpg",
+   "credit": "Zarateman / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Getaria_-_Palacio_de_Aldamar-Cristobal_Balenciaga_Museoa_2.JPG",
+   "from": "File:Getaria - Palacio de Aldamar-Cristobal Balenciaga Museoa 2.JPG"
+  },
+  {
+   "id": "c22a07ba68",
+   "src": "photos/balenciaga/c22a07ba68.jpg",
+   "credit": "Kippelboy / Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Balenciaga_Museoa_exhibit_05.JPG",
+   "from": "File:Balenciaga Museoa exhibit 05.JPG"
+  },
+  {
+   "id": "bb40642e94",
+   "src": "photos/balenciaga/bb40642e94.jpg",
+   "credit": "Irekia / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Balenciaga_museoa_inaugurazioa.jpg",
+   "from": "File:Balenciaga museoa inaugurazioa.jpg"
+  },
+  {
+   "id": "743832deb8",
+   "src": "photos/balenciaga/743832deb8.jpg",
+   "credit": "Luistxo / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Balenciaga,_Getaria.jpg",
+   "from": "File:Balenciaga, Getaria.jpg"
+  },
+  {
+   "id": "44941e23f1",
+   "src": "photos/balenciaga/44941e23f1.jpg",
+   "credit": "Luistxo / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Balenciagaren_museoa_eraikitzen_-_5714.jpg",
+   "from": "File:Balenciagaren museoa eraikitzen - 5714.jpg"
+  },
+  {
+   "id": "2f2609a8c9",
+   "src": "photos/balenciaga/2f2609a8c9.jpg",
+   "credit": "cristobalbalenciagamuseoa.com",
+   "license": "",
+   "link": "https://www.cristobalbalenciagamuseoa.com/en/visit/opening-hours-and-prices/",
+   "from": "http://www.cristobalbalenciagamuseoa.com/default/imagenes/2016/05/245_es-img-00324v04.sw1200.sh630.ct1.jpg"
+  },
+  {
+   "id": "1c7d7e2351",
+   "src": "photos/balenciaga/1c7d7e2351.jpg",
+   "credit": "cristobalbalenciagamuseoa.com",
+   "license": "",
+   "link": "https://www.cristobalbalenciagamuseoa.com/en/visit/opening-hours-and-prices/",
+   "from": "https://www.cristobalbalenciagamuseoa.com/default/imagenes/2016/04/1037_es-tarifas.sw640.sh640.ct1.jpg"
+  },
+  {
+   "id": "286b4bd0a6",
+   "src": "photos/balenciaga/286b4bd0a6.jpg",
+   "credit": "cristobalbalenciagamuseoa.com",
+   "license": "",
+   "link": "https://www.cristobalbalenciagamuseoa.com/en/visit/opening-hours-and-prices/",
+   "from": "https://www.cristobalbalenciagamuseoa.com/default/imagenes/2019/10/603_es-escuela-de-moda.sw640.sh640.ct1.jpg"
+  },
+  {
+   "id": "ed82afb016",
+   "src": "photos/balenciaga/ed82afb016.jpg",
+   "credit": "cristobalbalenciagamuseoa.com",
+   "license": "",
+   "link": "https://www.cristobalbalenciagamuseoa.com/en/visit/opening-hours-and-prices/",
+   "from": "https://www.cristobalbalenciagamuseoa.com/default/imagenes/2026/03/14481_es-10c.sw640.sh640.ct1.jpg"
+  },
+  {
+   "id": "7bc5ebe59f",
+   "src": "photos/balenciaga/7bc5ebe59f.jpg",
+   "credit": "cristobalbalenciagamuseoa.com",
+   "license": "",
+   "link": "https://www.cristobalbalenciagamuseoa.com/en/visit/opening-hours-and-prices/",
+   "from": "https://www.cristobalbalenciagamuseoa.com/default/imagenes/2026/05/14611_es-suzyparker-balenciaga-1953.sw640.sh640.ct1.jpg"
+  }
+ ],
+ "f_canadio": [
+  {
+   "id": "7828ec30af",
+   "src": "photos/f_canadio/7828ec30af.jpg",
+   "credit": "grupocanadio.com",
+   "license": "",
+   "link": "https://www.grupocanadio.com",
+   "from": "https://grupocanadio.com/wp-content/uploads/2026/02/CNS_Abril-10-1.jpg"
+  },
+  {
+   "id": "9431eaa60e",
+   "src": "photos/f_canadio/9431eaa60e.jpg",
+   "credit": "grupocanadio.com",
+   "license": "",
+   "link": "https://www.grupocanadio.com",
+   "from": "https://grupocanadio.com/wp-content/uploads/2026/10/CNM_Septiembre_2023-1-819x1024.jpg"
+  },
+  {
+   "id": "d717b9e43a",
+   "src": "photos/f_canadio/d717b9e43a.jpg",
+   "credit": "grupocanadio.com",
+   "license": "",
+   "link": "https://www.grupocanadio.com",
+   "from": "https://grupocanadio.com/wp-content/uploads/2026/09/la-maruca-lopez-de-hoyos-terraza.webp"
+  }
+ ],
+ "f_losfueros": [
+  {
+   "id": "04942adb10",
+   "src": "photos/f_losfueros/04942adb10.jpg",
+   "credit": "losfueros.com",
+   "license": "",
+   "link": "https://www.losfueros.com",
+   "from": "https://losfueros.com/files/2015/04/los_fueros_page.jpg"
+  },
+  {
+   "id": "4e9940dda5",
+   "src": "photos/f_losfueros/4e9940dda5.jpg",
+   "credit": "losfueros.com",
+   "license": "",
+   "link": "https://www.losfueros.com",
+   "from": "https://losfueros.com/files/2025/07/IMG_0182.jpg"
+  },
+  {
+   "id": "6094db4e35",
+   "src": "photos/f_losfueros/6094db4e35.jpg",
+   "credit": "losfueros.com",
+   "license": "",
+   "link": "https://www.losfueros.com",
+   "from": "https://losfueros.com/files/2025/07/IMG_0622-1024x1207.jpg"
+  },
+  {
+   "id": "8d175a3729",
+   "src": "photos/f_losfueros/8d175a3729.jpg",
+   "credit": "losfueros.com",
+   "license": "",
+   "link": "https://www.losfueros.com",
+   "from": "https://losfueros.com/files/2025/07/Los-Fueros-018-1-1024x819.jpg"
+  },
+  {
+   "id": "9311365b69",
+   "src": "photos/f_losfueros/9311365b69.jpg",
+   "credit": "losfueros.com",
+   "license": "",
+   "link": "https://www.losfueros.com",
+   "from": "https://losfueros.com/files/2018/07/los_fueros_header.jpg"
+  },
+  {
+   "id": "348b931852",
+   "src": "photos/f_losfueros/348b931852.jpg",
+   "credit": "losfueros.com",
+   "license": "",
+   "link": "https://www.losfueros.com",
+   "from": "https://losfueros.com/files/2026/12/santo_tomas_bilbao_2026.jpg"
+  }
+ ],
+ "urgull": [
+  {
+   "id": "960cd7f905",
+   "src": "photos/urgull/960cd7f905.jpg",
+   "credit": "Nigel's Europe / Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Urgull,_Donostia,_Euskal_Herria.jpg",
+   "from": "File:Urgull, Donostia, Euskal Herria.jpg"
+  },
+  {
+   "id": "03b7c29766",
+   "src": "photos/urgull/03b7c29766.jpg",
+   "credit": "Lino Uruñuela / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Sunset_from_Zurriola_Beach.jpg",
+   "from": "File:Sunset from Zurriola Beach.jpg"
+  },
+  {
+   "id": "e0fd46a967",
+   "src": "photos/urgull/e0fd46a967.jpg",
+   "credit": "Lino Uruñuela / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Zurriola_beach_in_San_Sebastian_(Spain).jpg",
+   "from": "File:Zurriola beach in San Sebastian (Spain).jpg"
+  },
+  {
+   "id": "e9ed3e7de7",
+   "src": "photos/urgull/e9ed3e7de7.jpg",
+   "credit": "Unukorno / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Urgull_Donostia_03.jpg",
+   "from": "File:Urgull Donostia 03.jpg"
+  },
+  {
+   "id": "5b8d817d84",
+   "src": "photos/urgull/5b8d817d84.jpg",
+   "credit": "Etor - Entziklopedia Enblematikoa / Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Etor-donostia.jpg",
+   "from": "File:Etor-donostia.jpg"
+  },
+  {
+   "id": "72bac8fc82",
+   "src": "photos/urgull/72bac8fc82.jpg",
+   "credit": "UEU / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:MaiaDuguine_Ikergazte_2023.jpg",
+   "from": "File:MaiaDuguine Ikergazte 2023.jpg"
+  },
+  {
+   "id": "d64a848b3b",
+   "src": "photos/urgull/d64a848b3b.jpg",
+   "credit": "Unukorno / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Urgull_Donostia_02.jpg",
+   "from": "File:Urgull Donostia 02.jpg"
+  },
+  {
+   "id": "3b8c3b4d75",
+   "src": "photos/urgull/3b8c3b4d75.jpg",
+   "credit": "Javier Perez Montes / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Sunrise_between_Mount_Urgull_and_Santa_Clara_Island_-_San_Sebastian_02.jpg",
+   "from": "File:Sunrise between Mount Urgull and Santa Clara Island - San Sebastian 02.jpg"
+  },
+  {
+   "id": "6b0c580bb9",
+   "src": "photos/urgull/6b0c580bb9.jpg",
+   "credit": "Nicola at German Wikipedia / Wikimedia Commons",
+   "license": "Public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:08.06.05_SanSebastian2.JPG",
+   "from": "File:08.06.05 SanSebastian2.JPG"
+  },
+  {
+   "id": "23ddc0ef3a",
+   "src": "photos/urgull/23ddc0ef3a.jpg",
+   "credit": "Валерий Дед / Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:2013_-_panoramio_(237).jpg",
+   "from": "File:2013 - panoramio (237).jpg"
+  }
+ ],
+ "zumaia": [
+  {
+   "id": "739df0735a",
+   "src": "photos/zumaia/739df0735a.jpg",
+   "credit": "Kent Wang / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Itzurun_beach_02.jpg",
+   "from": "File:Itzurun beach 02.jpg"
+  },
+  {
+   "id": "57c5bac468",
+   "src": "photos/zumaia/57c5bac468.jpg",
+   "credit": "Jörg Braukmann / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Basque_coast_near_Zumaia.jpg",
+   "from": "File:Basque coast near Zumaia.jpg"
+  },
+  {
+   "id": "1a7db969db",
+   "src": "photos/zumaia/1a7db969db.jpg",
+   "credit": "Sofia Flores Fuentes / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Costa_en_Zumaya,_Pa%C3%ADs_Vasco.jpg",
+   "from": "File:Costa en Zumaya, País Vasco.jpg"
+  },
+  {
+   "id": "78d1501e7f",
+   "src": "photos/zumaia/78d1501e7f.jpg",
+   "credit": "Pacopac / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Algorri_beach_2019.jpg",
+   "from": "File:Algorri beach 2019.jpg"
+  },
+  {
+   "id": "e9c419a032",
+   "src": "photos/zumaia/e9c419a032.jpg",
+   "credit": "Christian Fenske (Gozatu! Donostia-San Sebastián) / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Der_Strand_Itzurun_ist_das_bekannteste_Wahrzeichen_von_Zumaia_und_Teil_des_UNESCO_Geoparks.jpg",
+   "from": "File:Der Strand Itzurun ist das bekannteste Wahrzeichen von Zumaia und Teil des UNESCO Geoparks.jpg"
+  },
+  {
+   "id": "5514b1d0c5",
+   "src": "photos/zumaia/5514b1d0c5.jpg",
+   "credit": "Hibiscus7 / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:DSC_0136_Zumaya.jpg",
+   "from": "File:DSC 0136 Zumaya.jpg"
+  },
+  {
+   "id": "06d2c9aab5",
+   "src": "photos/zumaia/06d2c9aab5.jpg",
+   "credit": "Hibiscus7 / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:DSC_0137_Zumaya.jpg",
+   "from": "File:DSC 0137 Zumaya.jpg"
+  },
+  {
+   "id": "d79aec0503",
+   "src": "photos/zumaia/d79aec0503.jpg",
+   "credit": "Hibiscus7 / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:DSC_0138_Zumaya.jpg",
+   "from": "File:DSC 0138 Zumaya.jpg"
+  },
+  {
+   "id": "0d77faebb7",
+   "src": "photos/zumaia/0d77faebb7.jpg",
+   "credit": "Hibiscus7 / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:DSC_0143_Zumaya.jpg",
+   "from": "File:DSC 0143 Zumaya.jpg"
+  },
+  {
+   "id": "e09445cdf8",
+   "src": "photos/zumaia/e09445cdf8.jpg",
+   "credit": "Hibiscus7 / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:DSC_0145_Zumaya.jpg",
+   "from": "File:DSC 0145 Zumaya.jpg"
+  }
+ ],
+ "sjdl": [],
+ "f_nestor": [],
+ "f_riojano": [
+  {
+   "id": "ca0af0639b",
+   "src": "photos/f_riojano/ca0af0639b.jpg",
+   "credit": "bodegadelriojano.com",
+   "license": "",
+   "link": "https://www.bodegadelriojano.com",
+   "from": "https://www.bodegadelriojano.com/media/6913187ac9f2c93e4d2ebe70_DSC00411.jpeg"
+  },
+  {
+   "id": "1f8b55e791",
+   "src": "photos/f_riojano/1f8b55e791.jpg",
+   "credit": "bodegadelriojano.com",
+   "license": "",
+   "link": "https://www.bodegadelriojano.com",
+   "from": "https://www.bodegadelriojano.com/media/6913187a64eb1434333a08f2_DSC00399.jpeg"
+  },
+  {
+   "id": "207f441b24",
+   "src": "photos/f_riojano/207f441b24.jpg",
+   "credit": "bodegadelriojano.com",
+   "license": "",
+   "link": "https://www.bodegadelriojano.com",
+   "from": "https://www.bodegadelriojano.com/media/691318794d8335a6935baa93_DSC00406.jpeg"
+  },
+  {
+   "id": "392b63ff8f",
+   "src": "photos/f_riojano/392b63ff8f.jpg",
+   "credit": "bodegadelriojano.com",
+   "license": "",
+   "link": "https://www.bodegadelriojano.com",
+   "from": "https://www.bodegadelriojano.com/media/68d42f18b41ee66fd07dd543_DSC00274.avif"
+  },
+  {
+   "id": "3964bff2d3",
+   "src": "photos/f_riojano/3964bff2d3.jpg",
+   "credit": "bodegadelriojano.com",
+   "license": "",
+   "link": "https://www.bodegadelriojano.com",
+   "from": "https://www.bodegadelriojano.com/media/691317614b5aab5efe0b628b_DSC00374.avif"
+  }
+ ],
+ "f_bardelpuerto": [
+  {
+   "id": "0fc68636cd",
+   "src": "photos/f_bardelpuerto/0fc68636cd.jpg",
+   "credit": "bardelpuerto.com",
+   "license": "",
+   "link": "https://www.bardelpuerto.com",
+   "from": "https://image-proxy.kws.kaavan.es/i/1536-1152/slidersslides/182/imagen_mobile.webp?format=webp"
+  },
+  {
+   "id": "48d99b3ab1",
+   "src": "photos/f_bardelpuerto/48d99b3ab1.jpg",
+   "credit": "bardelpuerto.com",
+   "license": "",
+   "link": "https://www.bardelpuerto.com",
+   "from": "https://image-proxy.kws.kaavan.es/i/1536-1152/slidersslides/223/imagen_mobile.jpg?format=webp"
+  },
+  {
+   "id": "ae947e6db7",
+   "src": "photos/f_bardelpuerto/ae947e6db7.jpg",
+   "credit": "bardelpuerto.com",
+   "license": "",
+   "link": "https://www.bardelpuerto.com",
+   "from": "https://image-proxy.kws.kaavan.es/i/1536-1152/slidersslides/292/imagen_mobile.jpg?format=webp"
+  },
+  {
+   "id": "da2422d25f",
+   "src": "photos/f_bardelpuerto/da2422d25f.jpg",
+   "credit": "bardelpuerto.com",
+   "license": "",
+   "link": "https://www.bardelpuerto.com",
+   "from": "https://www.bardelpuerto.com/templates/bar-del-puerto/img/galeria/ext1.webp"
+  },
+  {
+   "id": "9b4def8ee6",
+   "src": "photos/f_bardelpuerto/9b4def8ee6.jpg",
+   "credit": "bardelpuerto.com",
+   "license": "",
+   "link": "https://www.bardelpuerto.com",
+   "from": "https://www.bardelpuerto.com/templates/bar-del-puerto/img/galeria/ext2.webp"
+  },
+  {
+   "id": "129112d167",
+   "src": "photos/f_bardelpuerto/129112d167.jpg",
+   "credit": "bardelpuerto.com",
+   "license": "",
+   "link": "https://www.bardelpuerto.com",
+   "from": "https://www.bardelpuerto.com/templates/bar-del-puerto/img/galeria/ext3.webp"
+  },
+  {
+   "id": "6c9ba9605c",
+   "src": "photos/f_bardelpuerto/6c9ba9605c.jpg",
+   "credit": "bardelpuerto.com",
+   "license": "",
+   "link": "https://www.bardelpuerto.com",
+   "from": "https://www.bardelpuerto.com/templates/bar-del-puerto/img/galeria/ext4.webp"
+  },
+  {
+   "id": "009ea41e6d",
+   "src": "photos/f_bardelpuerto/009ea41e6d.jpg",
+   "credit": "bardelpuerto.com",
+   "license": "",
+   "link": "https://www.bardelpuerto.com",
+   "from": "https://www.bardelpuerto.com/templates/bar-del-puerto/img/galeria/ext6.webp"
+  }
+ ],
+ "bayonne": [
+  {
+   "id": "cc51f5104b",
+   "src": "photos/bayonne/cc51f5104b.jpg",
+   "credit": "Daniel VILLAFRUELA / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bayonne-Centre_historique-20130811.jpg",
+   "from": "File:Bayonne-Centre historique-20130811.jpg"
+  },
+  {
+   "id": "bdaa6182ac",
+   "src": "photos/bayonne/bdaa6182ac.jpg",
+   "credit": "Elise Dilet / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:20201107_Upelgileen_karrika.jpg",
+   "from": "File:20201107 Upelgileen karrika.jpg"
+  },
+  {
+   "id": "01c0903801",
+   "src": "photos/bayonne/01c0903801.jpg",
+   "credit": "Iñaki LL / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Euskararen_garaia_da_manifestazioa,_Baiona,_2026_5.jpg",
+   "from": "File:Euskararen garaia da manifestazioa, Baiona, 2026 5.jpg"
+  },
+  {
+   "id": "19139144cf",
+   "src": "photos/bayonne/19139144cf.jpg",
+   "credit": "Bruno Barral / Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:CardinalLavigerieBayonne.jpg",
+   "from": "File:CardinalLavigerieBayonne.jpg"
+  },
+  {
+   "id": "32e8f92e07",
+   "src": "photos/bayonne/32e8f92e07.jpg",
+   "credit": "ADC64 / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bouquet_de_chocolat_assorti_par_Serge_Andrieu,_Atelier_du_chocolat_Bayonne.jpg",
+   "from": "File:Bouquet de chocolat assorti par Serge Andrieu, Atelier du chocolat Bayonne.jpg"
+  },
+  {
+   "id": "5f59c07139",
+   "src": "photos/bayonne/5f59c07139.jpg",
+   "credit": "Kilkerra / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Hotel_monbar_2023.jpg",
+   "from": "File:Hotel monbar 2023.jpg"
+  },
+  {
+   "id": "bc65d4ac58",
+   "src": "photos/bayonne/bc65d4ac58.jpg",
+   "credit": "Iñaki LL / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Euskararen_garaia_da_manifestazioa,_Baiona,_2026_10.jpg",
+   "from": "File:Euskararen garaia da manifestazioa, Baiona, 2026 10.jpg"
+  },
+  {
+   "id": "b6d912119a",
+   "src": "photos/bayonne/b6d912119a.jpg",
+   "credit": "JokinPedreJP / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Gazteok_independentzia_(ernai)_eta_G7ren_aurkako_pintada.jpg",
+   "from": "File:Gazteok independentzia (ernai) eta G7ren aurkako pintada.jpg"
+  },
+  {
+   "id": "8c3c6a3923",
+   "src": "photos/bayonne/8c3c6a3923.jpg",
+   "credit": "Jl FilpoC / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Retablo_mayor_de_la_Colegiata_de_Bayona.jpg",
+   "from": "File:Retablo mayor de la Colegiata de Bayona.jpg"
+  },
+  {
+   "id": "a504858694",
+   "src": "photos/bayonne/a504858694.jpg",
+   "credit": "Atelier du Chocolat Bayonne / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Parcours_d%C3%A9couverte_Mus%C3%A9e_du_Chocolat_Atelier_du_Chocolat_de_Bayonne.jpg",
+   "from": "File:Parcours découverte Musée du Chocolat Atelier du Chocolat de Bayonne.jpg"
+  }
+ ],
+ "f_nerua": [
+  {
+   "id": "7e3eebf5f7",
+   "src": "photos/f_nerua/7e3eebf5f7.jpg",
+   "credit": "neruaguggenheimbilbao.com",
+   "license": "",
+   "link": "https://www.neruaguggenheimbilbao.com/reservas",
+   "from": "https://www.neruaguggenheimbilbao.com/wp-content/uploads/2018/12/Nochevieja_Nerua-v5-pop-up-2018.jpg"
+  },
+  {
+   "id": "c426b05fd4",
+   "src": "photos/f_nerua/c426b05fd4.jpg",
+   "credit": "neruaguggenheimbilbao.com",
+   "license": "",
+   "link": "https://www.neruaguggenheimbilbao.com/reservas",
+   "from": "https://www.neruaguggenheimbilbao.com/wp-content/uploads/2019/10/Pop-up-Nerua1.jpg"
+  },
+  {
+   "id": "1e7567985e",
+   "src": "photos/f_nerua/1e7567985e.jpg",
+   "credit": "neruaguggenheimbilbao.com",
+   "license": "",
+   "link": "https://www.neruaguggenheimbilbao.com/reservas",
+   "from": "https://www.neruaguggenheimbilbao.com/wp-content/uploads/2017/06/Carta-Verano-2.jpg"
+  },
+  {
+   "id": "e81447216f",
+   "src": "photos/f_nerua/e81447216f.jpg",
+   "credit": "neruaguggenheimbilbao.com",
+   "license": "",
+   "link": "https://www.neruaguggenheimbilbao.com/reservas",
+   "from": "https://www.neruaguggenheimbilbao.com/wp-content/uploads/2018/04/Dia-de-la-Madre-1.jpg"
+  },
+  {
+   "id": "78aa5852e2",
+   "src": "photos/f_nerua/78aa5852e2.jpg",
+   "credit": "neruaguggenheimbilbao.com",
+   "license": "",
+   "link": "https://www.neruaguggenheimbilbao.com/reservas",
+   "from": "https://www.neruaguggenheimbilbao.com/wp-content/uploads/2018/05/5000000.jpg"
+  },
+  {
+   "id": "54d40c2539",
+   "src": "photos/f_nerua/54d40c2539.jpg",
+   "credit": "neruaguggenheimbilbao.com",
+   "license": "",
+   "link": "https://www.neruaguggenheimbilbao.com/reservas",
+   "from": "https://www.neruaguggenheimbilbao.com/wp-content/uploads/2021/05/author-Andoni-Epelde-txiki-e1621342881295.jpg"
+  }
+ ],
+ "f_gransol": [],
+ "f_urola": [
+  {
+   "id": "5f7e12087c",
+   "src": "photos/f_urola/5f7e12087c.jpg",
+   "credit": "casaurolajatetxea.es",
+   "license": "",
+   "link": "https://www.casaurolajatetxea.es",
+   "from": "https://casaurolajatetxea.es/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-05-at-09.45.33-610x448.jpeg"
+  },
+  {
+   "id": "ea4444f7a7",
+   "src": "photos/f_urola/ea4444f7a7.jpg",
+   "credit": "casaurolajatetxea.es",
+   "license": "",
+   "link": "https://www.casaurolajatetxea.es",
+   "from": "https://casaurolajatetxea.es/wp-content/uploads/2019/12/Casa-urola-pablo-loureiro-rodil-cocina-temporada-parrilla-premios-euskadi-gastronomia-mejor-restaurador-academia-vasca-gastronomia-donostia-sansebastian-610x448.png"
+  },
+  {
+   "id": "1c7e3aede6",
+   "src": "photos/f_urola/1c7e3aede6.jpg",
+   "credit": "casaurolajatetxea.es",
+   "license": "",
+   "link": "https://www.casaurolajatetxea.es",
+   "from": "https://casaurolajatetxea.es/wp-content/uploads/2018/08/david-de-jorge-610x448.jpg"
+  },
+  {
+   "id": "4f7be770fb",
+   "src": "photos/f_urola/4f7be770fb.jpg",
+   "credit": "casaurolajatetxea.es",
+   "license": "",
+   "link": "https://www.casaurolajatetxea.es",
+   "from": "https://casaurolajatetxea.es/wp-content/uploads/2018/08/gastronomica-610x448.jpg"
+  },
+  {
+   "id": "7ff244e7b2",
+   "src": "photos/f_urola/7ff244e7b2.jpg",
+   "credit": "casaurolajatetxea.es",
+   "license": "",
+   "link": "https://www.casaurolajatetxea.es",
+   "from": "https://casaurolajatetxea.es/wp-content/uploads/2018/08/premio-casa-urola-1-610x448.jpg"
+  },
+  {
+   "id": "a423c0e687",
+   "src": "photos/f_urola/a423c0e687.jpg",
+   "credit": "casaurolajatetxea.es",
+   "license": "",
+   "link": "https://www.casaurolajatetxea.es",
+   "from": "https://casaurolajatetxea.es/wp-content/uploads/2018/08/robin-food-610x448.jpg"
+  },
+  {
+   "id": "7b3c210f5a",
+   "src": "photos/f_urola/7b3c210f5a.jpg",
+   "credit": "casaurolajatetxea.es",
+   "license": "",
+   "link": "https://www.casaurolajatetxea.es",
+   "from": "https://casaurolajatetxea.es/wp-content/uploads/2018/08/gastronomia-610x448.jpg"
+  },
+  {
+   "id": "65aec3dec0",
+   "src": "photos/f_urola/65aec3dec0.jpg",
+   "credit": "casaurolajatetxea.es",
+   "license": "",
+   "link": "https://www.casaurolajatetxea.es",
+   "from": "https://casaurolajatetxea.es/wp-content/uploads/2018/08/entrevista-610x448.jpg"
+  },
+  {
+   "id": "0812377d93",
+   "src": "photos/f_urola/0812377d93.jpg",
+   "credit": "casaurolajatetxea.es",
+   "license": "",
+   "link": "https://www.casaurolajatetxea.es",
+   "from": "https://casaurolajatetxea.es/wp-content/uploads/2018/08/facebook-610x448.jpg"
+  },
+  {
+   "id": "1d3eab8bbf",
+   "src": "photos/f_urola/1d3eab8bbf.jpg",
+   "credit": "casaurolajatetxea.es",
+   "license": "",
+   "link": "https://www.casaurolajatetxea.es",
+   "from": "https://casaurolajatetxea.es/wp-content/uploads/2018/08/buena-nota-610x448.jpg"
+  }
+ ],
+ "f_conveniente": [],
+ "f_lavina": [],
+ "f_elglobo": [
+  {
+   "id": "ccd2b26475",
+   "src": "photos/f_elglobo/ccd2b26475.jpg",
+   "credit": "barelglobo.es",
+   "license": "",
+   "link": "https://www.barelglobo.es",
+   "from": "https://www.barelglobo.es/wp-content/uploads/fachada_elglobo-1536x864.jpg"
+  },
+  {
+   "id": "18859d606e",
+   "src": "photos/f_elglobo/18859d606e.jpg",
+   "credit": "barelglobo.es",
+   "license": "",
+   "link": "https://www.barelglobo.es",
+   "from": "https://www.barelglobo.es/wp-content/uploads/gratinado-de-txangurro-1536x864.jpg"
+  },
+  {
+   "id": "ad08fcdf4f",
+   "src": "photos/f_elglobo/ad08fcdf4f.jpg",
+   "credit": "barelglobo.es",
+   "license": "",
+   "link": "https://www.barelglobo.es",
+   "from": "https://www.barelglobo.es/wp-content/uploads/txangurro-gratinado-con-pimenton-de-la-Vera-1536x864.jpg"
+  }
+ ],
+ "o_borda_berri": [],
+ "f_ahpe": [],
+ "o_gandarias": [],
+ "f_vinaensanche": [
+  {
+   "id": "8dcd24cacd",
+   "src": "photos/f_vinaensanche/8dcd24cacd.jpg",
+   "credit": "lavinadelensanche.com",
+   "license": "",
+   "link": "https://www.lavinadelensanche.com",
+   "from": "https://lavinadelensanche.com/wp-content/uploads/2026-bar-panoramica-2500x1071.jpg"
+  },
+  {
+   "id": "3fc9e3bd58",
+   "src": "photos/f_vinaensanche/3fc9e3bd58.jpg",
+   "credit": "lavinadelensanche.com",
+   "license": "",
+   "link": "https://www.lavinadelensanche.com",
+   "from": "https://lavinadelensanche.com/wp-content/uploads/2026-comedor-panoramica-scaled-2560x1097.jpg"
+  }
+ ],
+ "o_txepetxa": [
+  {
+   "id": "9448b04ec4",
+   "src": "photos/o_txepetxa/9448b04ec4.jpg",
+   "credit": "bartxepetxa.es",
+   "license": "",
+   "link": "https://bartxepetxa.es",
+   "from": "https://bartxepetxa.es/wp-content/uploads/2024/10/WhatsApp-Image-2024-10-07-at-22.58.30-2-787x1024.jpeg"
+  },
+  {
+   "id": "98d9eebbdf",
+   "src": "photos/o_txepetxa/98d9eebbdf.jpg",
+   "credit": "bartxepetxa.es",
+   "license": "",
+   "link": "https://bartxepetxa.es",
+   "from": "https://bartxepetxa.es/wp-content/uploads/2024/06/cronica-vasca.jpg"
+  },
+  {
+   "id": "f6c0d4a3fe",
+   "src": "photos/o_txepetxa/f6c0d4a3fe.jpg",
+   "credit": "bartxepetxa.es",
+   "license": "",
+   "link": "https://bartxepetxa.es",
+   "from": "https://bartxepetxa.es/wp-content/uploads/2024/05/Captura.jpg"
+  },
+  {
+   "id": "3bc82864ef",
+   "src": "photos/o_txepetxa/3bc82864ef.jpg",
+   "credit": "bartxepetxa.es",
+   "license": "",
+   "link": "https://bartxepetxa.es",
+   "from": "https://bartxepetxa.es/wp-content/uploads/2024/05/antxoa-txepetxa-U190483925036D1D-U22056981014nvC-1200x840@Diario-Vasco-1024x717.jpg"
+  },
+  {
+   "id": "74923628a2",
+   "src": "photos/o_txepetxa/74923628a2.jpg",
+   "credit": "bartxepetxa.es",
+   "license": "",
+   "link": "https://bartxepetxa.es",
+   "from": "https://bartxepetxa.es/wp-content/uploads/2024/01/bar-txepetxa-pintxo-con-centolla-andoni-luis-aduriz-1024x667.jpg"
+  },
+  {
+   "id": "9f3ac5df71",
+   "src": "photos/o_txepetxa/9f3ac5df71.jpg",
+   "credit": "bartxepetxa.es",
+   "license": "",
+   "link": "https://bartxepetxa.es",
+   "from": "https://bartxepetxa.es/wp-content/uploads/2023/11/5-Txepetxa-Txepetxa_DavidFarley-1024x683.jpg"
+  }
+ ],
+ "o_ganbara": [],
+ "o_otaegui": [
+  {
+   "id": "682312ec6e",
+   "src": "photos/o_otaegui/682312ec6e.jpg",
+   "credit": "pasteleriaotaegui.com",
+   "license": "",
+   "link": "https://www.pasteleriaotaegui.com",
+   "from": "https://pasteleriaotaegui.com/wp-content/uploads/2020/12/pasteleria-otaegui-3-953x1024.jpg"
+  },
+  {
+   "id": "820b5d4a3a",
+   "src": "photos/o_otaegui/820b5d4a3a.jpg",
+   "credit": "pasteleriaotaegui.com",
+   "license": "",
+   "link": "https://www.pasteleriaotaegui.com",
+   "from": "https://pasteleriaotaegui.com/wp-content/uploads/2020/12/pasteleria-otaegui-1-962x1024.jpg"
+  },
+  {
+   "id": "20f47cd6cf",
+   "src": "photos/o_otaegui/20f47cd6cf.jpg",
+   "credit": "pasteleriaotaegui.com",
+   "license": "",
+   "link": "https://www.pasteleriaotaegui.com",
+   "from": "https://pasteleriaotaegui.com/wp-content/uploads/2020/12/pasteleria-otaegui-5-953x1024.jpg"
+  },
+  {
+   "id": "641e0681e5",
+   "src": "photos/o_otaegui/641e0681e5.jpg",
+   "credit": "pasteleriaotaegui.com",
+   "license": "",
+   "link": "https://www.pasteleriaotaegui.com",
+   "from": "https://pasteleriaotaegui.com/wp-content/uploads/2020/12/pasteleria-otaegui-8-962x1024.jpg"
+  },
+  {
+   "id": "8c42bdfa39",
+   "src": "photos/o_otaegui/8c42bdfa39.jpg",
+   "credit": "pasteleriaotaegui.com",
+   "license": "",
+   "link": "https://www.pasteleriaotaegui.com",
+   "from": "https://pasteleriaotaegui.com/wp-content/uploads/2020/12/pasteleria-otaegui-4-940x1024.jpg"
+  },
+  {
+   "id": "0cddc07ff8",
+   "src": "photos/o_otaegui/0cddc07ff8.jpg",
+   "credit": "pasteleriaotaegui.com",
+   "license": "",
+   "link": "https://www.pasteleriaotaegui.com",
+   "from": "https://pasteleriaotaegui.com/wp-content/uploads/2020/12/pasteleria-otaegui-6-768x1024.jpg"
+  }
+ ],
+ "o_gaintza": [
+  {
+   "id": "ff83f6dca5",
+   "src": "photos/o_gaintza/ff83f6dca5.jpg",
+   "credit": "gaintza.com",
+   "license": "",
+   "link": "https://www.gaintza.com",
+   "from": "https://gaintza.com/wp-content/uploads/2023/12/mimbre-Gaintza.jpeg"
+  },
+  {
+   "id": "5f008f3f1f",
+   "src": "photos/o_gaintza/5f008f3f1f.jpg",
+   "credit": "gaintza.com",
+   "license": "",
+   "link": "https://www.gaintza.com",
+   "from": "https://gaintza.com/wp-content/uploads/2023/12/gaintza-blog-1.jpeg"
+  }
+ ],
+ "o_cazenave": [
+  {
+   "id": "dbc66194d2",
+   "src": "photos/o_cazenave/dbc66194d2.jpg",
+   "credit": "chocolats-bayonne-cazenave.fr",
+   "license": "",
+   "link": "https://www.chocolats-bayonne-cazenave.fr",
+   "from": "https://www.chocolats-bayonne-cazenave.fr/modules/homeslider/images/26ab2bdce92bbbed60674e14d26f429d6a4f8b49_slide-1.jpg"
+  },
+  {
+   "id": "46ae031c1d",
+   "src": "photos/o_cazenave/46ae031c1d.jpg",
+   "credit": "chocolats-bayonne-cazenave.fr",
+   "license": "",
+   "link": "https://www.chocolats-bayonne-cazenave.fr",
+   "from": "https://www.chocolats-bayonne-cazenave.fr/modules/homeslider/images/18219f2ff93896cd670b94cb7791772a3b76ad10_comptoire.jpg"
+  },
+  {
+   "id": "677279d499",
+   "src": "photos/o_cazenave/677279d499.jpg",
+   "credit": "chocolats-bayonne-cazenave.fr",
+   "license": "",
+   "link": "https://www.chocolats-bayonne-cazenave.fr",
+   "from": "https://www.chocolats-bayonne-cazenave.fr/modules/homeslider/images/b2e9bc155ac7c381b5c8241836770e7663690cee_boutique-cazenave-bayonne.jpg"
+  },
+  {
+   "id": "52a2cf8489",
+   "src": "photos/o_cazenave/52a2cf8489.jpg",
+   "credit": "chocolats-bayonne-cazenave.fr",
+   "license": "",
+   "link": "https://www.chocolats-bayonne-cazenave.fr",
+   "from": "https://www.chocolats-bayonne-cazenave.fr/modules/homeslider/images/cddf42118d99bbefeabcd4c05ebf414c09b76c39_cacao.jpg"
+  },
+  {
+   "id": "e437d36bb0",
+   "src": "photos/o_cazenave/e437d36bb0.jpg",
+   "credit": "chocolats-bayonne-cazenave.fr",
+   "license": "",
+   "link": "https://www.chocolats-bayonne-cazenave.fr",
+   "from": "https://www.chocolats-bayonne-cazenave.fr/modules/homeslider/images/753d0f8e67accf5e8cb4603aee099d3207f4eee0_bandeau-certification-bio.jpg"
+  },
+  {
+   "id": "eca26c7ca2",
+   "src": "photos/o_cazenave/eca26c7ca2.jpg",
+   "credit": "chocolats-bayonne-cazenave.fr",
+   "license": "",
+   "link": "https://www.chocolats-bayonne-cazenave.fr",
+   "from": "https://www.chocolats-bayonne-cazenave.fr/themes/cazenave/img/atelier-cazenave.jpg"
+  }
+ ],
+ "f_petritegi": [
+  {
+   "id": "4474c641a2",
+   "src": "photos/f_petritegi/4474c641a2.jpg",
+   "credit": "petritegi.com",
+   "license": "",
+   "link": "https://www.petritegi.com/es/menus-reserva",
+   "from": "https://www.petritegi.com/assets/img/menus-reserva/banner-visita-guiada.jpg"
+  },
+  {
+   "id": "ace4d6532d",
+   "src": "photos/f_petritegi/ace4d6532d.jpg",
+   "credit": "petritegi.com",
+   "license": "",
+   "link": "https://www.petritegi.com/es/menus-reserva",
+   "from": "https://www.petritegi.com/assets/img/portada/karrusela-petritegi-esperientziak.jpg"
+  }
+ ],
+ "o_kaia_kaipe": [
+  {
+   "id": "ba42f71697",
+   "src": "photos/o_kaia_kaipe/ba42f71697.jpg",
+   "credit": "kaia-kaipe.com",
+   "license": "",
+   "link": "https://www.kaia-kaipe.com",
+   "from": "https://www.kaia-kaipe.com/wp-content/uploads/2024/09/01-pescado-3-KAIA-KAIPE.jpg"
+  },
+  {
+   "id": "19a6962c60",
+   "src": "photos/o_kaia_kaipe/19a6962c60.jpg",
+   "credit": "kaia-kaipe.com",
+   "license": "",
+   "link": "https://www.kaia-kaipe.com",
+   "from": "https://www.kaia-kaipe.com/wp-content/uploads/2022/11/01-langosta-KAIA-KAIPE.jpg"
+  },
+  {
+   "id": "413cc617c1",
+   "src": "photos/o_kaia_kaipe/413cc617c1.jpg",
+   "credit": "kaia-kaipe.com",
+   "license": "",
+   "link": "https://www.kaia-kaipe.com",
+   "from": "https://www.kaia-kaipe.com/wp-content/uploads/2022/11/01-pescado-3-KAIA-KAIPE.jpg"
+  },
+  {
+   "id": "434bf1625f",
+   "src": "photos/o_kaia_kaipe/434bf1625f.jpg",
+   "credit": "kaia-kaipe.com",
+   "license": "",
+   "link": "https://www.kaia-kaipe.com",
+   "from": "https://www.kaia-kaipe.com/wp-content/uploads/2024/09/01-postres-KAIA-KAIPE.jpg"
+  },
+  {
+   "id": "f960b7c41d",
+   "src": "photos/o_kaia_kaipe/f960b7c41d.jpg",
+   "credit": "kaia-kaipe.com",
+   "license": "",
+   "link": "https://www.kaia-kaipe.com",
+   "from": "https://www.kaia-kaipe.com/wp-content/uploads/2022/11/01-bogavante-KAIA-KAIPE.jpg"
+  },
+  {
+   "id": "b21578bb9d",
+   "src": "photos/o_kaia_kaipe/b21578bb9d.jpg",
+   "credit": "kaia-kaipe.com",
+   "license": "",
+   "link": "https://www.kaia-kaipe.com",
+   "from": "https://www.kaia-kaipe.com/wp-content/uploads/2022/11/01-rodaballo-2-KAIA-KAIPE.jpg"
+  }
+ ],
+ "f_elkano": [
+  {
+   "id": "f4ed633c98",
+   "src": "photos/f_elkano/f4ed633c98.jpg",
+   "credit": "restauranteelkano.com",
+   "license": "",
+   "link": "https://www.restauranteelkano.com/reservas",
+   "from": "https://www.restauranteelkano.com/wp-content/uploads/2026/03/restaurante-elkano-mar-de-brasas.jpg"
+  },
+  {
+   "id": "caeb9e6b60",
+   "src": "photos/f_elkano/caeb9e6b60.jpg",
+   "credit": "restauranteelkano.com",
+   "license": "",
+   "link": "https://www.restauranteelkano.com/reservas",
+   "from": "https://www.restauranteelkano.com/wp-content/uploads/2026/03/restaurante-elkano-paisaje-culinario.jpg"
+  },
+  {
+   "id": "0f161e874a",
+   "src": "photos/f_elkano/0f161e874a.jpg",
+   "credit": "restauranteelkano.com",
+   "license": "",
+   "link": "https://www.restauranteelkano.com/reservas",
+   "from": "https://www.restauranteelkano.com/wp-content/uploads/2026/03/restaurante-elkano-propuesta.jpg"
+  },
+  {
+   "id": "27362dac35",
+   "src": "photos/f_elkano/27362dac35.jpg",
+   "credit": "Theklan / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Juan_Sebastian_Elkanori_monumentua_Getarian.jpg",
+   "from": "File:Juan Sebastian Elkanori monumentua Getarian.jpg"
+  }
+ ],
+ "o_cuchara_san_telmo": [],
+ "o_bodegon_alejandro": [
+  {
+   "id": "f863893800",
+   "src": "photos/o_bodegon_alejandro/f863893800.jpg",
+   "credit": "bodegonalejandro.com",
+   "license": "",
+   "link": "https://www.bodegonalejandro.com",
+   "from": "https://www.bodegonalejandro.com/wp-content/uploads/2023/07/fondo-4-scaled.jpg"
+  }
+ ],
+ "o_la_table_grave": [
+  {
+   "id": "c8bedc360e",
+   "src": "photos/o_la_table_grave/c8bedc360e.jpg",
+   "credit": "latable-sebastiengrave.fr",
+   "license": "",
+   "link": "https://latable-sebastiengrave.fr",
+   "from": "https://ugc.zenchef.com/3/5/6/2/5/7/1/5/1/3/3/6/0/1714118665_113/f874ba5684e4b67635dd745862cc323f.website.jpg"
+  },
+  {
+   "id": "b6c86a8ad4",
+   "src": "photos/o_la_table_grave/b6c86a8ad4.jpg",
+   "credit": "latable-sebastiengrave.fr",
+   "license": "",
+   "link": "https://latable-sebastiengrave.fr",
+   "from": "https://www.latable-sebastiengrave.fr/i/la-table-sbastien-grav/3/5/6/2/5/7/1/5/1/3/3/6/0/1714119009_189/54b1221b076daa3832040731cb32a8f1.small_original.jpg"
+  }
+ ],
+ "o_zapiain": [],
+ "o_santa_maria_coro": [
+  {
+   "id": "38cc71a2a8",
+   "src": "photos/o_santa_maria_coro/38cc71a2a8.jpg",
+   "credit": "José Luis Filpo Cabana / Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Santa_Mar%C3%ADa_del_Coro_(San_Sebasti%C3%A1n)._Fachada.jpg",
+   "from": "File:Basílica de Santa María del Coro (San Sebastián). Fachada.jpg"
+  },
+  {
+   "id": "e9fbb41844",
+   "src": "photos/o_santa_maria_coro/e9fbb41844.jpg",
+   "credit": "José Luis Filpo Cabana / Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Santa_Mar%C3%ADa_del_Coro_(San_Sebasti%C3%A1n)._Interior.jpg",
+   "from": "File:Basílica de Santa María del Coro (San Sebastián). Interior.jpg"
+  },
+  {
+   "id": "c1d4e868d3",
+   "src": "photos/o_santa_maria_coro/c1d4e868d3.jpg",
+   "credit": "User Spike / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:San_Sebastian_Basilica_of_Saint_Mary_of_Coro_002_edited.jpg",
+   "from": "File:San Sebastian Basilica of Saint Mary of Coro 002 edited.jpg"
+  },
+  {
+   "id": "01eeaa74ae",
+   "src": "photos/o_santa_maria_coro/01eeaa74ae.jpg",
+   "credit": "Jose Luis Filpo Cabana / Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Santa_Mar%C3%ADa_(San_Sebasti%C3%A1n)._Altar_Mayor.jpg",
+   "from": "File:Basílica de Santa María (San Sebastián). Altar Mayor.jpg"
+  },
+  {
+   "id": "c3c006099f",
+   "src": "photos/o_santa_maria_coro/c3c006099f.jpg",
+   "credit": "Jose Luis Filpo Cabana / Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_del_Coro_(San_Sebasti%C3%A1n)._Interior.jpg",
+   "from": "File:Basílica de Nuestra Señora del Coro (San Sebastián). Interior.jpg"
+  },
+  {
+   "id": "384c9cb798",
+   "src": "photos/o_santa_maria_coro/384c9cb798.jpg",
+   "credit": "Sami Mlouhi / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Basilica_of_Saint_Mary_of_the_Chorus_-_Koruko_Andre_Mariaren_basilika_-_Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_del_Coro_-_Basilique_Sainte-Marie_du_Ch%C5%93ur_photo1.jpg",
+   "from": "File:Basilica of Saint Mary of the Chorus - Koruko Andre Mariaren basilika - Basílica de Nuestra Señora del Coro - Basilique Sainte-Marie du Chœur photo1.jpg"
+  }
+ ],
+ "o_leonie": [
+  {
+   "id": "b6afd68552",
+   "src": "photos/o_leonie/b6afd68552.jpg",
+   "credit": "restaurant-biarritz-leonie.com",
+   "license": "",
+   "link": "https://www.restaurant-biarritz-leonie.com",
+   "from": "https://www.restaurant-biarritz-leonie.com/wp-content/uploads/2026/11/article-infos-fetes-fin-annee-01-1240x673.webp"
+  },
+  {
+   "id": "044f713760",
+   "src": "photos/o_leonie/044f713760.jpg",
+   "credit": "restaurant-biarritz-leonie.com",
+   "license": "",
+   "link": "https://www.restaurant-biarritz-leonie.com",
+   "from": "https://www.restaurant-biarritz-leonie.com/wp-content/uploads/2017/03/ouverture-nouveau-site-01-1240x701.webp"
+  }
+ ],
+ "o_maison_adam": [
+  {
+   "id": "35e8d59e1e",
+   "src": "photos/o_maison_adam/35e8d59e1e.jpg",
+   "credit": "maisonadam.fr",
+   "license": "",
+   "link": "https://www.maisonadam.fr",
+   "from": "https://www.maisonadam.fr/img/300PPIVFboitegorriti_pc-.jpg"
+  },
+  {
+   "id": "eae3ccc536",
+   "src": "photos/o_maison_adam/eae3ccc536.jpg",
+   "credit": "maisonadam.fr",
+   "license": "",
+   "link": "https://www.maisonadam.fr",
+   "from": "https://www.maisonadam.fr/img/cms/accueil/depuis1660_2.jpg"
+  },
+  {
+   "id": "490d57d298",
+   "src": "photos/o_maison_adam/490d57d298.jpg",
+   "credit": "maisonadam.fr",
+   "license": "",
+   "link": "https://www.maisonadam.fr",
+   "from": "https://www.maisonadam.fr/img/cms/accueil/ideescadeaux.jpg"
+  }
+ ],
+ "o_pasai_donibane": [
+  {
+   "id": "568b33bb0b",
+   "src": "photos/o_pasai_donibane/568b33bb0b.jpg",
+   "credit": "Helmut Seger / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Donibane_20230423_1.jpg",
+   "from": "File:Donibane 20230423 1.jpg"
+  },
+  {
+   "id": "04e2595679",
+   "src": "photos/o_pasai_donibane/04e2595679.jpg",
+   "credit": "ElsaBornFree / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Pasai_Donibane_-_Harbour.jpg",
+   "from": "File:Pasai Donibane - Harbour.jpg"
+  },
+  {
+   "id": "25f9e6b06c",
+   "src": "photos/o_pasai_donibane/25f9e6b06c.jpg",
+   "credit": "Eñaut (Tagzania user ID: 11110) / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Pasai_Donibane_-_Pasai_Donibane_-_Tagzania_-_1772039173947.jpg",
+   "from": "File:Pasai Donibane - Pasai Donibane - Tagzania - 1772039173947.jpg"
+  }
+ ],
+ "o_corniche_basque": [
+  {
+   "id": "27454ccf3c",
+   "src": "photos/o_corniche_basque/27454ccf3c.jpg",
+   "credit": "saint-jean-de-luz.com",
+   "license": "",
+   "link": "https://saint-jean-de-luz.com/en/sit/la-corniche-basque/",
+   "from": "https://www.saint-jean-de-luz.com/wp-content/uploads/tourinsoft/c2952cd22364c8c807abf39b1b6cf358-Corniche-1-2-1000x710.jpg"
+  },
+  {
+   "id": "a402a8e9b8",
+   "src": "photos/o_corniche_basque/a402a8e9b8.jpg",
+   "credit": "saint-jean-de-luz.com",
+   "license": "",
+   "link": "https://saint-jean-de-luz.com/en/sit/la-corniche-basque/",
+   "from": "https://www.saint-jean-de-luz.com/wp-content/uploads/tourinsoft/40ac76df757e1813de0567ae5a38722d-Corniche-2-2-1185x788.jpg"
+  },
+  {
+   "id": "20fe823eb6",
+   "src": "photos/o_corniche_basque/20fe823eb6.jpg",
+   "credit": "saint-jean-de-luz.com",
+   "license": "",
+   "link": "https://saint-jean-de-luz.com/en/sit/la-corniche-basque/",
+   "from": "https://www.saint-jean-de-luz.com/wp-content/uploads/tourinsoft/a5b2945952d7d58521e358151554b942-Corniche-3-2-1185x788.jpg"
+  },
+  {
+   "id": "9bb4461d1e",
+   "src": "photos/o_corniche_basque/9bb4461d1e.jpg",
+   "credit": "saint-jean-de-luz.com",
+   "license": "",
+   "link": "https://saint-jean-de-luz.com/en/sit/la-corniche-basque/",
+   "from": "https://www.saint-jean-de-luz.com/wp-content/uploads/2022/06/20210809-193826-1600x690.jpg"
+  },
+  {
+   "id": "3471f888e8",
+   "src": "photos/o_corniche_basque/3471f888e8.jpg",
+   "credit": "saint-jean-de-luz.com",
+   "license": "",
+   "link": "https://saint-jean-de-luz.com/en/sit/la-corniche-basque/",
+   "from": "https://www.saint-jean-de-luz.com/wp-content/uploads/2021/01/dsc02059-1600x690.jpg"
+  },
+  {
+   "id": "554c54657e",
+   "src": "photos/o_corniche_basque/554c54657e.jpg",
+   "credit": "saint-jean-de-luz.com",
+   "license": "",
+   "link": "https://saint-jean-de-luz.com/en/sit/la-corniche-basque/",
+   "from": "https://www.saint-jean-de-luz.com/wp-content/uploads/2021/01/psx-20200811-153057-1600x690.jpg"
+  }
+ ],
+ "o_la_grange": [
+  {
+   "id": "f938eb3309",
+   "src": "photos/o_la_grange/f938eb3309.jpg",
+   "credit": "lagrange-bayonne.fr",
+   "license": "",
+   "link": "https://www.lagrange-bayonne.fr",
+   "from": "https://www.lagrange-bayonne.fr/images/px/c16d69d9714b13f5180d686baf439f375e4ec3001593163725.jpg"
+  }
+ ],
+ "o_miramar": [],
+ "o_kursaal": [
+  {
+   "id": "fa028fd5ec",
+   "src": "photos/o_kursaal/fa028fd5ec.jpg",
+   "credit": "kursaal.eus",
+   "license": "",
+   "link": "https://www.kursaal.eus",
+   "from": "https://www.kursaal.eus/wp-content/uploads/2026/02/JanusLester_Popera_1080x1080.jpg"
+  },
+  {
+   "id": "d4ac031189",
+   "src": "photos/o_kursaal/d4ac031189.jpg",
+   "credit": "kursaal.eus",
+   "license": "",
+   "link": "https://www.kursaal.eus",
+   "from": "https://www.kursaal.eus/wp-content/uploads/2026/10/basilea-1080.jpg"
+  },
+  {
+   "id": "10fab978bb",
+   "src": "photos/o_kursaal/10fab978bb.jpg",
+   "credit": "kursaal.eus",
+   "license": "",
+   "link": "https://www.kursaal.eus",
+   "from": "https://www.kursaal.eus/wp-content/uploads/2025/12/LALAMAYO26_261.jpg"
+  },
+  {
+   "id": "244351fa5c",
+   "src": "photos/o_kursaal/244351fa5c.jpg",
+   "credit": "kursaal.eus",
+   "license": "",
+   "link": "https://www.kursaal.eus",
+   "from": "https://www.kursaal.eus/wp-content/uploads/2026/10/anduaga-1080.jpg"
+  },
+  {
+   "id": "fbb61bd80a",
+   "src": "photos/o_kursaal/fbb61bd80a.jpg",
+   "credit": "kursaal.eus",
+   "license": "",
+   "link": "https://www.kursaal.eus",
+   "from": "https://www.kursaal.eus/wp-content/uploads/2026/10/izaro-1080.jpg"
+  },
+  {
+   "id": "78a0af2d4a",
+   "src": "photos/o_kursaal/78a0af2d4a.jpg",
+   "credit": "kursaal.eus",
+   "license": "",
+   "link": "https://www.kursaal.eus",
+   "from": "https://www.kursaal.eus/wp-content/uploads/2026/12/EverybodyKnowsLeonardCohen_1080x1080.jpg"
+  }
+ ],
+ "o_espelette": [
+  {
+   "id": "c9f6adb03b",
+   "src": "photos/o_espelette/c9f6adb03b.jpg",
+   "credit": "en-pays-basque.fr",
+   "license": "",
+   "link": "https://www.en-pays-basque.fr/en/visit/chateau-des-barons-dezpeleta/",
+   "from": "https://static.en-pays-basque.fr/wp-content/uploads/tourinsoft/817d8f20ca8406a6221c21bff2deb53c-Chateau---Vue-de-l-Arboretum-1000x710.jpg"
+  },
+  {
+   "id": "5266d90c07",
+   "src": "photos/o_espelette/5266d90c07.jpg",
+   "credit": "en-pays-basque.fr",
+   "license": "",
+   "link": "https://www.en-pays-basque.fr/en/visit/chateau-des-barons-dezpeleta/",
+   "from": "https://static.en-pays-basque.fr/wp-content/uploads/tourinsoft/46d8c2a727fb530b1e9d09dd12cbd2de-Chateau---Entree-principale-1185x788.jpg"
+  },
+  {
+   "id": "7fb46a55a3",
+   "src": "photos/o_espelette/7fb46a55a3.jpg",
+   "credit": "en-pays-basque.fr",
+   "license": "",
+   "link": "https://www.en-pays-basque.fr/en/visit/chateau-des-barons-dezpeleta/",
+   "from": "https://static.en-pays-basque.fr/wp-content/uploads/tourinsoft/8afbc82c6f574e5128afe1f6d8642ca9-Espelette---Vue-sur-le-chateau-1185x788.jpg"
+  },
+  {
+   "id": "1eecee9087",
+   "src": "photos/o_espelette/1eecee9087.jpg",
+   "credit": "en-pays-basque.fr",
+   "license": "",
+   "link": "https://www.en-pays-basque.fr/en/visit/chateau-des-barons-dezpeleta/",
+   "from": "https://static.en-pays-basque.fr/wp-content/uploads/2025/10/54798253675-50c3c4621f-k-1600x690.jpg"
+  },
+  {
+   "id": "6c06dfec4c",
+   "src": "photos/o_espelette/6c06dfec4c.jpg",
+   "credit": "en-pays-basque.fr",
+   "license": "",
+   "link": "https://www.en-pays-basque.fr/en/visit/chateau-des-barons-dezpeleta/",
+   "from": "https://static.en-pays-basque.fr/wp-content/uploads/2025/10/54820377220-b2cc32b43f-k-1600x690-1761581770.jpg"
+  },
+  {
+   "id": "c8906090ab",
+   "src": "photos/o_espelette/c8906090ab.jpg",
+   "credit": "en-pays-basque.fr",
+   "license": "",
+   "link": "https://www.en-pays-basque.fr/en/visit/chateau-des-barons-dezpeleta/",
+   "from": "https://static.en-pays-basque.fr/wp-content/uploads/2025/07/photo-couv-2-1600x690.jpg"
+  }
+ ],
+ "o_guadalupe_jaizkibel": [],
+ "o_san_salvador_getaria": [
+  {
+   "id": "3e7ac6eb53",
+   "src": "photos/o_san_salvador_getaria/3e7ac6eb53.jpg",
+   "credit": "Celeda / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Guetaria_,_Eglise_San_Salvador.jpg",
+   "from": "File:Guetaria , Eglise San Salvador.jpg"
+  },
+  {
+   "id": "79c079e224",
+   "src": "photos/o_san_salvador_getaria/79c079e224.jpg",
+   "credit": "pere prlpz / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Getariako_eliza_20180803_174902.jpg",
+   "from": "File:Getariako eliza 20180803 174902.jpg"
+  },
+  {
+   "id": "31b7b471b9",
+   "src": "photos/o_san_salvador_getaria/31b7b471b9.jpg",
+   "credit": "pere prlpz / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Getariako_eliza_20180803_183207.jpg",
+   "from": "File:Getariako eliza 20180803 183207.jpg"
+  },
+  {
+   "id": "6db497798c",
+   "src": "photos/o_san_salvador_getaria/6db497798c.jpg",
+   "credit": "pere prlpz / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Getariako_eliza_20180803_180158.jpg",
+   "from": "File:Getariako eliza 20180803 180158.jpg"
+  },
+  {
+   "id": "ffb89bf8fc",
+   "src": "photos/o_san_salvador_getaria/ffb89bf8fc.jpg",
+   "credit": "pere prlpz / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Getariako_eliza_20180803_183238.jpg",
+   "from": "File:Getariako eliza 20180803 183238.jpg"
+  },
+  {
+   "id": "31a45c30de",
+   "src": "photos/o_san_salvador_getaria/31a45c30de.jpg",
+   "credit": "pere prlpz / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Getariako_eliza_20180803_180040.jpg",
+   "from": "File:Getariako eliza 20180803 180040.jpg"
+  }
+ ],
+ "o_fort_socoa": [
+  {
+   "id": "3ac195c3ef",
+   "src": "photos/o_fort_socoa/3ac195c3ef.jpg",
+   "credit": "Daniel VILLAFRUELA. / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Ciboure-Fort_de_Socoa.jpg",
+   "from": "File:Ciboure-Fort de Socoa.jpg"
+  },
+  {
+   "id": "2cf05c1133",
+   "src": "photos/o_fort_socoa/2cf05c1133.jpg",
+   "credit": "Harri Mortadelo 🎉🎉🥸 (Tagzania user ID: 14380) / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Zokoa_(Ziburu)_-_Fort_de_Socoa_(Ciboure)_-_Tagzania_-_1782816130485.jpg",
+   "from": "File:Zokoa (Ziburu) - Fort de Socoa (Ciboure) - Tagzania - 1782816130485.jpg"
+  },
+  {
+   "id": "7b8e56afa1",
+   "src": "photos/o_fort_socoa/7b8e56afa1.jpg",
+   "credit": "Harri Mortadelo 🎉🎉🥸 (Tagzania user ID: 14380) / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Zokoa_(Ziburu)_-_Fort_de_Socoa_(Ciboure)_-_Tagzania_-_1782816129454.jpg",
+   "from": "File:Zokoa (Ziburu) - Fort de Socoa (Ciboure) - Tagzania - 1782816129454.jpg"
+  },
+  {
+   "id": "96f4b976c1",
+   "src": "photos/o_fort_socoa/96f4b976c1.jpg",
+   "credit": "Harri Mortadelo 🎉🎉🥸 (Tagzania user ID: 14380) / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Zokoa_(Ziburu)_-_Fort_de_Socoa_(Ciboure)_-_Tagzania_-_1782816129852.jpg",
+   "from": "File:Zokoa (Ziburu) - Fort de Socoa (Ciboure) - Tagzania - 1782816129852.jpg"
+  },
+  {
+   "id": "afc4c00033",
+   "src": "photos/o_fort_socoa/afc4c00033.jpg",
+   "credit": "Harri Mortadelo 🎉🎉🥸 (Tagzania user ID: 14380) / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Zokoa_(Ziburu)_-_Fort_de_Socoa_(Ciboure)_-_Tagzania_-_1782816130134.jpg",
+   "from": "File:Zokoa (Ziburu) - Fort de Socoa (Ciboure) - Tagzania - 1782816130134.jpg"
+  },
+  {
+   "id": "d1867d08c5",
+   "src": "photos/o_fort_socoa/d1867d08c5.jpg",
+   "credit": "Johan Allard / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:09_NAQ_-_Pyrenees-Atlantiques_-_Ciboure_-_Le_fort_de_Socoa_(2011-09-07_15-05-41).jpg",
+   "from": "File:09 NAQ - Pyrenees-Atlantiques - Ciboure - Le fort de Socoa (2011-09-07 15-05-41).jpg"
+  }
+ ],
+ "o_guethary": [],
+ "o_phare_biarritz": [
+  {
+   "id": "cab73225e1",
+   "src": "photos/o_phare_biarritz/cab73225e1.jpg",
+   "credit": "Christian David / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Phare_de_Biarritz_depuis_Rocher_du_Basta.jpg",
+   "from": "File:Phare de Biarritz depuis Rocher du Basta.jpg"
+  },
+  {
+   "id": "676ec2cf40",
+   "src": "photos/o_phare_biarritz/676ec2cf40.jpg",
+   "credit": "Romainbehar / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Biarritz_-_Phare_-_Massif_de_fleur.jpg",
+   "from": "File:Biarritz - Phare - Massif de fleur.jpg"
+  },
+  {
+   "id": "0f6d017753",
+   "src": "photos/o_phare_biarritz/0f6d017753.jpg",
+   "credit": "Romainbehar / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Biarritz_-_Phare_-_Plaque_descriptive.jpg",
+   "from": "File:Biarritz - Phare - Plaque descriptive.jpg"
+  },
+  {
+   "id": "1442791d4f",
+   "src": "photos/o_phare_biarritz/1442791d4f.jpg",
+   "credit": "Romainbehar / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Biarritz_-_Phare_-_C%C3%B4t%C3%A9_sans_fen%C3%AAtres_2.jpg",
+   "from": "File:Biarritz - Phare - Côté sans fenêtres 2.jpg"
+  },
+  {
+   "id": "9098cd529e",
+   "src": "photos/o_phare_biarritz/9098cd529e.jpg",
+   "credit": "Daniel Villafruela. / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Biarritz-Entr%C3%A9e_du_phare-20131228.jpg",
+   "from": "File:Biarritz-Entrée du phare-20131228.jpg"
+  },
+  {
+   "id": "3b908f0a7e",
+   "src": "photos/o_phare_biarritz/3b908f0a7e.jpg",
+   "credit": "Cruccone / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Biarritz_phare_02.jpg",
+   "from": "File:Biarritz phare 02.jpg"
+  }
+ ],
+ "o_bonnat_helleu": [],
+ "o_cote_des_basques": [
+  {
+   "id": "381e124a2f",
+   "src": "photos/o_cote_des_basques/381e124a2f.jpg",
+   "credit": "patrick janicek from Courbevoie, France / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Plage_Marbella_%C3%A0_Biarritz_(8640437816).jpg",
+   "from": "File:Plage Marbella à Biarritz (8640437816).jpg"
+  },
+  {
+   "id": "e2bf170ee2",
+   "src": "photos/o_cote_des_basques/e2bf170ee2.jpg",
+   "credit": "Maarten Sepp / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Biarritz_-_panoramio_(1).jpg",
+   "from": "File:Biarritz - panoramio (1).jpg"
+  },
+  {
+   "id": "455b621729",
+   "src": "photos/o_cote_des_basques/455b621729.jpg",
+   "credit": "Joxemai / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:2017_11_26_miarritze.jpg",
+   "from": "File:2017 11 26 miarritze.jpg"
+  },
+  {
+   "id": "44dc9187da",
+   "src": "photos/o_cote_des_basques/44dc9187da.jpg",
+   "credit": "Rodrigo Paredes from Ciudad Autónoma de Buenos Aires, Argent / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Biarritz_2006_(19608679220).jpg",
+   "from": "File:Biarritz 2006 (19608679220).jpg"
+  },
+  {
+   "id": "f645367933",
+   "src": "photos/o_cote_des_basques/f645367933.jpg",
+   "credit": "Maarten Sepp / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Perspective_de_la_C%C3%B4te_des_Basques,_Biarritz,_France._-_panoramio.jpg",
+   "from": "File:Perspective de la Côte des Basques, Biarritz, France. - panoramio.jpg"
+  },
+  {
+   "id": "9384827803",
+   "src": "photos/o_cote_des_basques/9384827803.jpg",
+   "credit": "Tangopaso / Wikimedia Commons",
+   "license": "Public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Biarritz_la_nuit_-_La_c%C3%B4te_des_Basques.jpg",
+   "from": "File:Biarritz la nuit - La côte des Basques.jpg"
+  }
+ ],
+ "o_musee_basque": [
+  {
+   "id": "9389e6bfeb",
+   "src": "photos/o_musee_basque/9389e6bfeb.jpg",
+   "credit": "Urtzi Odriozola / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Linguae_vasconum_primitiae,_Bernart_Etxepare_(1545).jpg",
+   "from": "File:Linguae vasconum primitiae, Bernart Etxepare (1545).jpg"
+  },
+  {
+   "id": "abb114bdd1",
+   "src": "photos/o_musee_basque/abb114bdd1.jpg",
+   "credit": "Urtzi Odriozola / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Linguae_vasconum_primitiae,_Bernart_Etxepare_(1545),_urruneko_ikuspegia.jpg",
+   "from": "File:Linguae vasconum primitiae, Bernart Etxepare (1545), urruneko ikuspegia.jpg"
+  },
+  {
+   "id": "22f0a0effd",
+   "src": "photos/o_musee_basque/22f0a0effd.jpg",
+   "credit": "Jvillafruela / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bayonne_-_Mus%C3%A9e_Basque_-_2016-08-24.jpg",
+   "from": "File:Bayonne - Musée Basque - 2016-08-24.jpg"
+  },
+  {
+   "id": "95fa78e907",
+   "src": "photos/o_musee_basque/95fa78e907.jpg",
+   "credit": "Tangopaso / Wikimedia Commons",
+   "license": "Public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Basque_(Bayonne)_fen%C3%AAtre_pour_l%27abandon_des_nourissons.jpg",
+   "from": "File:Musée Basque (Bayonne) fenêtre pour l'abandon des nourissons.jpg"
+  },
+  {
+   "id": "e05f4c53bf",
+   "src": "photos/o_musee_basque/e05f4c53bf.jpg",
+   "credit": "musee-basque.com",
+   "license": "",
+   "link": "https://www.musee-basque.com",
+   "from": "https://www.musee-basque.com/images/slide2.jpg"
+  },
+  {
+   "id": "ff260a5ebd",
+   "src": "photos/o_musee_basque/ff260a5ebd.jpg",
+   "credit": "musee-basque.com",
+   "license": "",
+   "link": "https://www.musee-basque.com",
+   "from": "https://www.musee-basque.com/files/pnews/public/r9427_16_salle_pelote_a.arnold_musee_basque_et_de_lhistoire_de_bayonne-2-600-380-c.jpg"
+  }
+ ],
+ "o_san_anton_getaria": [],
+ "o_aquarium": [
+  {
+   "id": "519995127d",
+   "src": "photos/o_aquarium/519995127d.jpg",
+   "credit": "aquariumss.com",
+   "license": "",
+   "link": "https://www.aquariumss.com",
+   "from": "https://aquariumss.com/wp-content/uploads/2020/10/home.jpg"
+  }
+ ],
+ "f_el_remedio": [
+  {
+   "id": "430a581820",
+   "src": "photos/f_el_remedio/430a581820.jpg",
+   "credit": "restauranteelremedio.com",
+   "license": "",
+   "link": "https://restauranteelremedio.com",
+   "from": "https://restauranteelremedio.com/wp-content/uploads/elementor/thumbs/especialidades-chef-del-restaurante-el-remedio-53-p27ndg48rm0dpmoby4b20jvb16qu2mgr17vcsdj7y4.jpg"
+  },
+  {
+   "id": "6bb2c6ac18",
+   "src": "photos/f_el_remedio/6bb2c6ac18.jpg",
+   "credit": "restauranteelremedio.com",
+   "license": "",
+   "link": "https://restauranteelremedio.com",
+   "from": "https://restauranteelremedio.com/wp-content/uploads/2021/01/restaurante-el-remedio-bienvenida-11.jpg"
+  },
+  {
+   "id": "686a68d2c9",
+   "src": "photos/f_el_remedio/686a68d2c9.jpg",
+   "credit": "restauranteelremedio.com",
+   "license": "",
+   "link": "https://restauranteelremedio.com",
+   "from": "https://restauranteelremedio.com/wp-content/uploads/2021/01/restaurante-el-remedio-bienvenida-09.jpg"
+  },
+  {
+   "id": "46452d7af6",
+   "src": "photos/f_el_remedio/46452d7af6.jpg",
+   "credit": "restauranteelremedio.com",
+   "license": "",
+   "link": "https://restauranteelremedio.com",
+   "from": "https://restauranteelremedio.com/wp-content/uploads/2021/01/restaurante-el-remedio-bienvenida-08.jpg"
+  },
+  {
+   "id": "9a3069dc21",
+   "src": "photos/f_el_remedio/9a3069dc21.jpg",
+   "credit": "restauranteelremedio.com",
+   "license": "",
+   "link": "https://restauranteelremedio.com",
+   "from": "https://restauranteelremedio.com/wp-content/uploads/2021/01/restaurante-el-remedio-bienvenida-06.jpg"
+  },
+  {
+   "id": "f80d1ac278",
+   "src": "photos/f_el_remedio/f80d1ac278.jpg",
+   "credit": "restauranteelremedio.com",
+   "license": "",
+   "link": "https://restauranteelremedio.com",
+   "from": "https://restauranteelremedio.com/wp-content/uploads/2021/01/restaurante-el-remedio-bienvenida-07.jpg"
+  },
+  {
+   "id": "4eb988be8e",
+   "src": "photos/f_el_remedio/4eb988be8e.jpg",
+   "credit": "restauranteelremedio.com",
+   "license": "",
+   "link": "https://restauranteelremedio.com",
+   "from": "https://restauranteelremedio.com/wp-content/uploads/2021/01/restaurante-el-remedio-bienvenida-05.jpg"
+  },
+  {
+   "id": "ac40ef32d4",
+   "src": "photos/f_el_remedio/ac40ef32d4.jpg",
+   "credit": "restauranteelremedio.com",
+   "license": "",
+   "link": "https://restauranteelremedio.com",
+   "from": "https://restauranteelremedio.com/wp-content/uploads/2021/01/restaurante-el-remedio-bienvenida-10.jpg"
+  },
+  {
+   "id": "7c25882cfb",
+   "src": "photos/f_el_remedio/7c25882cfb.jpg",
+   "credit": "restauranteelremedio.com",
+   "license": "",
+   "link": "https://restauranteelremedio.com",
+   "from": "https://restauranteelremedio.com/wp-content/uploads/2021/03/nuestra_bodega.jpg-768x1024.jpg"
+  },
+  {
+   "id": "03058c4c45",
+   "src": "photos/f_el_remedio/03058c4c45.jpg",
+   "credit": "restauranteelremedio.com",
+   "license": "",
+   "link": "https://restauranteelremedio.com",
+   "from": "https://restauranteelremedio.com/wp-content/uploads/2021/03/celebra-tu-momento-especial-restaurante-el-remedio-012-1024x683.jpg"
+  }
+ ],
+ "f_zallo_barri": [
+  {
+   "id": "0119f5f77e",
+   "src": "photos/f_zallo_barri/0119f5f77e.jpg",
+   "credit": "zallobarri.com",
+   "license": "",
+   "link": "https://www.zallobarri.com",
+   "from": "https://www.zallobarri.com/wp-content/uploads/equipo8-1.jpg"
+  },
+  {
+   "id": "1f9a76bb73",
+   "src": "photos/f_zallo_barri/1f9a76bb73.jpg",
+   "credit": "zallobarri.com",
+   "license": "",
+   "link": "https://www.zallobarri.com",
+   "from": "https://www.zallobarri.com/wp-content/uploads/plato4-1.jpg"
+  },
+  {
+   "id": "68b64bd1e2",
+   "src": "photos/f_zallo_barri/68b64bd1e2.jpg",
+   "credit": "zallobarri.com",
+   "license": "",
+   "link": "https://www.zallobarri.com",
+   "from": "https://www.zallobarri.com/wp-content/uploads/plato6.jpg"
+  },
+  {
+   "id": "594841650d",
+   "src": "photos/f_zallo_barri/594841650d.jpg",
+   "credit": "zallobarri.com",
+   "license": "",
+   "link": "https://www.zallobarri.com",
+   "from": "https://www.zallobarri.com/wp-content/uploads/comedor11.jpg"
+  },
+  {
+   "id": "6e02f4083f",
+   "src": "photos/f_zallo_barri/6e02f4083f.jpg",
+   "credit": "zallobarri.com",
+   "license": "",
+   "link": "https://www.zallobarri.com",
+   "from": "https://www.zallobarri.com/wp-content/uploads/plato2.jpg"
+  },
+  {
+   "id": "ffcac9bbdf",
+   "src": "photos/f_zallo_barri/ffcac9bbdf.jpg",
+   "credit": "zallobarri.com",
+   "license": "",
+   "link": "https://www.zallobarri.com",
+   "from": "https://www.zallobarri.com/wp-content/uploads/comedor7.jpg"
+  }
+ ],
+ "o_abbadia": [
+  {
+   "id": "ed79fd59d6",
+   "src": "photos/o_abbadia/ed79fd59d6.jpg",
+   "credit": "chateau-abbadia.fr",
+   "license": "",
+   "link": "https://www.chateau-abbadia.fr",
+   "from": "https://www.chateau-abbadia.fr/sites/chateau-abbadia.fr/files/styles/presentation_accueil/public/accueil/parc-chateau-abbadia-hendaye-tourisme.jpg?itok=fQX0WWrJ"
+  }
+ ],
+ "o_mercado_esperanza": [
+  {
+   "id": "090f3b4a77",
+   "src": "photos/o_mercado_esperanza/090f3b4a77.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Panoramica_Mercado_de_la_Esperanza.jpg",
+   "from": "File:Panoramica Mercado de la Esperanza.jpg"
+  },
+  {
+   "id": "d4366774db",
+   "src": "photos/o_mercado_esperanza/d4366774db.jpg",
+   "credit": "Unknown / Wikimedia Commons",
+   "license": "Public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Mercado_de_la_Esperanza,_Santander_3.jpg",
+   "from": "File:Mercado de la Esperanza, Santander 3.jpg"
+  }
+ ],
+ "o_albaola": [
+  {
+   "id": "7e32e2a2de",
+   "src": "photos/o_albaola/7e32e2a2de.jpg",
+   "credit": "albaola.org",
+   "license": "",
+   "link": "https://albaola.org",
+   "from": "https://albaola.org/wp-content/uploads/2026/07/20-anos_1-1-1200x891.jpg"
+  }
+ ],
+ "f_asador_el_puerto": [],
+ "f_1000_kolorau": [
+  {
+   "id": "17e8fca9db",
+   "src": "photos/f_1000_kolorau/17e8fca9db.jpg",
+   "credit": "1000kolorau.com",
+   "license": "",
+   "link": "https://1000kolorau.com",
+   "from": "https://1000kolorau.com/media/yootheme/cache/31/plato-01-3177e375.webp"
+  },
+  {
+   "id": "05c98cee36",
+   "src": "photos/f_1000_kolorau/05c98cee36.jpg",
+   "credit": "1000kolorau.com",
+   "license": "",
+   "link": "https://1000kolorau.com",
+   "from": "https://1000kolorau.com/media/yootheme/cache/d3/plato-02-d376b8d0.webp"
+  },
+  {
+   "id": "1c3902dc50",
+   "src": "photos/f_1000_kolorau/1c3902dc50.jpg",
+   "credit": "1000kolorau.com",
+   "license": "",
+   "link": "https://1000kolorau.com",
+   "from": "https://1000kolorau.com/media/yootheme/cache/fa/plato-03-fae44916.webp"
+  },
+  {
+   "id": "ecec6ff477",
+   "src": "photos/f_1000_kolorau/ecec6ff477.jpg",
+   "credit": "1000kolorau.com",
+   "license": "",
+   "link": "https://1000kolorau.com",
+   "from": "https://1000kolorau.com/media/yootheme/cache/ce/plato-04-ce9e09a0.webp"
+  },
+  {
+   "id": "e16525c53b",
+   "src": "photos/f_1000_kolorau/e16525c53b.jpg",
+   "credit": "1000kolorau.com",
+   "license": "",
+   "link": "https://1000kolorau.com",
+   "from": "https://1000kolorau.com/media/yootheme/cache/8c/plato-05-8c474f76.webp"
+  },
+  {
+   "id": "5a49e4e576",
+   "src": "photos/f_1000_kolorau/5a49e4e576.jpg",
+   "credit": "1000kolorau.com",
+   "license": "",
+   "link": "https://1000kolorau.com",
+   "from": "https://1000kolorau.com/media/yootheme/cache/78/etore-learreta-78ce9a6e.webp"
+  }
+ ],
+ "o_cafe_bar_bilbao": [
+  {
+   "id": "377b341ec1",
+   "src": "photos/o_cafe_bar_bilbao/377b341ec1.jpg",
+   "credit": "Amaia Astobiza Uriarte / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Bar_Bilbao_kafetegi_historikoaren_sarrera.jpg",
+   "from": "File:Café Bar Bilbao kafetegi historikoaren sarrera.jpg"
+  },
+  {
+   "id": "019e99416c",
+   "src": "photos/o_cafe_bar_bilbao/019e99416c.jpg",
+   "credit": "Amaia Astobiza Uriarte / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Plaza_Berriko_Caf%C3%A9_Bar_Bilbao_taberna_historikoa.jpg",
+   "from": "File:Plaza Berriko Café Bar Bilbao taberna historikoa.jpg"
+  }
+ ],
+ "f_alfredo": [
+  {
+   "id": "335ff53f03",
+   "src": "photos/f_alfredo/335ff53f03.jpg",
+   "credit": "marisqueriaalfredo.com",
+   "license": "",
+   "link": "https://marisqueriaalfredo.com",
+   "from": "https://marisqueriaalfredo.com/wp-content/uploads/2024/06/slider1.jpg"
+  }
+ ],
+ "o_agua_salada": [
+  {
+   "id": "cafb50b952",
+   "src": "photos/o_agua_salada/cafb50b952.jpg",
+   "credit": "restaurante.covermanager.com",
+   "license": "",
+   "link": "https://restaurante.covermanager.com/restaurante-agua-salada",
+   "from": "https://restaurante.covermanager.com/wp-content/uploads/2023/06/267577403_2409691879162911_8202232196314272499_n.jpg"
+  }
+ ],
+ "f_gurea": [
+  {
+   "id": "3eaaca321d",
+   "src": "photos/f_gurea/3eaaca321d.jpg",
+   "credit": "restaurantegurea.com",
+   "license": "",
+   "link": "https://restaurantegurea.com",
+   "from": "https://restaurantegurea.com/wp-content/uploads/2025/06/vinosgurea-2048x1365.webp"
+  },
+  {
+   "id": "99603baf76",
+   "src": "photos/f_gurea/99603baf76.jpg",
+   "credit": "restaurantegurea.com",
+   "license": "",
+   "link": "https://restaurantegurea.com",
+   "from": "https://restaurantegurea.com/wp-content/uploads/2025/05/restaurantecomillas-2048x1367.webp"
+  },
+  {
+   "id": "1e41181228",
+   "src": "photos/f_gurea/1e41181228.jpg",
+   "credit": "restaurantegurea.com",
+   "license": "",
+   "link": "https://restaurantegurea.com",
+   "from": "https://restaurantegurea.com/wp-content/uploads/2025/05/PLAYARESTAURANTECOMILLAS-scaled.webp"
+  },
+  {
+   "id": "f7bc3191da",
+   "src": "photos/f_gurea/f7bc3191da.jpg",
+   "credit": "restaurantegurea.com",
+   "license": "",
+   "link": "https://restaurantegurea.com",
+   "from": "https://restaurantegurea.com/wp-content/uploads/2025/05/restaurantegurea-1-scaled.webp"
+  }
+ ],
+ "o_casa_lita": [
+  {
+   "id": "cf5b10a1c0",
+   "src": "photos/o_casa_lita/cf5b10a1c0.jpg",
+   "credit": "casalita.es",
+   "license": "",
+   "link": "https://www.casalita.es",
+   "from": "https://casalita.es/wp-content/uploads/2021/04/pinchos-casa-lita-santander-puerto-chico-40-768x529.jpg"
+  },
+  {
+   "id": "b28a32bb21",
+   "src": "photos/o_casa_lita/b28a32bb21.jpg",
+   "credit": "casalita.es",
+   "license": "",
+   "link": "https://www.casalita.es",
+   "from": "https://casalita.es/wp-content/uploads/2021/04/pinchos-casa-lita-santander-puerto-chico-38-768x574.jpg"
+  },
+  {
+   "id": "15d6222f36",
+   "src": "photos/o_casa_lita/15d6222f36.jpg",
+   "credit": "casalita.es",
+   "license": "",
+   "link": "https://www.casalita.es",
+   "from": "https://casalita.es/wp-content/uploads/2021/04/pinchos-casa-lita-santander-puerto-chico-36-768x525.jpg"
+  },
+  {
+   "id": "3586cec6df",
+   "src": "photos/o_casa_lita/3586cec6df.jpg",
+   "credit": "casalita.es",
+   "license": "",
+   "link": "https://www.casalita.es",
+   "from": "https://casalita.es/wp-content/uploads/2021/04/pinchos-casa-lita-santander-puerto-chico-32-768x509.jpg"
+  },
+  {
+   "id": "b669859f10",
+   "src": "photos/o_casa_lita/b669859f10.jpg",
+   "credit": "casalita.es",
+   "license": "",
+   "link": "https://www.casalita.es",
+   "from": "https://casalita.es/wp-content/uploads/2021/04/pinchos-casa-lita-santander-puerto-chico-17-768x789.jpg"
+  }
+ ],
+ "o_cafe_iruna": [
+  {
+   "id": "9dbe2daf89",
+   "src": "photos/o_cafe_iruna/9dbe2daf89.jpg",
+   "credit": "cafeirunabilbao.net",
+   "license": "",
+   "link": "https://www.cafeirunabilbao.net",
+   "from": "https://www.cafeirunabilbao.net/wp-content/uploads/2020/09/cafe_01.jpg"
+  }
+ ],
+ "o_gure_toki": [],
+ "o_casa_quevedo": [],
+ "o_sorginzulo": [
+  {
+   "id": "39c02a112b",
+   "src": "photos/o_sorginzulo/39c02a112b.jpg",
+   "credit": "sorginzulo.com",
+   "license": "",
+   "link": "https://sorginzulo.com",
+   "from": "https://sorginzulo.com/wp-content/uploads/sorginzulo-bilbao-03.jpg"
+  },
+  {
+   "id": "c3ddf58c1b",
+   "src": "photos/o_sorginzulo/c3ddf58c1b.jpg",
+   "credit": "sorginzulo.com",
+   "license": "",
+   "link": "https://sorginzulo.com",
+   "from": "https://sorginzulo.com/wp-content/uploads/Sorginzulo-Bilbao-Pintxos-02.jpg"
+  },
+  {
+   "id": "d584197aca",
+   "src": "photos/o_sorginzulo/d584197aca.jpg",
+   "credit": "sorginzulo.com",
+   "license": "",
+   "link": "https://sorginzulo.com",
+   "from": "https://sorginzulo.com/wp-content/uploads/Sorginzulo-Bilbao-Pintxos-08.jpg"
+  },
+  {
+   "id": "14b56813d5",
+   "src": "photos/o_sorginzulo/14b56813d5.jpg",
+   "credit": "sorginzulo.com",
+   "license": "",
+   "link": "https://sorginzulo.com",
+   "from": "https://sorginzulo.com/wp-content/uploads/Sorginzulo-Bilbao-Pintxos-04.jpg"
+  },
+  {
+   "id": "a991fc17ad",
+   "src": "photos/o_sorginzulo/a991fc17ad.jpg",
+   "credit": "sorginzulo.com",
+   "license": "",
+   "link": "https://sorginzulo.com",
+   "from": "https://sorginzulo.com/wp-content/uploads/Sorginzulo-Bilbao-Pintxos-19.jpg"
+  },
+  {
+   "id": "254669c3cd",
+   "src": "photos/o_sorginzulo/254669c3cd.jpg",
+   "credit": "sorginzulo.com",
+   "license": "",
+   "link": "https://sorginzulo.com",
+   "from": "https://sorginzulo.com/wp-content/uploads/Sorginzulo-Bilbao-Pintxos-09.jpg"
+  }
+ ],
+ "o_itxas_bide": [],
+ "o_bistro_guggenheim": [
+  {
+   "id": "74dc4830d1",
+   "src": "photos/o_bistro_guggenheim/74dc4830d1.jpg",
+   "credit": "bistroguggenheimbilbao.com",
+   "license": "",
+   "link": "https://www.bistroguggenheimbilbao.com",
+   "from": "https://bistroguggenheimbilbao.com/public/media/2024/07/Foto-4-edited-1-768x769.jpg"
+  }
+ ],
+ "o_elantxobe": [
+  {
+   "id": "b3ab29a838",
+   "src": "photos/o_elantxobe/b3ab29a838.jpg",
+   "credit": "Ander Abadia Zallo / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:27032018-Elantxobe-general.jpg",
+   "from": "File:27032018-Elantxobe-general.jpg"
+  },
+  {
+   "id": "3018c308bd",
+   "src": "photos/o_elantxobe/3018c308bd.jpg",
+   "credit": "Андрей Романенко / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Street_in_Elantxobe_05.jpg",
+   "from": "File:Street in Elantxobe 05.jpg"
+  },
+  {
+   "id": "a53f042f1d",
+   "src": "photos/o_elantxobe/a53f042f1d.jpg",
+   "credit": "Андрей Романенко / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Street_in_Elantxobe_06.jpg",
+   "from": "File:Street in Elantxobe 06.jpg"
+  },
+  {
+   "id": "0b3b12b600",
+   "src": "photos/o_elantxobe/0b3b12b600.jpg",
+   "credit": "Андрей Романенко / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Cat_of_Elantxobe_04.jpg",
+   "from": "File:Cat of Elantxobe 04.jpg"
+  },
+  {
+   "id": "db1443d2ec",
+   "src": "photos/o_elantxobe/db1443d2ec.jpg",
+   "credit": "Андрей Романенко / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Street_in_Elantxobe_04.jpg",
+   "from": "File:Street in Elantxobe 04.jpg"
+  },
+  {
+   "id": "62021b4acd",
+   "src": "photos/o_elantxobe/62021b4acd.jpg",
+   "credit": "Андрей Романенко / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Port_of_Elantxobe_2026.jpg",
+   "from": "File:Port of Elantxobe 2026.jpg"
+  }
+ ],
+ "o_arrese": [],
+ "o_zubizuri": [
+  {
+   "id": "610729d9f7",
+   "src": "photos/o_zubizuri/610729d9f7.jpg",
+   "credit": "Basotxerri / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Zubizuri_07.jpg",
+   "from": "File:Bilbao - Zubizuri 07.jpg"
+  },
+  {
+   "id": "ee4f16cb61",
+   "src": "photos/o_zubizuri/ee4f16cb61.jpg",
+   "credit": "Basotxerri / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Zubizuri_04.jpg",
+   "from": "File:Bilbao - Zubizuri 04.jpg"
+  },
+  {
+   "id": "e3b5b9bdae",
+   "src": "photos/o_zubizuri/e3b5b9bdae.jpg",
+   "credit": "Basotxerri / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Zubizuri_03.jpg",
+   "from": "File:Bilbao - Zubizuri 03.jpg"
+  },
+  {
+   "id": "473ce1e832",
+   "src": "photos/o_zubizuri/473ce1e832.jpg",
+   "credit": "Basotxerri / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Zubizuri_01.jpg",
+   "from": "File:Bilbao - Zubizuri 01.jpg"
+  },
+  {
+   "id": "65b3e144b1",
+   "src": "photos/o_zubizuri/65b3e144b1.jpg",
+   "credit": "Basotxerri / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Zubizuri_09.jpg",
+   "from": "File:Bilbao - Zubizuri 09.jpg"
+  },
+  {
+   "id": "0bd718b8fc",
+   "src": "photos/o_zubizuri/0bd718b8fc.jpg",
+   "credit": "Basotxerri / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Zubizuri_08.jpg",
+   "from": "File:Bilbao - Zubizuri 08.jpg"
+  }
+ ],
+ "o_mercado_ribera": [
+  {
+   "id": "0940247772",
+   "src": "photos/o_mercado_ribera/0940247772.jpg",
+   "credit": "mercadodelaribera.biz",
+   "license": "",
+   "link": "https://www.mercadodelaribera.biz",
+   "from": "https://mercadodelaribera.biz/wp-content/uploads/2018/03/RIBERA-exterior-retocado-2-2.jpg"
+  }
+ ],
+ "o_azkuna_zentroa": [
+  {
+   "id": "6b3bcb8947",
+   "src": "photos/o_azkuna_zentroa/6b3bcb8947.jpg",
+   "credit": "Андрей Романенко / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Alh%C3%B3ndiga_Bilbao_(Azkuna_Zentroa).jpg",
+   "from": "File:Alhóndiga Bilbao (Azkuna Zentroa).jpg"
+  },
+  {
+   "id": "a6a3253555",
+   "src": "photos/o_azkuna_zentroa/a6a3253555.jpg",
+   "credit": "Fred Romero from Paris, France / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Azkuna_Zentroa_(29131879462).jpg",
+   "from": "File:Bilbao - Azkuna Zentroa (29131879462).jpg"
+  },
+  {
+   "id": "34907b365d",
+   "src": "photos/o_azkuna_zentroa/34907b365d.jpg",
+   "credit": "Fred Romero from Paris, France / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Azkuna_Zentroa_(29306191926).jpg",
+   "from": "File:Bilbao - Azkuna Zentroa (29306191926).jpg"
+  },
+  {
+   "id": "ac9aef1e34",
+   "src": "photos/o_azkuna_zentroa/ac9aef1e34.jpg",
+   "credit": "Fred Romero from Paris, France / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Azkuna_Zentroa_(29052550460).jpg",
+   "from": "File:Bilbao - Azkuna Zentroa (29052550460).jpg"
+  },
+  {
+   "id": "f47b60be04",
+   "src": "photos/o_azkuna_zentroa/f47b60be04.jpg",
+   "credit": "Kuroczynski / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:%22IMG_9548%22Azkuna_Zentroa_Bilbao.jpg",
+   "from": "File:\"IMG 9548\"Azkuna Zentroa Bilbao.jpg"
+  },
+  {
+   "id": "a45b07b3ce",
+   "src": "photos/o_azkuna_zentroa/a45b07b3ce.jpg",
+   "credit": "Kuroczynski / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:%22IMG_9555%22Azkuna_Zentroa_Bilbao.jpg",
+   "from": "File:\"IMG 9555\"Azkuna Zentroa Bilbao.jpg"
+  }
+ ],
+ "o_cabo_mayor": [],
+ "o_san_vicente": [
+  {
+   "id": "0daee2f7f3",
+   "src": "photos/o_san_vicente/0daee2f7f3.jpg",
+   "credit": "© jlgomezlinares / Wikimedia Commons",
+   "license": "CC BY-SA 2.5",
+   "link": "https://commons.wikimedia.org/wiki/File:Puente_de_la_Maza,_San_Vicente_de_la_Barquera.jpg",
+   "from": "File:Puente de la Maza, San Vicente de la Barquera.jpg"
+  },
+  {
+   "id": "621af05cb2",
+   "src": "photos/o_san_vicente/621af05cb2.jpg",
+   "credit": "Simon Burchell / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Camino_Lebaniego,_San_Vicente_de_la_Barquera_12.jpg",
+   "from": "File:Camino Lebaniego, San Vicente de la Barquera 12.jpg"
+  },
+  {
+   "id": "60ecad15da",
+   "src": "photos/o_san_vicente/60ecad15da.jpg",
+   "credit": "Simon Burchell / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Camino_Lebaniego,_San_Vicente_de_la_Barquera_02.jpg",
+   "from": "File:Camino Lebaniego, San Vicente de la Barquera 02.jpg"
+  },
+  {
+   "id": "b80d5ca5de",
+   "src": "photos/o_san_vicente/b80d5ca5de.jpg",
+   "credit": "Simon Burchell / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Camino_Lebaniego,_San_Vicente_de_la_Barquera_01.jpg",
+   "from": "File:Camino Lebaniego, San Vicente de la Barquera 01.jpg"
+  },
+  {
+   "id": "dcd669daa1",
+   "src": "photos/o_san_vicente/dcd669daa1.jpg",
+   "credit": "Simon Burchell / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Camino_Lebaniego,_San_Vicente_de_la_Barquera_09.jpg",
+   "from": "File:Camino Lebaniego, San Vicente de la Barquera 09.jpg"
+  }
+ ],
+ "o_puerto_viejo_algorta": [],
+ "o_portugalete": [],
+ "o_matxitxako": [],
+ "o_mupac": [
+  {
+   "id": "5eca5c21ab",
+   "src": "photos/o_mupac/5eca5c21ab.jpg",
+   "credit": "Valdavia / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:MUPAC_-_Museo_de_Prehistoria_y_Arqueolog%C3%ADa_de_Cantabria_01.JPG",
+   "from": "File:MUPAC - Museo de Prehistoria y Arqueología de Cantabria 01.JPG"
+  },
+  {
+   "id": "ee57ccbf77",
+   "src": "photos/o_mupac/ee57ccbf77.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Estelas_funerarias_c%C3%A1ntabras.jpg",
+   "from": "File:Estelas funerarias cántabras.jpg"
+  },
+  {
+   "id": "300976d2dd",
+   "src": "photos/o_mupac/300976d2dd.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:R%C3%A9plica_de_la_P%C3%A1tera_de_Ota%C3%B1es.jpg",
+   "from": "File:Réplica de la Pátera de Otañes.jpg"
+  },
+  {
+   "id": "85894175d4",
+   "src": "photos/o_mupac/85894175d4.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Cauldron_from_Cab%C3%A1rceno_2.jpg",
+   "from": "File:Cauldron from Cabárceno 2.jpg"
+  },
+  {
+   "id": "920ba01231",
+   "src": "photos/o_mupac/920ba01231.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Cauldron_from_Cab%C3%A1rceno_1.jpg",
+   "from": "File:Cauldron from Cabárceno 1.jpg"
+  },
+  {
+   "id": "bd3765be67",
+   "src": "photos/o_mupac/bd3765be67.jpg",
+   "credit": "Emilio Gómez Fernández / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Cauldron_from_Cab%C3%A1rceno_3.jpg",
+   "from": "File:Cauldron from Cabárceno 3.jpg"
+  }
+ ],
+ "o_sobrellano": [
+  {
+   "id": "e57a48c94c",
+   "src": "photos/o_sobrellano/e57a48c94c.jpg",
+   "credit": "Carlos SGP / Wikimedia Commons",
+   "license": "CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Palacio_de_Sobrellano_y_su_Capilla-Pante%C3%B3n,_Comillas,_Cantabria.jpg",
+   "from": "File:Palacio de Sobrellano y su Capilla-Panteón, Comillas, Cantabria.jpg"
+  },
+  {
+   "id": "4f37806d5e",
+   "src": "photos/o_sobrellano/4f37806d5e.jpg",
+   "credit": "José Luis Filpo Cabana / Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Palacio_de_Sobrellano_(1881-1888).jpg",
+   "from": "File:Palacio de Sobrellano (1881-1888).jpg"
+  },
+  {
+   "id": "f4aad3c959",
+   "src": "photos/o_sobrellano/f4aad3c959.jpg",
+   "credit": "José Luis Filpo Cabana / Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Palacio_de_Sobrellano,_Comillas._Entrada.jpg",
+   "from": "File:Palacio de Sobrellano, Comillas. Entrada.jpg"
+  },
+  {
+   "id": "70e8f8498f",
+   "src": "photos/o_sobrellano/70e8f8498f.jpg",
+   "credit": "José Luis Filpo Cabana / Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Palacio_de_Sobrellano_y_Capilla-Pante%C3%B3n_(1881).jpg",
+   "from": "File:Palacio de Sobrellano y Capilla-Panteón (1881).jpg"
+  },
+  {
+   "id": "ac0eab8501",
+   "src": "photos/o_sobrellano/ac0eab8501.jpg",
+   "credit": "José Luis Filpo Cabana / Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Palacio_de_Sobrellano._Capilla-Pante%C3%B3n_(1881).jpg",
+   "from": "File:Palacio de Sobrellano. Capilla-Panteón (1881).jpg"
+  },
+  {
+   "id": "3a332d857d",
+   "src": "photos/o_sobrellano/3a332d857d.jpg",
+   "credit": "Ángel M. Felicísimo from Mérida, España / Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Palacio_de_Sobrellano,_Comillas_(52468256830).jpg",
+   "from": "File:Palacio de Sobrellano, Comillas (52468256830).jpg"
+  }
+ ],
+ "o_euskal_herria_museoa": [
+  {
+   "id": "bd1fc9a295",
+   "src": "photos/o_euskal_herria_museoa/bd1fc9a295.jpg",
+   "credit": "Pere prlpz / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Euskal_Herria_museoa.jpg",
+   "from": "File:Euskal Herria museoa.jpg"
+  },
+  {
+   "id": "13f6194b0a",
+   "src": "photos/o_euskal_herria_museoa/13f6194b0a.jpg",
+   "credit": "Luistxo / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Montefuerte_-_Museo_Euskal_Herria_jauregia.jpg",
+   "from": "File:Montefuerte - Museo Euskal Herria jauregia.jpg"
+  },
+  {
+   "id": "4aa7cc3302",
+   "src": "photos/o_euskal_herria_museoa/4aa7cc3302.jpg",
+   "credit": "MiguelAlanCS / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Gernika_2023_-_37_Euskal_Herria_Museoa.jpg",
+   "from": "File:Gernika 2023 - 37 Euskal Herria Museoa.jpg"
+  },
+  {
+   "id": "d841fff9b2",
+   "src": "photos/o_euskal_herria_museoa/d841fff9b2.jpg",
+   "credit": "MiguelAlanCS / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Gernika_2023_-_34_Euskal_Herria_Museoa.jpg",
+   "from": "File:Gernika 2023 - 34 Euskal Herria Museoa.jpg"
+  },
+  {
+   "id": "f2b576c31b",
+   "src": "photos/o_euskal_herria_museoa/f2b576c31b.jpg",
+   "credit": "MiguelAlanCS / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Gernika_2023_-_38_Euskal_Herria_Museoa.jpg",
+   "from": "File:Gernika 2023 - 38 Euskal Herria Museoa.jpg"
+  },
+  {
+   "id": "2e7e0e2dd8",
+   "src": "photos/o_euskal_herria_museoa/2e7e0e2dd8.jpg",
+   "credit": "MiguelAlanCS / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Gernika_2023_-_36_Euskal_Herria_Museoa.jpg",
+   "from": "File:Gernika 2023 - 36 Euskal Herria Museoa.jpg"
+  }
+ ],
+ "o_santimamine": [],
+ "o_bosque_oma": [
+  {
+   "id": "b56d3b743f",
+   "src": "photos/o_bosque_oma/b56d3b743f.jpg",
+   "credit": "bizkaia.eus",
+   "license": "",
+   "link": "https://www.bizkaia.eus/es/web/bosque-oma-basoa",
+   "from": "https://www.bizkaia.eus/documents/12148129/12158617/puntoInteres1.jpg/ee2a1d9c-5a87-aab0-dd7f-92bef373de57?t=1762945010938"
+  },
+  {
+   "id": "98502bcdf5",
+   "src": "photos/o_bosque_oma/98502bcdf5.jpg",
+   "credit": "bizkaia.eus",
+   "license": "",
+   "link": "https://www.bizkaia.eus/es/web/bosque-oma-basoa",
+   "from": "https://www.bizkaia.eus/documents/12148129/12158617/ENTorNO+Basondo.jpg/5e47edc1-731a-b440-ce0e-ff3e3d018457?t=1762945805370"
+  },
+  {
+   "id": "1d046b3d13",
+   "src": "photos/o_bosque_oma/1d046b3d13.jpg",
+   "credit": "bizkaia.eus",
+   "license": "",
+   "link": "https://www.bizkaia.eus/es/web/bosque-oma-basoa",
+   "from": "https://www.bizkaia.eus/documents/12148129/12158617/EuskalHerriaMuseoa.jpg/e712265b-018c-d08e-42c1-d594fdc1120c?t=1762945806881"
+  },
+  {
+   "id": "238394cb77",
+   "src": "photos/o_bosque_oma/238394cb77.jpg",
+   "credit": "bizkaia.eus",
+   "license": "",
+   "link": "https://www.bizkaia.eus/es/web/bosque-oma-basoa",
+   "from": "https://www.bizkaia.eus/documents/12148129/12158617/Casa+juntas.jpg/1930d6c3-1d16-b604-1425-3e3dacd22d9a?t=1762945808185"
+  },
+  {
+   "id": "46a3d2b146",
+   "src": "photos/o_bosque_oma/46a3d2b146.jpg",
+   "credit": "bizkaia.eus",
+   "license": "",
+   "link": "https://www.bizkaia.eus/es/web/bosque-oma-basoa",
+   "from": "https://www.bizkaia.eus/documents/12148129/12158617/Museo+paz.jpeg.jpg/0b5f6e93-481a-b8eb-99f2-2a77ee6651bd?t=1762945809405"
+  },
+  {
+   "id": "b6330db4a6",
+   "src": "photos/o_bosque_oma/b6330db4a6.jpg",
+   "credit": "bizkaia.eus",
+   "license": "",
+   "link": "https://www.bizkaia.eus/es/web/bosque-oma-basoa",
+   "from": "https://www.bizkaia.eus/documents/12148129/12158617/A-5++PUNTOS+DE+INTERESEA-5++bird+center+1.png.jpg/551ff246-3441-aaa3-37ef-98c9b4eb195c?t=1762868466738"
+  }
+ ],
+ "o_seminario_comillas": []
+}
