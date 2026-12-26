@@ -274,7 +274,7 @@ def build_itinerary(ws, data, places, bk_row):
     # Title + legend
     ws["A1"] = "Dates"
     ws["A1"].font = f(True)
-    ws["B1"] = f"{data['dates']} · {data['travelers']} travelers · costs are estimates for both, € unless marked $"
+    ws["B1"] = f"{data['dates']} · {data['travelers']} travelers · costs are for both, € unless marked $; italic ones are estimates, upright ones are set ticket prices"
     ws["B1"].font = f()
     legend = [("Museum", "museum"), ("Sight / walk", "sight"), ("Meal", "food"), ("Drive / transit", "drive"),
               ("Relax", "relax"), ("Booked", "booked"), ("Not on the trip", "none")]
