@@ -43,7 +43,7 @@ FILL = {
     "none": "D9D9D9",     # grey: nothing planned / in transit
     "head": "F3F3F3",
 }
-STATUSES = ["To book", "Booked", "Optional", "Walk-in", "Pay on site"]
+STATUSES = ["To pick", "To book", "Booked", "Optional", "Walk-in", "Pay on site"]
 FIRST_HOUR, LAST_HOUR = 8, 23  # rows 8-9 ... 22-23, then 23+
 
 EUR_FMT = '"€"#,##0;-"€"#,##0;""'
@@ -124,15 +124,16 @@ def build(data, out_path):
 
 
 # ---------------------------------------------------------------- Bookings
-BK_COLS = ["#", "What", "Category", "Day", "Book by", "Status", "Confirmation #", "Est. cost", "Currency",
+BK_COLS = ["#", "What", "Category", "Day", "Book by", "Status", "Confirmation #", "Cost", "Currency",
            "Cost in USD", "Paid?", "Link", "Notes"]
 
 
 def build_bookings(ws, data):
     ws["A1"] = "Bookings and costs"
     ws["A1"].font = f(True, size=14)
-    ws["A2"] = (f"Estimated costs are for {data['travelers']} people. Blue cells are inputs: update the cost, status and "
-                "confirmation number as you book, and the Itinerary and Budget tabs follow.")
+    ws["A2"] = (f"Costs are for {data['travelers']} people. Italic costs are estimates; upright ones are set ticket prices. "
+                "Blue cells are inputs: update the cost, status and confirmation number as you book, and the Itinerary "
+                "and Budget tabs follow.")
     ws["A2"].font = f(italic=True, color="666666")
     hdr = 4
     for i, h in enumerate(BK_COLS, 1):
@@ -156,7 +157,8 @@ def build_bookings(ws, data):
             c.border = Border(bottom=HAIR)
         ws.cell(r, 4).number_format = "ddd m/d"
         for ci in (6, 7, 8, 11):
-            ws.cell(r, ci).font = f(color="0000FF")
+            ws.cell(r, ci).font = f(color="0000FF", italic=ci == 8 and b.get("est", True))
+        ws.cell(r, 10).font = f(italic=b.get("est", True))
         ws.cell(r, 8).number_format = EUR_FMT if b.get("cur", "EUR") == "EUR" else USD_FMT
         ws.cell(r, 10).number_format = USD_FMT
         if b.get("url"):
@@ -170,7 +172,11 @@ def build_bookings(ws, data):
     last = r - 1
     # Totals
     ws.cell(r + 1, 2, "Total (bookings only)").font = f(True)
-    ws.cell(r + 1, 10, f"=SUM(J{hdr + 1}:J{last})").font = f(True)
+    no_price = sorted({x["cat"] for x in data["bookings"] if x.get("cost") is None and x.get("status") not in ("Optional", "Walk-in")})
+    if no_price:
+        what = " and ".join({"Accommodation": "hotels", "Flights": "flights"}.get(c, c.lower()) for c in no_price)
+        ws.cell(r + 2, 2, f"No price yet for {what} (add them when you book), so they're not in the total.").font = f(italic=True, color="666666")
+    ws.cell(r + 1, 10, f"=SUM(J{hdr + 1}:J{last})").font = f(True, italic=True)
     ws.cell(r + 1, 10).number_format = USD_FMT
 
     dv = DataValidation(type="list", formula1='"' + ",".join(STATUSES) + '"', allow_blank=True)
@@ -184,6 +190,8 @@ def build_bookings(ws, data):
     dv3.add(f"K{hdr + 1}:K{last + 40}")
     ws.conditional_formatting.add(f"F{hdr + 1}:F{last + 40}", CellIsRule(operator="equal", formula=['"To book"'],
                                   font=Font(name=FONT, color="CC0000", bold=True)))
+    ws.conditional_formatting.add(f"F{hdr + 1}:F{last + 40}", CellIsRule(operator="equal", formula=['"To pick"'],
+                                  font=Font(name=FONT, color="38761D", bold=True)))
     ws.conditional_formatting.add(f"F{hdr + 1}:F{last + 40}", CellIsRule(operator="equal", formula=['"Booked"'],
                                   font=Font(name=FONT, color="FFFFFF", bold=True), fill=fill("booked")))
 
@@ -251,6 +259,11 @@ def build_itinerary(ws, data, places, bk_row):
         r = bk_row[bid]
         return f'=IF(Bookings!G{r}<>"",Bookings!G{r},IF(Bookings!F{r}="Walk-in","",UPPER(Bookings!F{r})))'
 
+    est = {x["id"]: x.get("est", True) for x in data["bookings"]}
+
+    def cost_font(bid, color="000000", bold=False):
+        return f(bold, color=color, italic=est.get(bid, True))
+
     def cost_fmt(bid):
         b = next(x for x in data["bookings"] if x["id"] == bid)
         return USD_FMT if b.get("cur") == "USD" else EUR_FMT
@@ -313,13 +326,13 @@ def build_itinerary(ws, data, places, bk_row):
                 if d.get("car"):
                     put(R(O_CAR), c0, d["car"]["text"], f(True))
                     if d["car"].get("booking"):
-                        put(R(O_CAR), cC, cost_ref(d["car"]["booking"]), fmt=cost_fmt(d["car"]["booking"]))
+                        put(R(O_CAR), cC, cost_ref(d["car"]["booking"]), cost_font(d["car"]["booking"]), fmt=cost_fmt(d["car"]["booking"]))
                         put(R(O_CAR), cF, conf_ref(d["car"]["booking"]))
                 if d.get("flights"):
                     put(R(O_FLIGHT), c0, "\n".join(x["text"] for x in d["flights"]), f(True))
                     fb = next((x["booking"] for x in d["flights"] if x.get("booking")), None)
                     if fb:
-                        put(R(O_FLIGHT), cC, cost_ref(fb), fmt=cost_fmt(fb))
+                        put(R(O_FLIGHT), cC, cost_ref(fb), cost_font(fb), fmt=cost_fmt(fb))
                         put(R(O_FLIGHT), cF, conf_ref(fb))
                 if d.get("route"):
                     names = " → ".join(places[s].get("short") or places[s]["name"] for s in d["drive"])
@@ -337,7 +350,7 @@ def build_itinerary(ws, data, places, bk_row):
                     put(R(O_ADDR), c0, f"Look in: {s.get('area', '')}", f(color="666666"))
                     put(R(O_PARK), c0, s.get("parking", ""), f(color="666666"))
                     if night == 0:
-                        put(R(O_ACC), cC, cost_ref(s["booking"]), fmt=cost_fmt(s["booking"]))
+                        put(R(O_ACC), cC, cost_ref(s["booking"]), cost_font(s["booking"]), fmt=cost_fmt(s["booking"]))
                         put(R(O_ACC), cF, conf_ref(s["booking"]))
                         put(R(O_ADDR), cC, f"{s['nights']} nights", f(color="666666"))
                     else:
@@ -358,7 +371,7 @@ def build_itinerary(ws, data, places, bk_row):
                     white = f(True, color="FFFFFF")
                     put(b["s"], c0, "\n".join(lines), white if is_booked else f(bold=kind == "food"), LEFT_MID,
                         fill_key=fk)
-                    put(b["s"], cC, cost_ref(bid) if bid else None, white if is_booked else f(), WRAP_MID,
+                    put(b["s"], cC, cost_ref(bid) if bid else None, (cost_font(bid, "FFFFFF", True) if is_booked else cost_font(bid)) if bid else f(), WRAP_MID,
                         fmt=cost_fmt(bid) if bid else None, fill_key=fk if is_booked else None)
                     put(b["s"], cF, conf_ref(bid) if bid else None, white if is_booked else f(), WRAP_MID,
                         fill_key=fk if is_booked else None)
@@ -372,7 +385,13 @@ def build_itinerary(ws, data, places, bk_row):
                             for cc in (c0, cC, cF):
                                 ws.cell(r, cc).fill = fill("none")
 
-                put(R(O_REST), c0, d.get("eat", ""), f(color="333333"))
+                # Meals list a few suggestions: they go in the Restaurants row, above the day's food tips.
+                ideas = []
+                for it in d.get("items", []):
+                    names = [places[x].get("short") or places[x]["name"] for x in it.get("options", [])]
+                    if names:
+                        ideas.append(f"{it['text']}: " + (", ".join(names[:-1]) + " or " + names[-1] if len(names) > 1 else names[0]))
+                put(R(O_REST), c0, "\n".join(ideas + ([d["eat"]] if d.get("eat") else [])), f(color="333333"))
                 put(R(O_NOTES), c0, d.get("notes", ""), f(italic=True, color="333333"))
             ws.merge_cells(start_row=R(O_REST), start_column=c0, end_row=R(O_REST), end_column=cF)
             ws.merge_cells(start_row=R(O_NOTES), start_column=c0, end_row=R(O_NOTES), end_column=cF)
@@ -401,7 +420,7 @@ def build_itinerary(ws, data, places, bk_row):
             ws.row_dimensions[R(off)].height = 30
         for i in range(N_SLOTS):
             ws.row_dimensions[R(O_SLOT0 + i)].height = 30
-        ws.row_dimensions[R(O_REST)].height = 75
+        ws.row_dimensions[R(O_REST)].height = 120
         ws.row_dimensions[R(O_NOTES)].height = 90
 
     last_row = WEEK_TOP + len(weeks) * (BLOCK_ROWS + GAP_ROWS)
@@ -459,11 +478,21 @@ def build_budget(ws, data):
         c.fill = fill("head")
     r = hdr + 1
     first = r
+    # A category whose bookings have no price yet (the hotels, until picked) reads "not priced yet", not €0.
+    unpriced = {x["cat"] for x in data["bookings"] if x.get("cost") is None and x.get("status") not in ("Optional", "Walk-in")}
+    # Categories whose every priced booking is a set price (tickets) stay upright; the rest are estimates (italic).
+    set_cats = {c for c in data["budgetCats"]
+                if all(not x.get("est", True) for x in data["bookings"] if x["cat"] == c and x.get("cost") is not None)
+                and any(x["cat"] == c and x.get("cost") is not None for x in data["bookings"])}
+    italic_rows = {}
     for cat in data["budgetCats"]:
         ws.cell(r, 2, cat).font = f()
-        ws.cell(r, 3, f'=SUMIFS(Bookings!$H:$H,Bookings!$C:$C,$B{r},Bookings!$I:$I,"EUR",Bookings!$F:$F,"<>Optional")').number_format = EUR_FMT
+        ws.cell(r, 3, f'=SUMIFS(Bookings!$H:$H,Bookings!$C:$C,$B{r},Bookings!$I:$I,"EUR",Bookings!$F:$F,"<>Optional")').number_format = (
+            EUR_FMT.rsplit(";", 1)[0] + ';"not priced yet"' if cat in unpriced else EUR_FMT)
         ws.cell(r, 4, f'=SUMIFS(Bookings!$H:$H,Bookings!$C:$C,$B{r},Bookings!$I:$I,"USD",Bookings!$F:$F,"<>Optional")').number_format = USD_FMT
+        set_price = cat in set_cats
         r += 1
+        italic_rows[r - 1] = not set_price
     running = [
         ("Fuel", "=C7/100*C8*C9"),
         ("Tolls", "=C10"),
@@ -475,21 +504,27 @@ def build_budget(ws, data):
         ws.cell(r, 2, label).font = f()
         ws.cell(r, 3, formula).number_format = EUR_FMT
         ws.cell(r, 4, None)
+        italic_rows[r] = True
         r += 1
     last = r - 1
     for rr in range(first, last + 1):
         ws.cell(rr, 5, f"=D{rr}+C{rr}*$C$5").number_format = USD_FMT
         ws.cell(rr, 6, f"=IF($C$6=0,0,E{rr}/$C$6)").number_format = USD_FMT
         for cc in range(3, 7):
-            ws.cell(rr, cc).font = f()
+            ws.cell(rr, cc).font = f(italic=italic_rows.get(rr, True))
     ws.cell(r, 2, "Total").font = f(True)
     for cc, fmt in ((3, EUR_FMT), (4, USD_FMT), (5, USD_FMT), (6, USD_FMT)):
         c = ws.cell(r, cc, f"=SUM({col(cc)}{first}:{col(cc)}{last})")
-        c.font = f(True)
+        c.font = f(True, italic=True)
         c.number_format = fmt
         c.border = Border(top=THIN)
-    ws.cell(r + 2, 2, "Leaves out Bookings rows marked Optional, and any category not listed above.").font = f(
-        italic=True, color="666666")
+    left_out = ("Italic amounts are estimates; upright ones are set ticket prices. "
+                "Leaves out Bookings rows marked Optional, and any category not listed above.")
+    names = {"Accommodation": "hotels", "Flights": "flights"}
+    if unpriced:
+        missing = " and ".join(sorted(names.get(c, c.lower()) for c in unpriced))
+        left_out += f" No {missing} yet: they have no price until you add them."
+    ws.cell(r + 2, 2, left_out).font = f(italic=True, color="666666")
 
     for i, w in enumerate([3, 36, 14, 14, 14, 16], 1):
         ws.column_dimensions[col(i)].width = w
@@ -515,7 +550,9 @@ def build_places(ws, data):
     # Planned stops first, then the optional extras (grey on the map), in grey here too.
     key = lambda p: (bool(p.get("optional")), order.get(p["cat"], 9), p.get("city", ""), p["name"])  # noqa: E731
     for p in sorted(data["places"], key=key):
-        day_labels = ", ".join(date.fromisoformat(x).strftime("%a %-d") for x in p.get("days", []))
+        idea_days = {x["date"] for x in p.get("ideaFor", [])}
+        day_labels = ", ".join(date.fromisoformat(x).strftime("%a %-d") + (" (one of the ideas)" if x in idea_days else "")
+                               for x in p.get("days", []))
         if p.get("optional"):
             day_labels = "Optional"
         vals = [p["name"], type_name.get(p["cat"], p["cat"]), p.get("city", ""), p.get("address", ""), p.get("info", ""),

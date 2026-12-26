@@ -30,6 +30,11 @@
     });
   const money = (n, cur) =>
     n == null || n === "" ? "" : new Intl.NumberFormat("en-US", { style: "currency", currency: cur || "EUR", maximumFractionDigits: 0 }).format(n);
+  // A booking's price: italic when it's an estimate, upright when it's a set price (tickets).
+  const price = (b) => {
+    const m = money(b.cost, b.cur);
+    return m && b.est ? `<i class="est">${m}</i>` : m;
+  };
 
   function tagFor(b) {
     if (!b) return "";
@@ -42,6 +47,14 @@
     const p = places[id];
     if (!p) return esc(text);
     return `<a class="place" href="#" data-place="${esc(id)}">${esc(text)}</a>`;
+  }
+
+  // A plan item's text. A meal with "options" lists its suggestions under it: pick one later.
+  function itemHtml(it) {
+    const main = it.place ? placeLink(it.place, it.text) : esc(it.text);
+    if (!it.options?.length) return main;
+    const opts = it.options.map((id) => placeLink(id, places[id]?.short || places[id]?.name || id)).join('<span class="or"> or </span>');
+    return `${main}<span class="opts">${opts}</span>`;
   }
 
   /* ---------- header ---------- */
@@ -97,7 +110,7 @@
     if (!b) return "";
     const conf = b.conf ? esc(b.conf) : b.status === "Walk-in" ? "" : esc((b.status || "").toUpperCase());
     const cls = b.status === "Booked" ? "cc booked" : b.status === "To book" ? "cc tobook" : "cc";
-    const parts = [money(b.cost, b.cur), conf].filter(Boolean);
+    const parts = [price(b), conf].filter(Boolean);
     return parts.length ? `<span class="${cls}">${parts.join(" · ")}</span>` : "";
   }
 
@@ -117,8 +130,7 @@
         if (!d) return `<div class="sday off"><div class="sday-head"><span class="dow">${dow}</span><span class="dom">${dt.getDate()}</span></div></div>`;
         const items = (d.items || [])
           .map((it) => {
-            const text = it.place ? placeLink(it.place, it.text) : esc(it.text);
-            return `<li class="k-${esc(it.kind)}"><time>${esc(it.t || "")}</time><span>${text}${tagFor(bookings[it.booking])}</span></li>`;
+            return `<li class="k-${esc(it.kind)}"><time>${esc(it.t || "")}</time><span>${itemHtml(it)}${tagFor(bookings[it.booking])}</span></li>`;
           })
           .join("");
         return `<div class="sday${ds === selected ? " sel" : ""}" data-date="${ds}">
@@ -153,6 +165,19 @@
       selectDay(col.dataset.date === selected ? null : col.dataset.date);
     });
     $("#overview").addEventListener("click", () => selectDay(null));
+    // Fold the days away for a bigger map; the choice is remembered on this browser.
+    const fold = (on) => {
+      $(".strip").classList.toggle("folded", on);
+      $("#fold").setAttribute("aria-expanded", String(!on));
+      $("#fold span").textContent = on ? "Show days" : "Hide days";
+      $("#fold").title = on ? "Show the days again" : "Hide the days to make the map bigger";
+      try { localStorage.setItem("travels.stripFolded", on ? "1" : ""); } catch {}
+      map?.invalidateSize();
+    };
+    $("#fold").addEventListener("click", () => fold(!$(".strip").classList.contains("folded")));
+    let folded = false;
+    try { folded = localStorage.getItem("travels.stripFolded") === "1"; } catch {}
+    if (folded) fold(true);
   }
 
   function dayMeta(d) {
@@ -256,12 +281,13 @@
     for (const d of data.days) {
       const its = (d.items || []).filter((it) => it.t);
       its.forEach((it, i) => {
-        if (!it.place) return;
         const start = toMin(it.t);
         const end = it.end ? toMin(it.end) : i + 1 < its.length ? toMin(its[i + 1].t) : start + 90;
-        const x = (info[it.place] ||= { mins: 0, first: null });
-        x.mins += Math.max(0, Math.min(end - start, 240));
-        x.first ||= { day: d, t: it.t };
+        for (const id of [it.place, ...(it.options || [])].filter(Boolean)) {
+          const x = (info[id] ||= { mins: 0, first: null });
+          x.mins += Math.max(0, Math.min(end - start, 240));
+          x.first ||= { day: d, t: it.t };
+        }
       });
     }
     return info;
@@ -435,11 +461,15 @@
 
   function popupHtml(p) {
     const days = daysOf(p);
+    // A suggestion for a meal says which meal, and that it's one of a few to pick from.
+    const ideas = (p.ideaFor || []).map((x) => `${x.text}, ${dayBy[x.date]?.label || x.date}`).join("; ");
     const when = p.optional
       ? `<div class="when opt">${icon("circle-dashed")}Optional, not on the plan</div>`
-      : days
-        ? `<div class="when">${icon("calendar")}On the plan: ${esc(days)}</div>`
-        : "";
+      : ideas
+        ? `<div class="when">${icon("utensils")}A suggestion for: ${esc(ideas)}. Pick one of the ${p.ideaFor[0].n}.</div>`
+        : days
+          ? `<div class="when">${icon("calendar")}On the plan: ${esc(days)}</div>`
+          : "";
     return `<div class="pop">${carouselHtml(p)}<div class="pop-body">
       <h3>${esc(p.name)}</h3><div class="city">${esc(p.city || "")}${p.cat ? " · " + esc(CAT_LABEL[p.cat] || p.cat) : ""}</div>
       ${p.tip ? `<div class="tip">${esc(p.tip)}</div>` : ""}
@@ -490,7 +520,7 @@
   }
 
   function dayPlaceIds(d) {
-    const ids = new Set((d.items || []).map((it) => it.place).filter(Boolean));
+    const ids = new Set((d.items || []).flatMap((it) => [it.place, ...(it.options || [])]).filter(Boolean));
     (d.drive || []).forEach((id) => ids.add(id));
     const s = stayFor(d.date);
     if (s) ids.add(s.base);
@@ -630,7 +660,7 @@
         const isBooked = bid && bookings[bid]?.status === "Booked";
         const kind = isBooked ? "booked" : b.items[0].kind;
         const lines = b.items
-          .map((it) => `<span class="ln"><time>${esc(it.t)}${it.end ? "–" + esc(it.end) : ""}</time> ${it.place ? placeLink(it.place, it.text) : esc(it.text)}</span>`)
+          .map((it) => `<span class="ln"><time>${esc(it.t)}${it.end ? "–" + esc(it.end) : ""}</time> ${itemHtml(it)}</span>`)
           .join("");
         slots += `<td class="blk k-${esc(kind)}" rowspan="${b.e - b.s + 1}">${lines}${bid ? costConf(bid) : ""}</td>`;
       });
@@ -677,7 +707,7 @@
   /* ---------- bookings ---------- */
   function statusTag(st) {
     if (!st) return "";
-    const cls = st === "Booked" ? "booked" : st === "To book" ? "book" : "neutral";
+    const cls = st === "Booked" ? "booked" : st === "To book" ? "book" : st === "To pick" ? "pick" : "neutral";
     return `<span class="tag ${cls}">${esc(st)}</span>`;
   }
 
@@ -698,18 +728,23 @@
           <td class="c-by muted">${esc(b.bookBy || "")}</td>
           <td class="c-st">${statusTag(b.status)}</td>
           <td class="c-conf">${esc(b.conf || "")}</td>
-          <td class="c-cost num">${money(b.cost, b.cur)}</td>
+          <td class="c-cost num">${typeof b.cost === "number" ? price(b) : b.status !== "Optional" && b.status !== "Walk-in" ? '<span class="muted">no price yet</span>' : ""}</td>
           <td class="c-link">${b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener" title="Open booking page">${icon("external-link")}</a>` : ""}</td></tr>`;
       }
     }
     const usd = (totals.USD || 0) + (totals.EUR || 0) * data.fx.usdPerEur;
-    const parts = Object.entries(totals).map(([c, n], i) => `<span class="line">${i ? "+ " : ""}${money(n, c)}</span>`).join("");
+    const parts = Object.entries(totals).map(([c, n], i) => `<span class="line">${i ? "+ " : ""}<i class="est">${money(n, c)}</i></span>`).join("");
+    // Rows with no price yet (the hotels, until they're picked) are named, not counted as zero.
+    const unpriced = data.bookings.filter((b) => typeof b.cost !== "number" && b.status !== "Optional" && b.status !== "Walk-in");
+    const NAMES = { Accommodation: "hotels", Flights: "flights" };
+    const noPrice = [...new Set(unpriced.map((b) => NAMES[b.cat] || b.cat.toLowerCase()))];
+    const left = ["optional items", ...(noPrice.length ? [`${noPrice.join(" and ")} (no price until you add them)`] : [])];
     const foot = `<tr class="total"><td class="c-what" colspan="5">Estimated total for ${data.travelers}
-        <span class="line muted">Optional items not included. Dollars at ${data.fx.usdPerEur} per euro.</span></td>
-      <td class="c-cost num">${parts}<span class="line muted">≈ ${money(usd, "USD")}</span></td><td class="c-link"></td></tr>`;
+        <span class="line muted">Not included: ${left.join(", ")}. Dollars at ${data.fx.usdPerEur} per euro.</span></td>
+      <td class="c-cost num">${parts}<span class="line muted">≈ <i class="est">${money(usd, "USD")}</i></span></td><td class="c-link"></td></tr>`;
     $("#bookings").innerHTML = `<h2>Bookings and costs</h2>
       <p class="lede">${esc(data.bookingsNote || "")}</p>
-      <table class="grid bk"><thead><tr><th class="c-what">What</th><th class="c-day">Day</th><th class="c-by">Book by</th><th class="c-st">Status</th><th class="c-conf">Confirmation</th><th class="c-cost num">Est. cost</th><th class="c-link"></th></tr></thead>
+      <table class="grid bk"><thead><tr><th class="c-what">What</th><th class="c-day">Day</th><th class="c-by">Book by</th><th class="c-st">Status</th><th class="c-conf">Confirmation</th><th class="c-cost num">Cost</th><th class="c-link"></th></tr></thead>
       <tbody>${body}</tbody><tfoot>${foot}</tfoot></table>`;
   }
 

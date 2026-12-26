@@ -242,6 +242,12 @@ main { flex: 1; min-height: 0; display: flex; }
 .linkbtn:hover { text-decoration: underline; }
 
 .strip-days { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+/* Folded: only the bar stays, and the map takes the room. */
+.strip.folded { height: auto; }
+.strip.folded .strip-days { display: none; }
+.strip.folded .strip-bar { border-bottom: 0; }
+#fold .when-folded, .strip.folded #fold .when-open { display: none; }
+.strip.folded #fold .when-folded { display: inline-block; }
 .sday { min-width: 0; overflow-y: auto; padding: 10px 12px 14px; border-right: 1px solid var(--rule); }
 .sday:last-child { border-right: 0; }
 .sday.off { background: repeating-linear-gradient(135deg, transparent 0 8px, var(--hover) 8px 9px); }
@@ -271,6 +277,11 @@ main { flex: 1; min-height: 0; display: flex; }
 .tag { display: inline-block; font-size: 10.5px; font-weight: 500; padding: 0 5px; border-radius: 4px; margin-left: 5px; vertical-align: 1px; }
 .tag.book { color: var(--book); background: var(--book-bg); }
 .tag.booked { color: var(--booked); background: var(--booked-bg); }
+.tag.pick { color: var(--c-food); background: color-mix(in srgb, var(--c-food) 14%, transparent); }
+/* Meal suggestions: the options sit under the meal, "or" between them. */
+.opts { display: block; font-size: .94em; color: var(--muted); }
+.opts a.place { color: var(--ink); }
+.opts .or { color: var(--faint); font-style: italic; }
 
 /* ---------- plan: week grid like the trip sheets ---------- */
 :root {
@@ -321,6 +332,7 @@ table.wk td.k-booked time { color: #dbe4ff; }
 .legend-row .k-food { background: var(--k-food); } .legend-row .k-drive { background: var(--k-drive); }
 .legend-row .k-booked { background: var(--k-booked); color: #fff; } .legend-row .k-off { background: var(--k-off); }
 .cc { display: block; margin-top: 3px; font-size: 11.5px; color: var(--muted); }
+i.est { font-style: italic; }   /* estimated prices; set prices (tickets) stay upright */
 .cc.tobook { color: #cc0000; font-weight: 600; }
 [data-theme="dark"] .cc.tobook { color: #ff6b6b; }
 .cc.booked { color: var(--booked); font-weight: 600; }

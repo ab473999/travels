@@ -104,10 +104,19 @@ def main(trip_dir: str) -> None:
         for it in day.get("items", []):
             check_ref("place", it.get("place"), day["date"])
             check_ref("booking", it.get("booking"), day["date"])
-            if it.get("place") and places[it["place"]].get("optional"):
-                sys.exit(f"{day['date']}: '{it['place']}' is on the plan, so it can't be optional")
-            if it.get("place") and day["date"] not in places[it["place"]]["days"]:
-                places[it["place"]]["days"].append(day["date"])
+            # A meal can list a few suggestions ("options") instead of one place; pick one later.
+            opts = it.get("options", [])
+            for pid in opts:
+                check_ref("place", pid, day["date"] + " options")
+            for pid in [it.get("place"), *opts]:
+                if not pid:
+                    continue
+                if places[pid].get("optional"):
+                    sys.exit(f"{day['date']}: '{pid}' is on the plan, so it can't be optional")
+                if day["date"] not in places[pid]["days"]:
+                    places[pid]["days"].append(day["date"])
+                if pid in opts:
+                    places[pid].setdefault("ideaFor", []).append({"date": day["date"], "text": it["text"], "n": len(opts)})
         r = routes.get(day["date"])
         if day.get("drive"):
             for s in day["drive"]:
@@ -132,6 +141,10 @@ def main(trip_dir: str) -> None:
     total_km = sum(d["route"]["km"] for d in trip["days"] if "route" in d)
     trip["totals"] = {"km": total_km}
     trip["places"] = list(places.values())
+    # Ticket prices are set in advance; everything else (flights, car, meals) is an estimate and shows
+    # in italics. A booking can say otherwise with "estimate": true/false.
+    for bk in trip.get("bookings", []):
+        bk["est"] = bool(bk.get("estimate", bk.get("cat") != "Tickets"))
     (trip_dir / "data.json").write_text(json.dumps(trip, ensure_ascii=False, separators=(",", ":")))
     write_kml(trip, trip_dir / f"{trip['id']}.kml")
     n_opt = sum(1 for p in places.values() if p.get("optional"))

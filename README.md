@@ -47,7 +47,7 @@ the Bookings tab.
 Edit `trips/<trip>/trip.json`, then `./build trips/<trip>`. That creates a Python environment in
 `.venv` on first run and regenerates the map data, KML and xlsx.
 
-Hotels are not chosen: each stay names a city and the areas to look in, with an estimated price.
+Hotels are not chosen: each stay names a city and the areas to look in, and has no price until you pick the hotel.
 
 To link your own copy of the spreadsheet or a shared folder from the page header, add
 `trips/<trip>/local.json` (not committed):

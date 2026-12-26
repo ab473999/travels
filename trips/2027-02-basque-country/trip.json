@@ -3,8 +3,8 @@
   "title": "Basque Country road trip",
   "dates": "Thu 18 – Sun 28 Feb 2027",
   "travelers": 2,
-  "planNote": "Days run Sunday to Saturday like the trip sheets. Colors match the Google Sheet. Click a day's name to see it on the map.",
-  "bookingsNote": "Estimates for 2 people. Statuses and confirmation numbers live in the Google Sheet's Bookings tab; this page shows the plan as built.",
+  "planNote": "Days run Sunday to Saturday like the trip sheets. Colors match the Google Sheet. Prices in italics are estimates; upright prices are set ticket prices. Click a day's name to see it on the map.",
+  "bookingsNote": "For 2 people. Prices in italics are estimates; upright ones are set ticket prices. Flights and hotels have no price until you add them. Statuses and confirmation numbers live in the Google Sheet's Bookings tab; this page shows the plan as built.",
   "fx": {
     "usdPerEur": 1.08
   },
@@ -1576,27 +1576,11 @@
       "label": "Flights NYC to Bilbao and back, 2 people, one ticket (e.g. Iberia JFK–MAD–BIO)",
       "cat": "Flights",
       "day": "2027-02-18",
-      "cost": 1700,
       "cur": "USD",
       "status": "To book",
       "bookBy": "Now",
       "url": "https://www.iberia.com/es/cheap-flights/New-York-Bilbao/",
       "note": "Evening JFK departure lands at BIO about 09:30–12:30 on Fri. Leave 2 h or more at Madrid for Schengen entry and the new EES fingerprint check. United's Newark–Bilbao nonstop only flies in summer.",
-      "source": "Kayak JFK–BIO typical round trip $710–1,002 per person (Dec 2026); estimate $850 each",
-      "conf": ""
-    },
-    {
-      "id": "bk_idp",
-      "label": "International Driving Permit, one per driver (AAA)",
-      "cat": "Other",
-      "day": "2027-02-18",
-      "cost": 60,
-      "cur": "USD",
-      "status": "To book",
-      "bookBy": "Early Feb",
-      "url": "https://www.aaa.com/vacation/idpf.html",
-      "note": "Spain's DGT advises an IDP with a US licence; France needs an IDP or official translation. $20 each plus photos, same day at a AAA office.",
-      "source": "AAA, $20 permit fee",
       "conf": ""
     },
     {
@@ -1618,13 +1602,11 @@
       "label": "Somewhere to stay in Santander, 2 nights",
       "cat": "Accommodation",
       "day": "2027-02-19",
-      "cost": 260,
       "cur": "EUR",
       "status": "To book",
       "bookBy": "January",
       "url": "https://www.booking.com/searchresults.html?ss=Santander&checkin=2027-02-19&checkout=2027-02-21&group_adults=2&no_rooms=1",
       "note": "Hotel to pick. Look in: Centre or El Sardinero. Central garages about €16/night.",
-      "source": "Estimate €100–160/night for a central 3–4 star in February",
       "conf": ""
     },
     {
@@ -1632,13 +1614,11 @@
       "label": "Somewhere to stay in Bilbao, 3 nights",
       "cat": "Accommodation",
       "day": "2027-02-21",
-      "cost": 450,
       "cur": "EUR",
       "status": "To book",
       "bookBy": "January",
       "url": "https://www.booking.com/searchresults.html?ss=Bilbao&checkin=2027-02-21&checkout=2027-02-24&group_adults=2&no_rooms=1",
       "note": "Hotel to pick. Look in: Abando / Ensanche. Garages about €25/night.",
-      "source": "Estimate €120–180/night for a central 4 star in February",
       "conf": ""
     },
     {
@@ -1646,13 +1626,11 @@
       "label": "Somewhere to stay in San Sebastián, 4 nights",
       "cat": "Accommodation",
       "day": "2027-02-24",
-      "cost": 680,
       "cur": "EUR",
       "status": "To book",
       "bookBy": "January",
       "url": "https://www.booking.com/searchresults.html?ss=San+Sebastián&checkin=2027-02-24&checkout=2027-02-28&group_adults=2&no_rooms=1",
       "note": "Hotel to pick. Look in: Centro, Parte Vieja or Gros. Garages about €25–30/night.",
-      "source": "Estimate €140–220/night for a central 4 star in February",
       "conf": ""
     },
     {
@@ -1853,13 +1831,13 @@
       "label": "Lunch, Marisquería Alfredo, Castro Urdiales",
       "cat": "Restaurants",
       "day": "2027-02-19",
-      "cost": 100,
+      "cost": 60,
       "cur": "EUR",
       "status": "To book",
       "bookBy": "Week before",
       "url": "https://marisqueriaalfredo.com",
       "note": "Open all day. Book by phone, +34 942 86 36 43.",
-      "source": "Estimate €50 pp; prices not published",
+      "source": "Estimate about €30 pp for a simple lunch",
       "conf": ""
     },
     {
@@ -1880,13 +1858,13 @@
       "label": "Lunch, El Remedio, Ruiloba",
       "cat": "Restaurants",
       "day": "2027-02-20",
-      "cost": 100,
+      "cost": 60,
       "cur": "EUR",
       "status": "To book",
       "bookBy": "Week before",
       "url": "https://restauranteelremedio.com",
       "note": "Saturday lunch 13–15:30. Book online.",
-      "source": "Estimate from the menu: starters €15–28, mains €19–28",
+      "source": "Estimate about €30 pp for a simple lunch",
       "conf": ""
     },
     {
@@ -1962,13 +1940,13 @@
       "label": "Lunch, 1000 Kolorau, Gernika",
       "cat": "Restaurants",
       "day": "2027-02-24",
-      "cost": 80,
+      "cost": 60,
       "cur": "EUR",
       "status": "To book",
       "bookBy": "Week before",
       "url": "https://1000kolorau.com",
       "note": "Book online at least a day ahead; the menú del día can't be booked.",
-      "source": "Estimate €40 pp",
+      "source": "Estimate about €30 pp for a simple lunch",
       "conf": ""
     },
     {
@@ -2066,7 +2044,7 @@
           "kind": "travel"
         }
       ],
-      "notes": "Bring the IDP for each driver, passports, EU plugs (type C/F), rain jackets and shoes with grip."
+      "notes": "Bring passports, EU plugs (type C/F), rain jackets and shoes with grip."
     },
     {
       "date": "2027-02-19",
@@ -2703,7 +2681,6 @@
     {
       "h": "Before you go",
       "lines": [
-        "International Driving Permit: Spain's DGT advises one with a US licence, and France requires one or an official translation. AAA issues them for $20 plus photos; each driver needs their own.",
         "Entry: you enter Schengen in Madrid. The EU Entry/Exit System takes fingerprints and a photo on first entry, so allow at least 2 hours to connect. ETIAS is not required yet (planned for Q2 2027).",
         "Flights: United's Newark–Bilbao nonstop only flies in summer. Iberia sells JFK–Madrid–Bilbao on one ticket. NYC's mid-winter school break may push fares up around 18 Feb.",
         "French school holidays (zone A) run 13 Feb – 1 Mar 2027, so Biarritz and Saint-Jean-de-Luz will be busier than usual."
