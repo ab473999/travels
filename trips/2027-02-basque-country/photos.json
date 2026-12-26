@@ -4711,5 +4711,55 @@
    "from": "https://www.bizkaia.eus/documents/12148129/12158617/A-5++PUNTOS+DE+INTERESEA-5++bird+center+1.png.jpg/551ff246-3441-aaa3-37ef-98c9b4eb195c?t=1762868466738"
   }
  ],
- "o_seminario_comillas": []
+ "o_seminario_comillas": [],
+ "o_museo_maritimo_cantabrico": [
+  {
+   "id": "f37a14d0b2",
+   "src": "photos/o_museo_maritimo_cantabrico/f37a14d0b2.jpg",
+   "credit": "Tony Rotondas / Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Museo_Maritimo_del_Cantabrico.jpg",
+   "from": "File:Museo Maritimo del Cantabrico.jpg"
+  },
+  {
+   "id": "da46441039",
+   "src": "photos/o_museo_maritimo_cantabrico/da46441039.jpg",
+   "credit": "Tony Rotondas / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Museo_Maritimo_Cantabrico-cannon.jpg",
+   "from": "File:Museo Maritimo Cantabrico-cannon.jpg"
+  },
+  {
+   "id": "edf6d05a95",
+   "src": "photos/o_museo_maritimo_cantabrico/edf6d05a95.jpg",
+   "credit": "Tony Rotondas / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Museo_Maritimo_Cantabria_ballena.jpg",
+   "from": "File:Museo Maritimo Cantabria ballena.jpg"
+  },
+  {
+   "id": "1cbddda9cd",
+   "src": "photos/o_museo_maritimo_cantabrico/1cbddda9cd.jpg",
+   "credit": "museosdecantabria.es",
+   "license": "",
+   "link": "https://www.museosdecantabria.es",
+   "from": "https://www.museosdecantabria.es/documents/11313974/11313976/9972753/710cb0ea-d338-c192-b015-ae9f5d9ac931?t=1605346641661"
+  },
+  {
+   "id": "32cca8ee00",
+   "src": "photos/o_museo_maritimo_cantabrico/32cca8ee00.jpg",
+   "credit": "museosdecantabria.es",
+   "license": "",
+   "link": "https://www.museosdecantabria.es",
+   "from": "https://www.museosdecantabria.es/documents/11313974/11313976/9972755/fd653cec-1dbb-9580-0d87-66f2650e3fce?t=1605346641662"
+  },
+  {
+   "id": "c2e05388ae",
+   "src": "photos/o_museo_maritimo_cantabrico/c2e05388ae.jpg",
+   "credit": "museosdecantabria.es",
+   "license": "",
+   "link": "https://www.museosdecantabria.es",
+   "from": "https://www.museosdecantabria.es/documents/11313974/11313976/9972756/4e501021-035d-430c-aeb6-67d23d2f7cfb?t=1605346641748"
+  }
+ ]
 }

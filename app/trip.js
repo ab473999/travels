@@ -50,10 +50,16 @@
     $("#title").textContent = data.title;
     const nights = data.stays.reduce((n, s) => n + s.nights, 0);
     $("#sub").textContent = `${data.dates} · ${data.travelers} travelers · ${nights} nights · about ${data.totals.km.toLocaleString()} km of driving`;
+    // The Sheet button opens your own copy if local.json links one, otherwise downloads the xlsx.
+    const sheet = $("#sheet");
     if (data.sheetUrl) {
-      const a = $("#sheet");
-      a.href = data.sheetUrl;
-      a.hidden = false;
+      sheet.href = data.sheetUrl;
+      sheet.title = "Open the itinerary sheet";
+    } else {
+      sheet.href = `${data.id}.xlsx`;
+      sheet.setAttribute("download", `${data.id}.xlsx`);
+      sheet.removeAttribute("target");
+      sheet.title = "Download the itinerary spreadsheet (.xlsx)";
     }
     $("#kml").href = `${data.id}.kml`;
     $("#kml").setAttribute("download", `${data.id}.kml`);
