@@ -16,11 +16,14 @@ Usage: .venv/bin/python scripts/sheet.py trips/2027-02-basque-country
 """
 
 import json
+import re
 import sys
 from datetime import date, timedelta
 from pathlib import Path
 
 from openpyxl import Workbook
+from openpyxl.cell.rich_text import CellRichText, TextBlock
+from openpyxl.cell.text import InlineFont
 from openpyxl.formatting.rule import CellIsRule, FormulaRule
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter as col
@@ -57,6 +60,44 @@ def f(bold=False, color="000000", size=10, italic=False, underline=None):
 def fill(key_or_hex):
     hexv = FILL.get(key_or_hex, key_or_hex)
     return PatternFill("solid", start_color=hexv, end_color=hexv)
+
+
+# A price in free text that's only a guess ("about €25/night", "under €2") shows in italics,
+# like the estimated costs; set prices ("€14", "Menu €44") stay upright. Same rule as app/trip.js.
+EST_RE = re.compile(r"\b(?:about|around|roughly|under)\s+[€$]\s?\d[\d.,]*(?:\s?[–-]\s?[€$]?\d[\d.,]*)?"
+                    r"(?:\s?(?:pp|per person|/night|a night|/kg|each way|one way|a day|/day))?", re.I)
+
+
+def est_text(text, font):
+    """The text as a cell value: rich text with the guessed prices in italics, or plain text if there are none."""
+    if not text or not EST_RE.search(text):
+        return text
+    inl = lambda it: InlineFont(rFont=font.name, sz=font.sz, b=font.b, i=it, color=font.color.rgb if font.color else None)  # noqa: E731
+    out, at = [], 0
+    for m in EST_RE.finditer(text):
+        if m.start() > at:
+            out.append(TextBlock(inl(font.i), text[at:m.start()]))
+        out.append(TextBlock(inl(True), m.group(0)))
+        at = m.end()
+    if at < len(text):
+        out.append(TextBlock(inl(font.i), text[at:]))
+    return CellRichText(*out)
+
+
+def missing_formula(cats, last, sheet=""):
+    """A formula for 'hotels and flights': the categories that still have a row with no cost.
+    It follows the sheet, so a category drops out once every row in it has a price."""
+    names = {"Accommodation": "hotels", "Flights": "flights"}
+    pre = f"{sheet}!" if sheet else ""
+    conds = [f'COUNTIFS({pre}$C$5:$C${last},"{c}",{pre}$H$5:$H${last},"",{pre}$F$5:$F${last},"<>Optional",'
+             f'{pre}$F$5:$F${last},"<>Walk-in")>0' for c in cats]
+    parts = []
+    for i, (c, cond) in enumerate(zip(cats, conds)):
+        if i:
+            before = conds[0] if i == 1 else f"OR({','.join(conds[:i])})"
+            parts.append(f'IF(AND({cond},{before})," and ","")')
+        parts.append(f'IF({cond},"{names.get(c, c.lower())}","")')
+    return "&".join(parts)
 
 
 WRAP_TOP = Alignment(wrap_text=True, vertical="top")
@@ -157,8 +198,12 @@ def build_bookings(ws, data):
             c.border = Border(bottom=HAIR)
         ws.cell(r, 4).number_format = "ddd m/d"
         for ci in (6, 7, 8, 11):
-            ws.cell(r, ci).font = f(color="0000FF", italic=ci == 8 and b.get("est", True))
-        ws.cell(r, 10).font = f(italic=b.get("est", True))
+            ws.cell(r, ci).font = f(color="0000FF")
+        ws.cell(r, 13).value = est_text(b.get("note", ""), f())
+        # An estimate is italic until the row is marked Booked; then the price is real and goes upright.
+        # (Google Sheets keeps a conditional rule that turns italics on, not one that turns them off.)
+        if b.get("est", True):
+            ws.conditional_formatting.add(f"H{r} J{r}", FormulaRule(formula=[f'$F{r}<>"Booked"'], font=Font(italic=True)))
         ws.cell(r, 8).number_format = EUR_FMT if b.get("cur", "EUR") == "EUR" else USD_FMT
         ws.cell(r, 10).number_format = USD_FMT
         if b.get("url"):
@@ -171,12 +216,13 @@ def build_bookings(ws, data):
         r += 1
     last = r - 1
     # Totals
-    ws.cell(r + 1, 2, "Total (bookings only)").font = f(True)
+    ws.cell(r + 1, 2, "Total (bookings only, without the Optional rows)").font = f(True)
     no_price = sorted({x["cat"] for x in data["bookings"] if x.get("cost") is None and x.get("status") not in ("Optional", "Walk-in")})
     if no_price:
-        what = " and ".join({"Accommodation": "hotels", "Flights": "flights"}.get(c, c.lower()) for c in no_price)
-        ws.cell(r + 2, 2, f"No price yet for {what} (add them when you book), so they're not in the total.").font = f(italic=True, color="666666")
-    ws.cell(r + 1, 10, f"=SUM(J{hdr + 1}:J{last})").font = f(True, italic=True)
+        what = missing_formula(no_price, last)
+        ws.cell(r + 2, 2, f'=IF({what}="","","No price yet for "&{what}&" (add them when you book), so they\'re not in the total.")').font = f(
+            italic=True, color="666666")
+    ws.cell(r + 1, 10, f'=SUMIFS(J{hdr + 1}:J{last},F{hdr + 1}:F{last},"<>Optional")').font = f(True, italic=True)
     ws.cell(r + 1, 10).number_format = USD_FMT
 
     dv = DataValidation(type="list", formula1='"' + ",".join(STATUSES) + '"', allow_blank=True)
@@ -391,7 +437,7 @@ def build_itinerary(ws, data, places, bk_row):
                     names = [places[x].get("short") or places[x]["name"] for x in it.get("options", [])]
                     if names:
                         ideas.append(f"{it['text']}: " + (", ".join(names[:-1]) + " or " + names[-1] if len(names) > 1 else names[0]))
-                put(R(O_REST), c0, "\n".join(ideas + ([d["eat"]] if d.get("eat") else [])), f(color="333333"))
+                put(R(O_REST), c0, est_text("\n".join(ideas + ([d["eat"]] if d.get("eat") else [])), f(color="333333")), f(color="333333"))
                 put(R(O_NOTES), c0, d.get("notes", ""), f(italic=True, color="333333"))
             ws.merge_cells(start_row=R(O_REST), start_column=c0, end_row=R(O_REST), end_column=cF)
             ws.merge_cells(start_row=R(O_NOTES), start_column=c0, end_row=R(O_NOTES), end_column=cF)
@@ -451,19 +497,19 @@ def build_budget(ws, data):
         ("Travelers", data["travelers"], "0", "Source: user-provided"),
         ("Driving distance (km)", data["totals"]["km"], "#,##0", "Source: OSRM route for each day's stops, built by scripts/routes.py"),
         ("Fuel use (L/100 km)", b["fuelL100"], "0.0", b["fuelNote"]),
-        ("Fuel price (€/L)", b["fuelPrice"], EUR_FMT.replace("#,##0", "#,##0.00"), b["fuelPriceSource"]),
-        ("Tolls, whole trip (€)", b["tolls"], EUR_FMT, b["tollsNote"]),
-        ("Parking, whole trip (€)", b["parking"], EUR_FMT, b["parkingNote"]),
-        ("Meals not reserved, per day for 2 (€)", b["mealsPerDay"], EUR_FMT, b["mealsNote"]),
+        ("Fuel price (€/L)", b["fuelPrice"], EUR_FMT.replace("#,##0", "#,##0.00"), b["fuelPriceSource"], True),
+        ("Tolls, whole trip (€)", b["tolls"], EUR_FMT, b["tollsNote"], True),
+        ("Parking, whole trip (€)", b["parking"], EUR_FMT, b["parkingNote"], True),
+        ("Meals not reserved, per day for 2 (€)", b["mealsPerDay"], EUR_FMT, b["mealsNote"], True),
         ("Days with meals on the ground", b["mealDays"], "0", "Fri 19 to Sun 28"),
-        ("Taxis, transit, extras (€)", b["extras"], EUR_FMT, b["extrasNote"]),
+        ("Taxis, transit, extras (€)", b["extras"], EUR_FMT, b["extrasNote"], True),
     ]
-    # Row 5 holds USD per EUR (Bookings refers to Budget!$C$5)
+    # Row 5 holds USD per EUR (Bookings refers to Budget!$C$5). Guessed amounts are italic.
     r = 5
-    for label, val, fmt, note in inputs:
+    for label, val, fmt, note, *est in inputs:
         ws.cell(r, 2, label).font = f()
         c = ws.cell(r, 3, val)
-        c.font = f(color="0000FF")
+        c.font = f(color="0000FF", italic=bool(est))
         c.number_format = fmt
         ws.cell(r, 4, note).font = f(italic=True, color="666666")
         r += 1
@@ -487,9 +533,12 @@ def build_budget(ws, data):
     italic_rows = {}
     for cat in data["budgetCats"]:
         ws.cell(r, 2, cat).font = f()
+        # "not priced yet" goes in the column of the currency the category is booked in (flights are in dollars).
+        in_usd = cat in unpriced and all(x.get("cur", "EUR") == "USD" for x in data["bookings"] if x["cat"] == cat)
         ws.cell(r, 3, f'=SUMIFS(Bookings!$H:$H,Bookings!$C:$C,$B{r},Bookings!$I:$I,"EUR",Bookings!$F:$F,"<>Optional")').number_format = (
-            EUR_FMT.rsplit(";", 1)[0] + ';"not priced yet"' if cat in unpriced else EUR_FMT)
-        ws.cell(r, 4, f'=SUMIFS(Bookings!$H:$H,Bookings!$C:$C,$B{r},Bookings!$I:$I,"USD",Bookings!$F:$F,"<>Optional")').number_format = USD_FMT
+            EUR_FMT.rsplit(";", 1)[0] + ';"not priced yet"' if cat in unpriced and not in_usd else EUR_FMT)
+        ws.cell(r, 4, f'=SUMIFS(Bookings!$H:$H,Bookings!$C:$C,$B{r},Bookings!$I:$I,"USD",Bookings!$F:$F,"<>Optional")').number_format = (
+            USD_FMT.rsplit(";", 1)[0] + ';"not priced yet"' if in_usd else USD_FMT)
         set_price = cat in set_cats
         r += 1
         italic_rows[r - 1] = not set_price
@@ -520,11 +569,12 @@ def build_budget(ws, data):
         c.border = Border(top=THIN)
     left_out = ("Italic amounts are estimates; upright ones are set ticket prices. "
                 "Leaves out Bookings rows marked Optional, and any category not listed above.")
-    names = {"Accommodation": "hotels", "Flights": "flights"}
-    if unpriced:
-        missing = " and ".join(sorted(names.get(c, c.lower()) for c in unpriced))
-        left_out += f" No {missing} yet: they have no price until you add them."
     ws.cell(r + 2, 2, left_out).font = f(italic=True, color="666666")
+    if unpriced:
+        n_bk = len(data["bookings"]) + 4
+        what = missing_formula(sorted(unpriced), n_bk, "Bookings")
+        ws.cell(r + 3, 2, f'=IF({what}="","","No price yet for "&{what}&", so they\'re not in these totals until you add them on the Bookings tab.")').font = f(
+            italic=True, color="666666")
 
     for i, w in enumerate([3, 36, 14, 14, 14, 16], 1):
         ws.column_dimensions[col(i)].width = w
@@ -558,8 +608,9 @@ def build_places(ws, data):
         vals = [p["name"], type_name.get(p["cat"], p["cat"]), p.get("city", ""), p.get("address", ""), p.get("info", ""),
                 day_labels, None, None, p["lat"], p["lon"]]
         for i, v in enumerate(vals, 1):
-            c = ws.cell(r, i, v)
-            c.font = f(color="7F7F7F") if p.get("optional") else f()
+            fnt = f(color="7F7F7F") if p.get("optional") else f()
+            c = ws.cell(r, i, est_text(v, fnt) if i == 5 else v)
+            c.font = fnt
             c.alignment = WRAP_TOP
         if p.get("url"):
             c = ws.cell(r, 7, "Website")
@@ -584,7 +635,7 @@ def build_notes(ws, data):
         ws.cell(r, 1, sec["h"]).font = f(True, size=11)
         r += 1
         for line in sec["lines"]:
-            c = ws.cell(r, 1, line)
+            c = ws.cell(r, 1, est_text(line, f()))
             c.font = f()
             c.alignment = Alignment(wrap_text=True, vertical="top")
             r += 1

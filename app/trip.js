@@ -20,6 +20,8 @@
   const places = {}, bookings = {}, markers = {}, routes = {};
   const hidden = new Set();
   let showOptional = true;
+  // Photos off: no photo cards on the map and no pictures in hover cards or popups, just the route and the pins.
+  let showPhotos = true;
 
   /* ---------- helpers ---------- */
   const stayFor = (date) =>
@@ -35,6 +37,11 @@
     const m = money(b.cost, b.cur);
     return m && b.est ? `<i class="est">${m}</i>` : m;
   };
+
+  // Same rule as scripts/sheet.py: a guessed price in free text ("about €25/night", "under €2") is italic,
+  // like the estimated costs; set prices ("€14", "Menu €44") stay upright.
+  const EST_RE = /\b(?:about|around|roughly|under)\s+[€$]\s?\d[\d.,]*(?:\s?[–-]\s?[€$]?\d[\d.,]*)?(?:\s?(?:pp|per person|\/night|a night|\/kg|each way|one way|a day|\/day))?/gi;
+  const estText = (s) => esc(s).replace(EST_RE, (m) => `<i class="est">${m}</i>`);
 
   function tagFor(b) {
     if (!b) return "";
@@ -362,7 +369,7 @@
     const dayIds = selected ? dayPlaceIds(dayBy[selected]) : null;
     const pt = (p) => map.latLngToContainerPoint([p.lat, p.lon]);
     const want = data.places
-      .filter((p) => cards[p.id] && visible(p) && z >= CARD_MINZOOM[p.tier] && (!dayIds || dayIds.has(p.id)))
+      .filter((p) => showPhotos && cards[p.id] && visible(p) && z >= CARD_MINZOOM[p.tier] && (!dayIds || dayIds.has(p.id)))
       .sort((a, b) => a.tier - b.tier || (placeInfo[b.id]?.mins || 0) - (placeInfo[a.id]?.mins || 0));
     // Cards may not cover each other, nor the pins of the places that are in play.
     // A card may cover the pins of less important places, not of equal or more important ones.
@@ -472,8 +479,8 @@
           : "";
     return `<div class="pop">${carouselHtml(p)}<div class="pop-body">
       <h3>${esc(p.name)}</h3><div class="city">${esc(p.city || "")}${p.cat ? " · " + esc(CAT_LABEL[p.cat] || p.cat) : ""}</div>
-      ${p.tip ? `<div class="tip">${esc(p.tip)}</div>` : ""}
-      ${p.info ? `<div class="info">${esc(p.info)}</div>` : ""}
+      ${p.tip ? `<div class="tip">${estText(p.tip)}</div>` : ""}
+      ${p.info ? `<div class="info">${estText(p.info)}</div>` : ""}
       ${when}
       <div class="links">${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${icon("external-link")}Website</a>` : ""}
       <a href="${esc(p.maps)}" target="_blank" rel="noopener">${icon("map-pin")}Google Maps</a></div></div></div>`;
@@ -484,7 +491,7 @@
     const line = p.optional ? p.tip || "" : "";
     return `<div class="tipcard c-${p.optional ? "opt" : p.cat}">${ph ? `<img src="${esc(ph.src)}" alt="">` : ""}
       <div class="tc-body"><b>${esc(p.name)}</b><span class="tc-meta">${esc(p.optional ? `${p.city} · Optional, not on the plan` : cardMeta(p))}</span>
-      ${line ? `<span class="tc-line">${esc(line)}</span>` : ""}</div></div>`;
+      ${line ? `<span class="tc-line">${estText(line)}</span>` : ""}</div></div>`;
   }
 
   function renderLegend() {
@@ -679,7 +686,7 @@
           ${row("ACCOMMODATION", "sec", acc)}
           <tr class="sec act"><th>ACTIVITY</th>${days.map((d) => `<td class="${d ? "" : "off"}"></td>`).join("")}</tr>
           ${slots}
-          ${row("RESTAURANTS", "sec", (d) => esc(d.eat || ""))}
+          ${row("RESTAURANTS", "sec", (d) => estText(d.eat || ""))}
           ${row("NOTES", "", (d) => (d.notes ? `<i>${esc(d.notes)}</i>` : ""))}
         </tbody>
       </table></div>
@@ -723,7 +730,7 @@
         if (typeof b.cost === "number" && b.status !== "Optional") totals[b.cur] = (totals[b.cur] || 0) + b.cost;
         const day = data.days.find((d) => d.date === b.day);
         body += `<tr>
-          <td class="c-what"><span class="what">${esc(b.label)}</span>${b.note ? `<span class="line muted">${esc(b.note)}</span>` : ""}</td>
+          <td class="c-what"><span class="what">${esc(b.label)}</span>${b.note ? `<span class="line muted">${estText(b.note)}</span>` : ""}</td>
           <td class="c-day muted">${day ? esc(day.label) : ""}</td>
           <td class="c-by muted">${esc(b.bookBy || "")}</td>
           <td class="c-st">${statusTag(b.status)}</td>
@@ -749,7 +756,20 @@
   }
 
   /* ---------- views + theme ---------- */
+  function setPhotos(on) {
+    showPhotos = on;
+    document.documentElement.classList.toggle("no-photos", !on);
+    const b = $("#photos");
+    b.setAttribute("aria-pressed", String(on));
+    b.title = on ? "Hide the photos: just the route, the pins and the days" : "Show the photos again";
+    b.innerHTML = `${icon(on ? "image" : "image-off")}<span>Photos</span>`;
+    try { localStorage.setItem("travels.photos", on ? "" : "off"); } catch {}
+    if (map) layoutCards();
+    lucide.createIcons();
+  }
+
   function showView(v) {
+    $("#photos").hidden = v !== "map"; // the photos switch only does something on the map
     document.querySelectorAll(".tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.view === v));
     document.querySelectorAll(".view").forEach((el) => el.classList.toggle("on", el.id === `v-${v}`));
     if (v === "map") setTimeout(() => map.invalidateSize(), 0);
@@ -803,6 +823,10 @@
     const saved = localStorage.getItem("travels-theme");
     setTheme(saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
     $("#theme").addEventListener("click", () => setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+    let photosOff = false;
+    try { photosOff = localStorage.getItem("travels.photos") === "off"; } catch {}
+    setPhotos(!photosOff);
+    $("#photos").addEventListener("click", () => setPhotos(!showPhotos));
     document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => showView(b.dataset.view)));
     const m = location.hash.match(/day=(\d{4}-\d{2}-\d{2})/);
     const v = location.hash.match(/view=(map|plan|bookings)/);

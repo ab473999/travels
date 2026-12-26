@@ -106,6 +106,10 @@ svg.lucide { width: 16px; height: 16px; stroke-width: 1.75; flex: none; }
 .iconbtn { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border: 1px solid var(--rule); border-radius: 8px; text-decoration: none; color: var(--ink); }
 .iconbtn:hover { background: var(--hover); }
 .iconbtn.round { padding: 6px; }
+.iconbtn[hidden] { display: none; }
+/* Photos switch (map view): off hides every picture on the map, in hover cards and in popups. */
+#photos[aria-pressed="false"] { opacity: .72; }
+.no-photos .tipcard img, .no-photos .pop .car { display: none; }
 
 /* ---------- layout ---------- */
 main { flex: 1; min-height: 0; display: flex; }
@@ -333,6 +337,8 @@ table.wk td.k-booked time { color: #dbe4ff; }
 .legend-row .k-booked { background: var(--k-booked); color: #fff; } .legend-row .k-off { background: var(--k-off); }
 .cc { display: block; margin-top: 3px; font-size: 11.5px; color: var(--muted); }
 i.est { font-style: italic; }   /* estimated prices; set prices (tickets) stay upright */
+/* Muted text inside the Bookings table ("no price yet", the notes under each row). */
+table.bk td .muted, table.bk td.muted { color: var(--muted); font-weight: 400; }
 .cc.tobook { color: #cc0000; font-weight: 600; }
 [data-theme="dark"] .cc.tobook { color: #ff6b6b; }
 .cc.booked { color: var(--booked); font-weight: 600; }
