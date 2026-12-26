@@ -30,7 +30,7 @@ Ctrl+C. On macOS, `./serve basque` does steps 3 and 4 in one go.
 trips/<trip>/trip.json     the plan: places, stays, days (timed items), bookings, budget inputs, notes
 trips/<trip>/index.html    map page (Map / Plan / Bookings); loads data.json
 trips/<trip>/img/          photos shown on the map (from Wikimedia Commons, credited in each photo)
-app/trip.js, app/trip.css  shared page code (Leaflet, Stadia tiles, Lucide icons, Fira Sans, light/dark)
+app/trip.js, app/trip.css  shared page code (Leaflet, Stadia tiles, Lucide icons, Big Shoulders + Barlow, light/dark)
 scripts/geocode.py         place names to coordinates (OpenStreetMap Nominatim, cached in geocache.json)
 scripts/routes.py          driving routes per day (OSRM) to routes.json
 scripts/photos.py          candidate photos per place (Wikimedia Commons, restaurants' own sites)

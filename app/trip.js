@@ -164,10 +164,19 @@
     return out.join("");
   }
 
+  // The map style comes from the CSS variable --tiles (a Stadia style name), so a style sheet
+  // in app/styles/ can change it for light and dark. Falls back to OpenStreetMap after tile errors.
+  function tileUrl() {
+    if (TILES.light === OSM_TILES) return OSM_TILES;
+    const name = getComputedStyle(document.documentElement).getPropertyValue("--tiles").trim() || "alidade_smooth";
+    const ext = name === "stamen_watercolor" ? ".jpg" : "{r}.png";
+    return `https://tiles.stadiamaps.com/tiles/${name}/{z}/{x}/{y}${ext}`;
+  }
+
   /* ---------- map ---------- */
   function initMap() {
     map = L.map("map", { zoomControl: true, attributionControl: true });
-    tiles = L.tileLayer(TILES[document.documentElement.dataset.theme] || TILES.light, {
+    tiles = L.tileLayer(tileUrl(), {
       maxZoom: 19,
       attribution:
         '&copy; <a href="https://stadiamaps.com/">Stadia Maps</a> &copy; <a href="https://openmaptiles.org/">OpenMapTiles</a> &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
@@ -714,7 +723,7 @@
   function setTheme(t) {
     document.documentElement.dataset.theme = t;
     localStorage.setItem("travels-theme", t);
-    tiles?.setUrl(TILES[t]);
+    tiles?.setUrl(tileUrl());
     $("#theme").innerHTML = icon(t === "dark" ? "sun" : "moon");
     $("#theme").title = t === "dark" ? "Light mode" : "Dark mode";
     for (const [ds, layer] of Object.entries(routes)) layer.setStyle(routeStyle(ds === selected, selected && ds !== selected));
