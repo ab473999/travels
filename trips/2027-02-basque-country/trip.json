@@ -50,7 +50,7 @@
       "short": "BIO airport",
       "info": "Car rental desks on level 0: Avis, Europcar, Hertz, Enterprise, Sixt.",
       "photos": {
-        "search": "Bilbao Airport"
+        "wikidata": "Q598197"
       }
     },
     {
@@ -141,7 +141,14 @@
       "info": "Replica (Neocueva) of the painted cave. Nov–Apr Tue–Sat 9:30–18, Sun 9:30–15, closed Mon. €3, free Sat after 14:00 and Sun. No booking needed in Feb.",
       "url": "https://www.cultura.gob.es/mnaltamira/visita/horario.html",
       "photos": {
-        "search": "Museo de Altamira"
+        "search": "Museo de Altamira",
+        "commons": [
+          "File:Bisonte en el Techo de Policromos, Neocueva de Altamira.jpg",
+          "File:Réplica de la pintura de un bisonte en la Neocueva de Altamira.jpg",
+          "File:Neocueva de Altamira.jpg",
+          "File:Cueva de Altamira 3 paintings.jpg"
+        ],
+        "max": 14
       }
     },
     {
@@ -305,7 +312,16 @@
       "info": "Feb 2027 timetable not published; last February it ran daily 11–18 (weekends to 19). €5.50 return. Rides closed in winter.",
       "url": "https://www.monteigueldo.es/organiza-tu-visita",
       "photos": {
-        "search": "Funicular de Igueldo"
+        "search": "Funicular de Igueldo",
+        "commons": [
+          "File:La badia de la Concha, l'illa de Santa Clara i Sant Sebastià des del mont Igeldo.jpeg",
+          "File:Panorámica de Donostia desde Igueldo.jpg",
+          "File:San Sebastián desde Igueldo (3931541937).jpg",
+          "File:Mirador del Monte Igueldo (1).jpg",
+          "File:SanSebastianConcha.jpg",
+          "File:San Sebastián Monte Igueldo 173.jpg"
+        ],
+        "max": 14
       }
     },
     {
@@ -316,7 +332,22 @@
       "q": "Plaza de la Constitución, San Sebastián",
       "info": "Old town pintxo bars: Gandarias (daily), La Cuchara de San Telmo and La Viña (closed Mon), Borda Berri, Txepetxa (anchovies), Bar Sport.",
       "photos": {
-        "search": "Parte Vieja"
+        "search": "Parte Vieja",
+        "commons": [
+          "File:Parte Vieja de Donostia-San Sebastián.jpg",
+          "File:Panorama San Sebastian Parte Vieja 06 2012 2503.jpg",
+          "File:Blick vom unteren Hang des Monte Urgull über die Ziegeldächer der Parte Vieja von San Sebastián.jpg",
+          "File:Esterlines terraza 001.JPG",
+          "File:Santa maria katedrala ilunabarra 2015 12.JPG",
+          "File:2007-04-05 Plaza de la Constitucion, Donostia San Sebastian.jpg",
+          "File:016 Plaça de la Constitució (Donostia).JPG",
+          "File:Santa Korda kalea.jpg",
+          "File:Pintxo 2014 La Viña 1.JPG",
+          "File:Bar La Viña 2014 11.JPG",
+          "File:Koruko kalea.jpg",
+          "File:Lasala plaza.jpg"
+        ],
+        "max": 14
       }
     },
     {
@@ -375,7 +406,22 @@
       "city": "Hondarribia",
       "q": "Kale Nagusia, Hondarribia",
       "short": "Hondarribia",
-      "info": "Walled old town (Kale Nagusia, Plaza de Armas) and the fishermen's quarter."
+      "info": "Walled old town (Kale Nagusia, Plaza de Armas) and the fishermen's quarter.",
+      "photos": {
+        "wikidata": "Q492312",
+        "commons": [
+          "File:Barrio de la Marina (1).jpg",
+          "File:Barrio de la Marina (2).jpg",
+          "File:Barrio de la Marina (4).jpg",
+          "File:Barrio de la Marina (5).jpg",
+          "File:Barrio de la Marina (7).jpg",
+          "File:Fuenterrabia - Barrio de la Marina.jpg",
+          "File:Hondarribiko kalea.jpg",
+          "File:Calle Mayor Fuenterrabía Spain.jpg",
+          "File:Calle Mayor Iglesia.jpg"
+        ],
+        "max": 16
+      }
     },
     {
       "id": "sjdl",
@@ -384,7 +430,19 @@
       "city": "Saint-Jean-de-Luz",
       "q": "Église Saint-Jean-Baptiste, Saint-Jean-de-Luz",
       "short": "Saint-Jean-de-Luz",
-      "info": "Église Saint-Jean-Baptiste, where Louis XIV married; Maison Adam macarons (winter: Fri–Sun)."
+      "info": "Église Saint-Jean-Baptiste, where Louis XIV married; Maison Adam macarons (winter: Fri–Sun).",
+      "photos": {
+        "wikidata": "Q232135",
+        "commons": [
+          "File:Port de Saint-Jean-de-Luz.jpg",
+          "File:Jean de Luz Port Rhune.jpg",
+          "File:Port de Saint-Jean-de-Luz août 2018.jpg",
+          "File:France Aquitaine Pyrenees Atlantiques Saint-Jean-de-Luz Port 01.JPG",
+          "File:Puerto, San Juan de Luz, Francia, 2023-01-05, DD 01-03 HDR.jpg",
+          "File:Donibane Lohitzuneko portua.jpg"
+        ],
+        "max": 16
+      }
     },
     {
       "id": "bayonne",
@@ -423,7 +481,12 @@
       "city": "Santander",
       "q": "Calle Gómez Oreña 9, Santander",
       "info": "Dinner only, about 19–24, closed Sun. No bookings: go early. Anchovies.",
-      "url": "https://www.laconveniente.es"
+      "url": "https://www.laconveniente.es",
+      "photos": {
+        "web": [
+          "https://www.laconveniente.es/wp-content/uploads/2026/07/HOME.jpg"
+        ]
+      }
     },
     {
       "id": "f_canadio",
@@ -468,7 +531,13 @@
       "city": "Bilbao",
       "q": "Nerua, Bilbao",
       "info": "Michelin-starred, inside the Guggenheim. Closed Mon; lunch Tue–Sun 13–14:30. Muina menu €110. Book via CoverManager.",
-      "url": "https://www.neruaguggenheimbilbao.com/reservas"
+      "url": "https://www.neruaguggenheimbilbao.com/reservas",
+      "photos": {
+        "web": [
+          "https://www.neruaguggenheimbilbao.com/wp-content/uploads/2026/07/Nerua_2_28052026_AndreaArevalo_0051-1200x800.jpg",
+          "https://www.neruaguggenheimbilbao.com/wp-content/uploads/2024/03/B_36050-scaled.jpg"
+        ]
+      }
     },
     {
       "id": "f_vinaensanche",
@@ -494,7 +563,16 @@
       "city": "San Sebastián",
       "q": "Calle 31 de Agosto 3, San Sebastián",
       "info": "Burnt cheesecake. Tue–Sun 10:30–16 and 19–23, closed Mon.",
-      "url": "https://www.lavinarestaurante.com"
+      "url": "https://www.lavinarestaurante.com",
+      "photos": {
+        "commons": [
+          "File:スペインの北部の町サンセバスチャンにあるレストランLa Viñaのチーズケーキ.jpg",
+          "File:チーズケーキとワイン.jpg",
+          "File:Bar La Viña 2014 11.JPG",
+          "File:Pintxo 2014 La Viña 1.JPG"
+        ],
+        "no_web": true
+      }
     },
     {
       "id": "f_petritegi",
@@ -512,7 +590,22 @@
       "city": "Hondarribia",
       "q": "Gran Sol, Hondarribia",
       "info": "Award-winning pintxos. Lunch only, Tue–Sat (kitchen 12:30–15:30). No bookings.",
-      "url": "https://www.bargransol.com"
+      "url": "https://www.bargransol.com",
+      "photos": {
+        "web": [
+          "https://www.bargransol.com/wp-content/uploads/2021/01/hondarribia-bar-gran-sol.jpg",
+          "https://www.bargransol.com/wp-content/uploads/2016/11/Gran-Sol-Hondarribia.jpg",
+          "https://www.bargransol.com/wp-content/uploads/2023/11/Gran_Sol_Hondarribia_Mika.jpg",
+          "https://www.bargransol.com/wp-content/uploads/2023/11/Gran_Sol_Hondarribia_Anchoas.jpg",
+          "https://www.bargransol.com/wp-content/uploads/2023/11/Gran_Sol_Hondarribia_Tizon.jpg",
+          "https://www.bargransol.com/wp-content/uploads/2023/11/Gran_Sol_Hondarribia_Huevo_Mollete.jpg",
+          "https://www.bargransol.com/wp-content/uploads/2023/11/Gran_Sol_Hondarribia_Gambas.jpg",
+          "https://www.bargransol.com/wp-content/uploads/2016/05/Hondarribia-GranSol.jpg",
+          "https://www.bargransol.com/wp-content/uploads/2015/02/GranSolRestaurante01.jpg",
+          "https://www.bargransol.com/wp-content/uploads/2015/02/GranSolRestaurante03.jpg"
+        ],
+        "no_web": true
+      }
     },
     {
       "id": "f_ahpe",
@@ -539,7 +632,14 @@
       "city": "San Sebastián",
       "q": "Fermín Calbetón 20, San Sebastián",
       "info": "Michelin-listed. Closed Tue–Wed; dinner Thu–Sat. Book at least 24 h ahead.",
-      "url": "https://www.casaurolajatetxea.es"
+      "url": "https://www.casaurolajatetxea.es",
+      "photos": {
+        "web": [
+          "https://casaurolajatetxea.es/wp-content/uploads/2020/05/txipiron.jpg",
+          "https://casaurolajatetxea.es/wp-content/uploads/2020/06/habas-yema-huevo.jpg",
+          "https://casaurolajatetxea.es/wp-content/uploads/2018/08/degustacion-casa-urola-610x448.jpg"
+        ]
+      }
     },
     {
       "id": "o_gandarias",
@@ -552,7 +652,19 @@
       "tip": "Parte Vieja pintxo bar with a dining room, open all day, every day",
       "info": "Hot and cold pintxos at the bar; Iberian ham, grilled meat and fish in the dining room. Bar 11:00–24:00 daily, dining room from 12:00; closed only 25 Dec and 1 Jan. À la carte about €70–75 pp. Book the dining room online; bar is walk-in.",
       "url": "https://www.restaurantegandarias.com",
-      "optional": true
+      "optional": true,
+      "photos": {
+        "web": [
+          "https://www.restaurantegandarias.com/wp-content/uploads/2019/04/PintxodeAlmejas.jpg",
+          "https://www.restaurantegandarias.com/wp-content/uploads/2019/04/gamba_bechamel.jpg",
+          "https://www.restaurantegandarias.com/wp-content/uploads/2019/05/Bogavante-a-la-plancha-2.jpg",
+          "https://www.restaurantegandarias.com/wp-content/uploads/2019/05/Croquetas-de-hongos.jpg",
+          "https://www.restaurantegandarias.com/wp-content/uploads/2019/09/foto1.jpg",
+          "https://www.restaurantegandarias.com/wp-content/uploads/2019/09/foto2.jpg",
+          "https://www.restaurantegandarias.com/wp-content/uploads/2021/03/6c8ef360-c46f-4873-b57d-bc2fc85655a5-1.jpg"
+        ],
+        "no_web": true
+      }
     },
     {
       "id": "o_cuchara_san_telmo",
@@ -757,7 +869,10 @@
       "tip": "1893 royal summer palace; lawns above La Concha with a view across the bay",
       "info": "Built for Queen María Cristina, architect Selden Wornum. Gardens free; palace interior used for events and courses. Garden hours not confirmed.",
       "url": "https://sansebastianturismoa.eus/en/to-do/culture-art-architecture/mansions-and-castles/miramar-palace",
-      "optional": true
+      "optional": true,
+      "photos": {
+        "wikidata": "Q2701401"
+      }
     },
     {
       "id": "o_santa_maria_coro",
@@ -782,7 +897,11 @@
       "tip": "Moneo's two glass cubes (1999) at the river mouth, next to the surf beach",
       "info": "Walk the Zurriola promenade from the Kursaal to Sagüés. Building is a congress centre and auditorium; outside is free to see.",
       "url": "https://www.kursaal.eus",
-      "optional": true
+      "optional": true,
+      "photos": {
+        "wikidata": "Q2349872",
+        "no_web": true
+      }
     },
     {
       "id": "o_guadalupe_jaizkibel",
@@ -794,7 +913,13 @@
       "lon": -1.82098,
       "tip": "Hilltop sanctuary above Hondarribia; view over Txingudi bay and the Bidasoa",
       "info": "Drive up from Hondarribia on the GI-3440 Jaizkibel road; car park by the church. Can continue along Jaizkibel to Pasaia. Church opening hours not confirmed.",
-      "optional": true
+      "optional": true,
+      "photos": {
+        "commons": [
+          "File:Ermita Nuestra Señora de Guadalupe.jpg"
+        ],
+        "search": "Jaizkibel"
+      }
     },
     {
       "id": "o_corniche_basque",
@@ -832,7 +957,10 @@
       "lon": -1.61004,
       "tip": "Small fishing port and surf village between Saint-Jean-de-Luz and Biarritz",
       "info": "Walk the port, the Terrasse and Cenitz hill (viewpoint over winter swell). Tourist-office loop 'Flânerie dans Guéthary' is 3.5 km, about 2 h.",
-      "optional": true
+      "optional": true,
+      "photos": {
+        "wikidata": "Q672766"
+      }
     },
     {
       "id": "o_espelette",
@@ -894,7 +1022,10 @@
       "lon": -2.20122,
       "tip": "Short car-free walk up Getaria's 'mouse' headland to the lighthouse",
       "info": "About 2 km round trip, about 100 m climb, 45–60 min from the port. Lighthouse itself not open; viewpoints around it.",
-      "optional": true
+      "optional": true,
+      "photos": {
+        "wikidata": "Q7413281"
+      }
     },
     {
       "id": "o_musee_basque",
@@ -920,7 +1051,10 @@
       "tip": "Bayonne's fine-art museum, reopened Nov 2025 after about 15 years' closure",
       "info": "Paintings, drawings, sculpture, decorative arts. Nov–Apr: Mon, Wed, Thu, Sat, Sun 10:00–18:00; Fri 12:00–20:00; closed Tue. €11 (+€3 during temporary shows); first Sunday free.",
       "url": "https://mbh.bayonne.fr",
-      "optional": true
+      "optional": true,
+      "photos": {
+        "wikidata": "Q2620702"
+      }
     },
     {
       "id": "o_abbadia",
@@ -946,7 +1080,11 @@
       "tip": "Shipyard rebuilding the 16th-century Basque whaling ship San Juan",
       "info": "Winter hours (Sept–June): Tue and Sun 10:00–14:00; Wed–Sat 10:00–14:00 and 15:00–18:00; closed Mon. €10; with 30-min guided visit €14 (book by email or +34 943 39 24 26).",
       "url": "https://albaola.org",
-      "optional": true
+      "optional": true,
+      "photos": {
+        "wikidata": "Q20035625",
+        "no_web": true
+      }
     },
     {
       "id": "o_aquarium",
@@ -1209,7 +1347,20 @@
       "lon": -3.01423,
       "tip": "Old fishing quarter of stepped lanes above the Abra bay; sunset views",
       "info": "Free. Usategi park viewpoint, Riberamune wall, fishermen's sculptures. From Puente Bizkaia walk the Grandes Villas promenade (about 3 km) or take Metro L1 to Algorta.",
-      "optional": true
+      "optional": true,
+      "photos": {
+        "commons": [
+          "File:Puerto Viejo Algorta.jpg",
+          "File:Algortako Portu Zaharra.jpg",
+          "File:20060623-Algorta Puerto.jpg",
+          "File:Puerto viejo.jpg",
+          "File:Old Algorta - panoramio.jpg",
+          "File:Guecho, Algorta 04.jpg",
+          "File:Guecho, Algorta 05.jpg",
+          "File:Taberna Puerto Viejo - panoramio.jpg"
+        ],
+        "max": 8
+      }
     },
     {
       "id": "o_elantxobe",
@@ -1247,7 +1398,11 @@
       "tip": "Agustín Ibarrola's painted forest, moved to a new site in 2023; walk from Santimamiñe",
       "info": "Free self-guided visit 9:30–15, online booking required. 2.8 km (about 50 min) on foot from Santimamiñe; no cars. Guided Sat 11:00 in Spanish, €10.",
       "url": "https://www.bizkaia.eus/es/web/bosque-oma-basoa",
-      "optional": true
+      "optional": true,
+      "photos": {
+        "wikidata": "Q3754883",
+        "no_web": true
+      }
     },
     {
       "id": "o_cabo_mayor",
@@ -1259,7 +1414,10 @@
       "lon": -3.79056,
       "tip": "Lighthouse on the cliffs north of Sardinero, with a small free art centre",
       "info": "Art centre, free: Tue–Thu 11–14, Fri–Sat 11–14 and 17–20, Sun 11–14; closed Mon. Clifftop paths around it.",
-      "optional": true
+      "optional": true,
+      "photos": {
+        "wikidata": "Q5856365"
+      }
     },
     {
       "id": "o_san_vicente",
@@ -1271,7 +1429,10 @@
       "lon": -4.40395,
       "tip": "Walled old town above an estuary with a long stone bridge; 15 min west of Comillas",
       "info": "Free. Gothic church of Santa María de los Ángeles (13th–16th c.), castle, Puente de la Maza (28 arches). Church hours not confirmed. Three Michelin-listed seafood restaurants.",
-      "optional": true
+      "optional": true,
+      "photos": {
+        "wikidata": "Q384817"
+      }
     },
     {
       "id": "o_seminario_comillas",
@@ -1284,7 +1445,19 @@
       "tip": "Former Pontifical University on the hill west of Comillas; interior by guided tour only",
       "info": "Guided tour about 45 min, €7. December 2026 hours: Mon–Fri and Sun 9:30–15:30, Sat 9:30–16:30; grounds 9:30–18. Parking €2.",
       "url": "https://www.comillas.es",
-      "optional": true
+      "optional": true,
+      "photos": {
+        "wikidata": "Q125862593",
+        "commons": [
+          "File:Universidad Pontificia Comillas desde Sobrellano.jpg",
+          "File:Universidad Pontificia de Comillas. Panorámica.jpg",
+          "File:Universidad Pontificia de Comillas. Fachada.jpg",
+          "File:Puerta de las Virtudes. Universidad Pontificia de Comillas.jpg",
+          "File:Comillas - Universidad Pontificia 1.jpg",
+          "File:Universidad Pontificia Comillas.jpg"
+        ],
+        "max": 8
+      }
     },
     {
       "id": "o_portugalete",
@@ -1296,7 +1469,10 @@
       "lon": -3.01674,
       "tip": "Steep medieval lanes above Puente Bizkaia: Gothic basilica and the Salazar tower",
       "info": "Free to walk. Reach it from Getxo on the bridge's gondola. Basilica and tower opening hours not confirmed.",
-      "optional": true
+      "optional": true,
+      "photos": {
+        "wikidata": "Q548441"
+      }
     },
     {
       "id": "o_matxitxako",
@@ -1308,7 +1484,10 @@
       "lon": -2.75282,
       "tip": "Cape with an 1852 lighthouse tower and its replacement, between Gaztelugatxe and Bermeo",
       "info": "Free. From Bermeo take the BI-3101, park by the gas plant and walk down; steep climb back. Lighthouse interiors closed.",
-      "optional": true
+      "optional": true,
+      "photos": {
+        "wikidata": "Q10971033"
+      }
     },
     {
       "id": "o_museo_maritimo_cantabrico",
@@ -1385,7 +1564,10 @@
       "lon": -2.63663,
       "tip": "Cave with Palaeolithic paintings: guided visit to the entrance, then a virtual tour",
       "info": "Winter (16 Oct–14 Apr) Tue–Sun, tours at 10:00, 11:00, 12:00, 13:00; about 1 h 30. €5. Book ahead: santimamine@bizkaia.eus or +34 944 651 657. Cave interior closed since 2006.",
-      "optional": true
+      "optional": true,
+      "photos": {
+        "wikidata": "Q2993079"
+      }
     }
   ],
   "bookings": [
